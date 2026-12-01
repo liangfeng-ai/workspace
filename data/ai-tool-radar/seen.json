@@ -82,7 +82,7 @@
       "fingerprint": "5cbada2507d5f9e1"
     },
     "github_repository:https://github.com/modelscope/FunASR": {
-      "last_seen": "2026-09-16",
+      "last_seen": "2026-12-01",
       "fingerprint": "d6e142e320a83355"
     },
     "github_repository:https://github.com/silverstein/minutes": {
@@ -578,7 +578,7 @@
       "fingerprint": "5c18bc17df35f9a1"
     },
     "official_repository:https://github.com/mistralai/mistral-common": {
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-01",
       "fingerprint": "8bde2203ced8102c"
     },
     "official_repository:https://github.com/openai/terraform-provider-openai": {
@@ -882,7 +882,7 @@
       "fingerprint": "6d88c076f68b2b39"
     },
     "github_repository:https://github.com/nocobase/nocobase": {
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-01",
       "fingerprint": "4b54ae81b260ac9b"
     },
     "github_repository:https://github.com/johannesjo/parallel-code": {
@@ -1166,7 +1166,7 @@
       "fingerprint": "0d099da41dd2e18a"
     },
     "github_repository:https://github.com/pydantic/logfire": {
-      "last_seen": "2026-09-01",
+      "last_seen": "2026-12-01",
       "fingerprint": "15a20427b068f124"
     },
     "github_repository:https://github.com/Zipstack/unstract": {
@@ -1354,7 +1354,7 @@
       "fingerprint": "d1b0d444293ce971"
     },
     "github_repository:https://github.com/huggingface/speech-to-speech": {
-      "last_seen": "2026-09-28",
+      "last_seen": "2026-12-01",
       "fingerprint": "3f328ffdb005e037"
     },
     "github_repository:https://github.com/microsoft/foundry-local": {
@@ -1538,7 +1538,7 @@
       "fingerprint": "e1adf8f441d40178"
     },
     "github_repository:https://github.com/helixml/helix": {
-      "last_seen": "2026-10-07",
+      "last_seen": "2026-12-01",
       "fingerprint": "ee8aa7922f1c27cd"
     },
     "github_repository:https://github.com/EverMind-AI/EverOS": {
@@ -2014,7 +2014,7 @@
       "fingerprint": "64b5a82107be01c3"
     },
     "github_repository:https://github.com/Vexa-ai/vexa": {
-      "last_seen": "2026-10-09",
+      "last_seen": "2026-12-01",
       "fingerprint": "2b70962195c4e21b"
     },
     "github_repository:https://github.com/dimastatz/whisper-flow": {
@@ -2710,7 +2710,7 @@
       "fingerprint": "266fe62bad9c2672"
     },
     "github_repository:https://github.com/zclucas/RMT": {
-      "last_seen": "2026-10-30",
+      "last_seen": "2026-12-01",
       "fingerprint": "a38ec207564e3df5"
     },
     "github_repository:https://github.com/kmonkeyhead/MORT": {
@@ -3410,7 +3410,7 @@
       "fingerprint": "ae7ac8fa8eac24fb"
     },
     "github_repository:https://github.com/activepieces/activepieces": {
-      "last_seen": "2026-09-10",
+      "last_seen": "2026-12-01",
       "fingerprint": "c8b6f80a8b456c3c"
     },
     "github_repository:https://github.com/AndrewDryga/emisar": {
@@ -3570,7 +3570,7 @@
       "fingerprint": "dce1e4adbfdcea72"
     },
     "official_repository:https://github.com/groq/speech-to-speech-demo": {
-      "last_seen": "2026-09-15",
+      "last_seen": "2026-12-01",
       "fingerprint": "ee1c8ad7008ecfaa"
     },
     "official_repository:https://github.com/huggingface/chat-ui": {
@@ -4086,7 +4086,7 @@
       "fingerprint": "904e00401bc3dcb1"
     },
     "github_repository:https://github.com/chrisryugj/kordoc": {
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-01",
       "fingerprint": "739cc8e9fed947b7"
     },
     "github_repository:https://github.com/Haozhe-Xing/agent_learning": {
@@ -4618,7 +4618,7 @@
       "fingerprint": "50a710f038f3f7d3"
     },
     "github_repository:https://github.com/juspay/xyne-spaces": {
-      "last_seen": "2026-10-15",
+      "last_seen": "2026-12-01",
       "fingerprint": "3a209c9d9868078f"
     },
     "github_repository:https://github.com/CelestoAI/agentor": {
@@ -4758,7 +4758,7 @@
       "fingerprint": "0c988c2ccbe8872e"
     },
     "github_repository:https://github.com/LingCore/WinShun": {
-      "last_seen": "2026-10-20",
+      "last_seen": "2026-12-01",
       "fingerprint": "2a2397508bbdef6d"
     },
     "github_repository:https://github.com/datalab-to/indra": {
@@ -4942,11 +4942,11 @@
       "fingerprint": "c12410d74d153d61"
     },
     "github_repository:https://github.com/Tavotto/Tavotto": {
-      "last_seen": "2026-10-27",
+      "last_seen": "2026-12-01",
       "fingerprint": "ef2b8c0eb7b4d40c"
     },
     "github_repository:https://github.com/saurabhav88/EnviousWispr": {
-      "last_seen": "2026-10-27",
+      "last_seen": "2026-12-01",
       "fingerprint": "26c2f59c323220c4"
     },
     "github_repository:https://github.com/cheaper-inference/OmniRoute": {
@@ -5868,6 +5868,86 @@
     "hf_model:https://huggingface.co/models/baidu/ERNIE-5.5-Flash-Preview": {
       "last_seen": "2026-11-30",
       "fingerprint": "42ea479046d4a2d8"
+    },
+    "github_repository:https://github.com/dr-dumpling/PaperSearch": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "84f22b04a3fa6a8c"
+    },
+    "github_repository:https://github.com/ikaijua/Awesome-AITools": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "94b2b796176b92e0"
+    },
+    "github_repository:https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "05da8c399b6396fa"
+    },
+    "github_repository:https://github.com/Topdu/OpenOCR": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "5f80e3a8d7880b36"
+    },
+    "github_repository:https://github.com/yuxino/Kiri": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "ca332bb8c70bf242"
+    },
+    "github_repository:https://github.com/yusufipk/dikte": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "03818a9ec7a13f63"
+    },
+    "github_repository:https://github.com/Nimbleway/webrouter": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "26831461792ce361"
+    },
+    "github_repository:https://github.com/soxoj/awesome-osint-mcp-servers": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "ef832cc323f8bc10"
+    },
+    "github_repository:https://github.com/Sylinko/Everywhere": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "941c1c3923028688"
+    },
+    "github_repository:https://github.com/0xsline/OpenChatCut": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "e901b6c632d84e80"
+    },
+    "github_repository:https://github.com/sickn33/agentic-awesome-skills": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "09625079a090eab8"
+    },
+    "github_repository:https://github.com/yuezhiai/jonex": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "8f836a0d756b2661"
+    },
+    "github_repository:https://github.com/kestra-io/kestra": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "e7c3e0cc599e2494"
+    },
+    "github_repository:https://github.com/windmill-labs/windmill": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "8cdf585969f02056"
+    },
+    "github_repository:https://github.com/garrytan/gstack": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "399e2051e1d4f6aa"
+    },
+    "github_repository:https://github.com/kubai087/kubai-icons": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "113b72aa10e34ca5"
+    },
+    "hf_model:https://huggingface.co/models/baidu/Unlimited-SVG": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "7c1fbd55a9f4cfb2"
+    },
+    "hf_model:https://huggingface.co/models/ibm-granite/granite-docling-v2-2b": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "aadf1b2c7daf2525"
+    },
+    "hf_model:https://huggingface.co/models/mistralai/Mistral-Multimodal-Embed-1B": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "48169b63c8055c9b"
+    },
+    "hf_space:https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored": {
+      "last_seen": "2026-12-01",
+      "fingerprint": "04c692d616c26a45"
     }
   }
 }
