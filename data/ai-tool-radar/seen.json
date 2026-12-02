@@ -38,7 +38,7 @@
       "fingerprint": "fd1c541ce7319604"
     },
     "github_repository:https://github.com/zzet/gortex": {
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-03",
       "fingerprint": "7e1680d601142c48"
     },
     "github_repository:https://github.com/readur/readur": {
@@ -178,7 +178,7 @@
       "fingerprint": "472bbcf1726e26ef"
     },
     "github_repository:https://github.com/headroomlabs-ai/headroom": {
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-03",
       "fingerprint": "1bb1732ceed994f7"
     },
     "github_repository:https://github.com/promptfoo/promptfoo": {
@@ -190,7 +190,7 @@
       "fingerprint": "3e7a053e2fba39cc"
     },
     "github_repository:https://github.com/thedotmack/claude-mem": {
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-03",
       "fingerprint": "b12e6c23b90f145f"
     },
     "github_repository:https://github.com/Lyellr88/marm-memory": {
@@ -894,7 +894,7 @@
       "fingerprint": "91f5702d8bfd3095"
     },
     "github_repository:https://github.com/LeanBitLab/LeanType": {
-      "last_seen": "2026-10-01",
+      "last_seen": "2026-12-03",
       "fingerprint": "ad936fc2665064e6"
     },
     "github_repository:https://github.com/vlm-run/vlmrun-cookbook": {
@@ -962,7 +962,7 @@
       "fingerprint": "188db102441f87bf"
     },
     "github_repository:https://github.com/open-webui/open-webui": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-03",
       "fingerprint": "f1070d9ee31aa5d2"
     },
     "github_repository:https://github.com/cortexkit/aft": {
@@ -1118,7 +1118,7 @@
       "fingerprint": "4a5a4feae72913b6"
     },
     "github_repository:https://github.com/mastra-ai/mastra": {
-      "last_seen": "2026-10-20",
+      "last_seen": "2026-12-03",
       "fingerprint": "a7e5d7048d47aa82"
     },
     "github_repository:https://github.com/CopilotKit/aimock": {
@@ -1162,7 +1162,7 @@
       "fingerprint": "1c7ed224bb04b4c2"
     },
     "github_repository:https://github.com/WrongStack/WrongStack": {
-      "last_seen": "2026-09-24",
+      "last_seen": "2026-12-03",
       "fingerprint": "0d099da41dd2e18a"
     },
     "github_repository:https://github.com/pydantic/logfire": {
@@ -1466,7 +1466,7 @@
       "fingerprint": "bb5882e32e35a4cb"
     },
     "official_repository:https://github.com/openai/codex-security": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-03",
       "fingerprint": "635c613e2e4b8ad8"
     },
     "official_repository:https://github.com/openai/whisper": {
@@ -1598,7 +1598,7 @@
       "fingerprint": "22d5566bdc4f4e76"
     },
     "github_repository:https://github.com/opendatalab/MinerU": {
-      "last_seen": "2026-10-30",
+      "last_seen": "2026-12-03",
       "fingerprint": "0c7f861b4ea3302d"
     },
     "github_repository:https://github.com/Uberi/speech_recognition": {
@@ -2050,7 +2050,7 @@
       "fingerprint": "fbceb5214d083510"
     },
     "official_repository:https://github.com/huggingface/agent-manager": {
-      "last_seen": "2026-08-10",
+      "last_seen": "2026-12-03",
       "fingerprint": "2b3a15a10beb31f0"
     },
     "official_repository:https://github.com/huggingface/moon-ide": {
@@ -2166,7 +2166,7 @@
       "fingerprint": "e639a7ae27623cb9"
     },
     "github_repository:https://github.com/smg-project/smg": {
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-03",
       "fingerprint": "c238f5c89c086000"
     },
     "github_repository:https://github.com/VelornLabs/velorn": {
@@ -2274,7 +2274,7 @@
       "fingerprint": "fa3a1a87103830e0"
     },
     "github_repository:https://github.com/medusajs/medusa": {
-      "last_seen": "2026-09-14",
+      "last_seen": "2026-12-03",
       "fingerprint": "e8277d744805268a"
     },
     "github_repository:https://github.com/tutti-os/tutti": {
@@ -2434,7 +2434,7 @@
       "fingerprint": "eeb384587bce2e53"
     },
     "github_repository:https://github.com/Capsize-Games/airunner": {
-      "last_seen": "2026-10-14",
+      "last_seen": "2026-12-03",
       "fingerprint": "b8c7b7567447f684"
     },
     "github_repository:https://github.com/1ay1/agentty": {
@@ -3858,7 +3858,7 @@
       "fingerprint": "827e1a881690e7d3"
     },
     "github_repository:https://github.com/Vigil-SOC/vigil": {
-      "last_seen": "2026-09-22",
+      "last_seen": "2026-12-03",
       "fingerprint": "23f2cdf052b47b34"
     },
     "hf_model:https://huggingface.co/models/abenzerps/Qwen-Image-2.1-GGUF": {
@@ -5130,7 +5130,7 @@
       "fingerprint": "47ce370169f87f8c"
     },
     "github_repository:https://github.com/nightly-labs/openbot": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-03",
       "fingerprint": "19b95985248f5bf8"
     },
     "hf_model:https://huggingface.co/models/Pika-Labs/Pika-H3-Flex": {
@@ -5948,6 +5948,62 @@
     "hf_space:https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored": {
       "last_seen": "2026-12-01",
       "fingerprint": "04c692d616c26a45"
+    },
+    "github_repository:https://github.com/mantisfury/ArkhamMirror": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "533a91d3773a5428"
+    },
+    "github_repository:https://github.com/yuan278501381/Tools3000": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "7cccef5b34f97a3c"
+    },
+    "github_repository:https://github.com/clusterzx/paperless-ai": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "1ebfa22b16f53138"
+    },
+    "github_repository:https://github.com/xbtlin/ai-berkshire": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "e831be3934a046e9"
+    },
+    "github_repository:https://github.com/callstack/agent-device": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "a683f252d34f5d5c"
+    },
+    "github_repository:https://github.com/LibreChat-AI/LibreChat": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "68fd9dcf36102dd2"
+    },
+    "github_repository:https://github.com/ForeactLabs/OpenExecutive": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "ad71509c5a01c483"
+    },
+    "github_repository:https://github.com/LnYo-Cly/ai4j": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "c11c0ba52557e44d"
+    },
+    "github_repository:https://github.com/happier-dev/happier": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "0f06b8fb34f3f07b"
+    },
+    "github_repository:https://github.com/alexsergivan/kwant": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "67e7a3cca77b2788"
+    },
+    "official_repository:https://github.com/openai/mcpfs": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "ea022a30a14fe12f"
+    },
+    "official_repository:https://github.com/huggingface/msgboard": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "da097ae0fbbf88a5"
+    },
+    "hf_model:https://huggingface.co/models/inclusionAI/Ming-Image-0.2-Design": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "04a7f86a04f94251"
+    },
+    "hf_space:https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora": {
+      "last_seen": "2026-12-03",
+      "fingerprint": "5c7f84eb036634b3"
     }
   }
 }
