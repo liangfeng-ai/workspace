@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T22:09:07.274395+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 12,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/huggingface/trl",
+      "kind": "official_repository",
+      "name": "huggingface/trl",
+      "url": "https://github.com/huggingface/trl",
+      "provider": "huggingface",
+      "description": "Train transformer language models with reinforcement learning.",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 19897,
+        "pushed_at": "2026-12-03T21:14:47Z",
+        "updated_at": "2026-12-03T22:06:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e5334c1705dcf48a",
+        "novel": false,
+        "dedup_age_days": 32
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/openai/openai-codemod",
+      "kind": "official_repository",
+      "name": "openai/openai-codemod",
+      "url": "https://github.com/openai/openai-codemod",
+      "provider": "openai",
+      "description": "",
+      "capability_tags": [
+        "official",
+        "openai"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 13,
+        "pushed_at": "2026-11-24T19:50:08Z",
+        "updated_at": "2026-12-03T22:03:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7e92a326bfb81414",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/datalab-to/marker",
+      "kind": "github_repository",
+      "name": "datalab-to/marker",
+      "url": "https://github.com/datalab-to/marker",
+      "provider": "GitHub",
+      "description": "Convert PDF to markdown + JSON quickly with high accuracy",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 41176,
+        "forks": 2982,
+        "pushed_at": "2026-12-03T22:03:40Z",
+        "updated_at": "2026-12-03T19:35:31Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "08751f9534f184e5",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/datalab-to/surya",
+      "kind": "github_repository",
+      "name": "datalab-to/surya",
+      "url": "https://github.com/datalab-to/surya",
+      "provider": "GitHub",
+      "description": "OCR, layout analysis, reading order, table recognition in 90+ languages",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 21639,
+        "forks": 1572,
+        "pushed_at": "2026-12-03T21:50:58Z",
+        "updated_at": "2026-12-03T19:59:57Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "258da115d47877ce",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Unstructured-IO/unstructured",
+      "kind": "github_repository",
+      "name": "Unstructured-IO/unstructured",
+      "url": "https://github.com/Unstructured-IO/unstructured",
+      "provider": "GitHub",
+      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 15816,
+        "forks": 1415,
+        "pushed_at": "2026-12-03T19:04:35Z",
+        "updated_at": "2026-12-03T17:25:14Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a6aeb7c2653f9d85",
+        "novel": false,
+        "dedup_age_days": 44
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/datalab-to/chandra",
+      "kind": "github_repository",
+      "name": "datalab-to/chandra",
+      "url": "https://github.com/datalab-to/chandra",
+      "provider": "GitHub",
+      "description": "OCR model that handles complex tables, forms, handwriting with full layout.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 12793,
+        "forks": 1273,
+        "pushed_at": "2026-12-03T21:51:44Z",
+        "updated_at": "2026-12-03T21:39:10Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "03c266c2e9220deb",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/hgmzhn/manga-translator-ui",
+      "kind": "github_repository",
+      "name": "hgmzhn/manga-translator-ui",
+      "url": "https://github.com/hgmzhn/manga-translator-ui",
+      "provider": "GitHub",
+      "description": "基于manga-image-translator 实现的开源漫画AI翻译桌面工具。支持日、韩、英文漫画自动处理，集成OpenAl、Gemini等多翻译引擎；实现OCR文字检测、原文擦除、AI翻译、图像修复、译文排版完整链路，自带可视化编辑器，支持自定义文本样式，一键部署开箱即用。",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3360,
+        "forks": 165,
+        "pushed_at": "2026-12-03T21:35:41Z",
+        "updated_at": "2026-12-03T15:39:31Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "800da8ad81c800d0",
+        "novel": false,
+        "dedup_age_days": 129
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/datalab-to/indra",
+      "kind": "github_repository",
+      "name": "datalab-to/indra",
+      "url": "https://github.com/datalab-to/indra",
+      "provider": "GitHub",
+      "description": "1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2060,
+        "forks": 215,
+        "pushed_at": "2026-12-03T21:46:41Z",
+        "updated_at": "2026-12-03T15:20:58Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c34f5d63a03eeacb",
+        "novel": false,
+        "dedup_age_days": 45
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "kind": "hf_space",
+      "name": "hugging-apps/bfs-best-face-swap",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 1063,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "41b9468b9086503b",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/kulkas2pintu/QWEN_EDIT_IMAGE",
+      "kind": "hf_space",
+      "name": "kulkas2pintu/QWEN_EDIT_IMAGE",
+      "url": "https://huggingface.co/spaces/kulkas2pintu/QWEN_EDIT_IMAGE",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 769,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a8fd1f7976cbe403",
+        "novel": false,
+        "dedup_age_days": 32
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/itsmylife44/cliproxyapi-dashboard",
+      "kind": "github_repository",
+      "name": "itsmylife44/cliproxyapi-dashboard",
+      "url": "https://github.com/itsmylife44/cliproxyapi-dashboard",
+      "provider": "GitHub",
+      "description": "Web management dashboard for CLIProxyAPI — config sync, OAuth providers, monitoring, and more",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 287,
+        "forks": 63,
+        "pushed_at": "2026-12-03T21:05:59Z",
+        "updated_at": "2026-12-02T18:20:05Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c76ae34af43e78ab",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/openbmb/MiniCPM5-15B-A2.5B",
+      "kind": "hf_model",
+      "name": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/models/openbmb/MiniCPM5-15B-A2.5B",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "arxiv:2506.07900",
+        "arxiv:2602.09003",
+        "conversational",
+        "dataset:openbmb/ultra-fineweb",
+        "dataset:openbmb/ultra-fineweb-l3",
+        "dataset:openbmb/ultradata-code",
+        "dataset:openbmb/ultradata-math",
+        "dataset:openbmb/ultradata-rl-2609",
+        "dataset:openbmb/ultradata-sft-2605",
+        "dataset:openbmb/ultradata-sft-agent-2609",
+        "dataset:openbmb/ultrax-preview",
+        "edge-ai",
+        "en",
+        "endpoints_compatible",
+        "license:apache-2.0",
+        "long-context",
+        "minicpm",
+        "minicpm5",
+        "minicpm5_moe",
+        "moe",
+        "on-device",
+        "region:us",
+        "safetensors",
+        "text-generation",
+        "tool-calling",
+        "transformers",
+        "zh"
+      ],
+      "input_output": "text-generation -> inference result",
+      "signals": {
+        "downloads": 15,
+        "likes": 271,
+        "updated_at": null,
+        "pipeline_tag": "text-generation"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "fb406b1718369080",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    }
+  ],
+  "errors": [
+    "https://api.github.com/search/repositories?q=topic%3Amcp+stars%3A%3E%3D200+pushed%3A%3E%3D2026-11-04+archived%3Afalse&sort=updated&order=desc&per_page=10: rate limit exceeded",
+    "https://api.github.com/search/repositories?q=topic%3Arag+stars%3A%3E%3D200+pushed%3A%3E%3D2026-11-04+archived%3Afalse&sort=updated&order=desc&per_page=10: rate limit exceeded",
+    "https://api.github.com/search/repositories?q=topic%3Aai-agents+stars%3A%3E%3D200+pushed%3A%3E%3D2026-11-04+archived%3Afalse&sort=updated&order=desc&per_page=10: rate limit exceeded"
+  ],
+  "status": "partial"
+}

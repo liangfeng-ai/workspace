@@ -474,7 +474,7 @@
       "fingerprint": "37c0dcb717bdb48b"
     },
     "github_repository:https://github.com/Unstructured-IO/unstructured": {
-      "last_seen": "2026-10-21",
+      "last_seen": "2026-12-04",
       "fingerprint": "a6aeb7c2653f9d85"
     },
     "github_repository:https://github.com/scambier/obsidian-omnisearch": {
@@ -726,7 +726,7 @@
       "fingerprint": "9d3e22906a0a6468"
     },
     "official_repository:https://github.com/huggingface/trl": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-04",
       "fingerprint": "e5334c1705dcf48a"
     },
     "hf_model:https://huggingface.co/models/unsloth/Qwen3.6-27B-NVFP4": {
@@ -1346,7 +1346,7 @@
       "fingerprint": "2d639d1453b2aa71"
     },
     "github_repository:https://github.com/hgmzhn/manga-translator-ui": {
-      "last_seen": "2026-07-28",
+      "last_seen": "2026-12-04",
       "fingerprint": "800da8ad81c800d0"
     },
     "github_repository:https://github.com/HIllya51/LunaTranslator": {
@@ -2810,7 +2810,7 @@
       "fingerprint": "876c5dfd48e078cb"
     },
     "hf_space:https://huggingface.co/spaces/kulkas2pintu/QWEN_EDIT_IMAGE": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-04",
       "fingerprint": "a8fd1f7976cbe403"
     },
     "github_repository:https://github.com/FunplayAI/funplay-unity-mcp": {
@@ -4294,7 +4294,7 @@
       "fingerprint": "e17ed1f5ab991126"
     },
     "hf_space:https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": {
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-04",
       "fingerprint": "41b9468b9086503b"
     },
     "github_repository:https://github.com/Twigpine/openclaude": {
@@ -4762,7 +4762,7 @@
       "fingerprint": "2a2397508bbdef6d"
     },
     "github_repository:https://github.com/datalab-to/indra": {
-      "last_seen": "2026-10-20",
+      "last_seen": "2026-12-04",
       "fingerprint": "c34f5d63a03eeacb"
     },
     "github_repository:https://github.com/Achno/gowall": {
@@ -6004,6 +6004,30 @@
     "hf_space:https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora": {
       "last_seen": "2026-12-03",
       "fingerprint": "5c7f84eb036634b3"
+    },
+    "github_repository:https://github.com/itsmylife44/cliproxyapi-dashboard": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "c76ae34af43e78ab"
+    },
+    "github_repository:https://github.com/datalab-to/marker": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "08751f9534f184e5"
+    },
+    "github_repository:https://github.com/datalab-to/chandra": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "03c266c2e9220deb"
+    },
+    "github_repository:https://github.com/datalab-to/surya": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "258da115d47877ce"
+    },
+    "official_repository:https://github.com/openai/openai-codemod": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "7e92a326bfb81414"
+    },
+    "hf_model:https://huggingface.co/models/openbmb/MiniCPM5-15B-A2.5B": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "fb406b1718369080"
     }
   }
 }
