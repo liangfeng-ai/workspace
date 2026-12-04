@@ -210,7 +210,7 @@
       "fingerprint": "a6f35268706d8cff"
     },
     "github_repository:https://github.com/firecrawl/firecrawl": {
-      "last_seen": "2026-10-09",
+      "last_seen": "2026-12-04",
       "fingerprint": "32401ba5aed008d7"
     },
     "github_repository:https://github.com/stablyai/orca": {
@@ -1186,7 +1186,7 @@
       "fingerprint": "11cd9b4d664dcec8"
     },
     "github_repository:https://github.com/QuintinShaw/openasr": {
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-04",
       "fingerprint": "369f748dd8b50b85"
     },
     "github_repository:https://github.com/xuzhougeng/wisp-science": {
@@ -1802,7 +1802,7 @@
       "fingerprint": "8f4dbfcebf468d1e"
     },
     "github_repository:https://github.com/ArvinLovegood/go-stock": {
-      "last_seen": "2026-09-25",
+      "last_seen": "2026-12-04",
       "fingerprint": "c3bf74bb2fd35fa1"
     },
     "github_repository:https://github.com/team-telnyx/ai": {
@@ -3658,7 +3658,7 @@
       "fingerprint": "2b640028b9f84bbb"
     },
     "github_repository:https://github.com/crmne/ruby_llm": {
-      "last_seen": "2026-09-17",
+      "last_seen": "2026-12-04",
       "fingerprint": "cb7a2d6a592f2e40"
     },
     "github_repository:https://github.com/kristoferlund/ostt": {
@@ -4638,7 +4638,7 @@
       "fingerprint": "9c72b7578efd7c0b"
     },
     "github_repository:https://github.com/wh000wh000/awesome-jev-live": {
-      "last_seen": "2026-10-15",
+      "last_seen": "2026-12-04",
       "fingerprint": "5b69bcf5ca2cabdc"
     },
     "github_repository:https://github.com/zhouxiaoka/autoclip": {
@@ -4734,7 +4734,7 @@
       "fingerprint": "6c8d89f54d2fb85f"
     },
     "github_repository:https://github.com/agentty-org/agentty": {
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-04",
       "fingerprint": "0042620f4263689a"
     },
     "hf_model:https://huggingface.co/models/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
@@ -6028,6 +6028,82 @@
     "hf_model:https://huggingface.co/models/openbmb/MiniCPM5-15B-A2.5B": {
       "last_seen": "2026-12-04",
       "fingerprint": "fb406b1718369080"
+    },
+    "github_repository:https://github.com/VoltAgent/official-mcp-servers": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "e59a5b9dc81fd2b6"
+    },
+    "github_repository:https://github.com/lewisdonovan/google-news-scraper": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "39e32c1afea99ce2"
+    },
+    "github_repository:https://github.com/mindee/doctr": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "fed879566019d166"
+    },
+    "github_repository:https://github.com/tugcantopaloglu/godot-mcp": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "6621edaba073b0bf"
+    },
+    "github_repository:https://github.com/fallow-rs/fallow": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "b2f6a77ff2d0a2af"
+    },
+    "github_repository:https://github.com/simplexai-labs/linger": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "193c75f610c13e8d"
+    },
+    "github_repository:https://github.com/notinferred/keypaste": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "7b99ae25d81a09d2"
+    },
+    "github_repository:https://github.com/google/adk-go": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "9db25858c6a0c223"
+    },
+    "github_repository:https://github.com/fastrepl/anarlog": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "3c75a62035e25d56"
+    },
+    "github_repository:https://github.com/metadist/synaplan": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "a2d97a7496a84795"
+    },
+    "github_repository:https://github.com/pingcap/autoflow": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "bb9c052ac9893c6c"
+    },
+    "github_repository:https://github.com/xiaofang142/hivemtk": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "29e90c2821ab95a3"
+    },
+    "github_repository:https://github.com/ever-co/ever-works": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "8df88f22735a9aee"
+    },
+    "github_repository:https://github.com/yetone/magpie": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "3e22d5cfd7353534"
+    },
+    "official_repository:https://github.com/huggingface/blog": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "7362c05573f31d2e"
+    },
+    "hf_model:https://huggingface.co/models/Qwen/Qwen4-35B-A3B": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "4867af365136e30a"
+    },
+    "hf_model:https://huggingface.co/models/unsloth/Qwen4-35B-A3B-GGUF": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "a10d637e90a41136"
+    },
+    "hf_space:https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "69b89d28c97da7e5"
+    },
+    "hf_space:https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing": {
+      "last_seen": "2026-12-04",
+      "fingerprint": "0c84fb000950305f"
     }
   }
 }
