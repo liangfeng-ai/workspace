@@ -182,7 +182,7 @@
       "fingerprint": "1bb1732ceed994f7"
     },
     "github_repository:https://github.com/promptfoo/promptfoo": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-07",
       "fingerprint": "517fefaefa4c0acf"
     },
     "github_repository:https://github.com/TeleAI-UAGI/Awesome-Agent-Memory": {
@@ -326,7 +326,7 @@
       "fingerprint": "ccd398e1fa261167"
     },
     "hf_space:https://huggingface.co/spaces/r3gm/wan2-2-fp8da-aoti-preview": {
-      "last_seen": "2026-09-21",
+      "last_seen": "2026-12-07",
       "fingerprint": "608decf7243866a3"
     },
     "hf_space:https://huggingface.co/spaces/OpenMOSS-Team/MOSS-transcribe-diarize": {
@@ -782,7 +782,7 @@
       "fingerprint": "5ae8150dba8ab3fa"
     },
     "github_repository:https://github.com/handy-computer/transcribe.cpp": {
-      "last_seen": "2026-09-24",
+      "last_seen": "2026-12-07",
       "fingerprint": "bc8754fe7146b6cb"
     },
     "github_repository:https://github.com/goodroot/hyprwhspr": {
@@ -966,7 +966,7 @@
       "fingerprint": "f1070d9ee31aa5d2"
     },
     "github_repository:https://github.com/cortexkit/aft": {
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-07",
       "fingerprint": "70dbcf012b818d56"
     },
     "github_repository:https://github.com/google/mantis": {
@@ -1942,7 +1942,7 @@
       "fingerprint": "50798a071f666d74"
     },
     "github_repository:https://github.com/Dicklesworthstone/franken_ocr": {
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-07",
       "fingerprint": "33b4105fb78c45ed"
     },
     "github_repository:https://github.com/misyaguziya/VRCT": {
@@ -2910,7 +2910,7 @@
       "fingerprint": "6c88bba99dc443c8"
     },
     "github_repository:https://github.com/ZumingHuang/awesome-ocr-resources": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-07",
       "fingerprint": "57db755a418e1686"
     },
     "github_repository:https://github.com/franklioxygen/v2s": {
@@ -3538,7 +3538,7 @@
       "fingerprint": "096120dcb49c562e"
     },
     "github_repository:https://github.com/RapidAI/RapidOCR": {
-      "last_seen": "2026-09-15",
+      "last_seen": "2026-12-07",
       "fingerprint": "9e4f350fffecc054"
     },
     "github_repository:https://github.com/JudgePeach/math-question-bank": {
@@ -3554,7 +3554,7 @@
       "fingerprint": "053f23f065b0a788"
     },
     "github_repository:https://github.com/Aayush9029/petal": {
-      "last_seen": "2026-09-15",
+      "last_seen": "2026-12-07",
       "fingerprint": "def3157c3f83de10"
     },
     "github_repository:https://github.com/risa-labs-inc/BossConsole": {
@@ -3642,7 +3642,7 @@
       "fingerprint": "093a959ec8e43adf"
     },
     "hf_space:https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster": {
-      "last_seen": "2026-09-16",
+      "last_seen": "2026-12-07",
       "fingerprint": "d35b1252805401be"
     },
     "github_repository:https://github.com/plmbr/notebook-intelligence": {
@@ -3742,7 +3742,7 @@
       "fingerprint": "32af507e2d1850c7"
     },
     "github_repository:https://github.com/dengxibo/sumatrapdf-plus": {
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-07",
       "fingerprint": "909597cb080124e1"
     },
     "github_repository:https://github.com/fabio-rovai/open-ontologies": {
@@ -4026,7 +4026,7 @@
       "fingerprint": "7c71905832ec5225"
     },
     "github_repository:https://github.com/FB208/OpenBidKit_Yibiao": {
-      "last_seen": "2026-11-06",
+      "last_seen": "2026-12-07",
       "fingerprint": "839c5f7cccfafd62"
     },
     "github_repository:https://github.com/autonomous-ai/autonomous-os": {
@@ -4138,7 +4138,7 @@
       "fingerprint": "86b917667b464071"
     },
     "github_repository:https://github.com/leon-ai/leon": {
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-07",
       "fingerprint": "2bbde92ccf0cbf6b"
     },
     "github_repository:https://github.com/ascending-llc/jarvis-registry": {
@@ -4434,11 +4434,11 @@
       "fingerprint": "4dd59c3c4f86283a"
     },
     "github_repository:https://github.com/shaharia-lab/slackcli": {
-      "last_seen": "2026-10-09",
+      "last_seen": "2026-12-07",
       "fingerprint": "1cce8df68d958a0f"
     },
     "github_repository:https://github.com/engasnm111/lnwjud": {
-      "last_seen": "2026-10-09",
+      "last_seen": "2026-12-07",
       "fingerprint": "1fcfb7202df42012"
     },
     "github_repository:https://github.com/BryceWG/BiBi-Keyboard": {
@@ -5098,7 +5098,7 @@
       "fingerprint": "bf2c87f25eb9b6d6"
     },
     "github_repository:https://github.com/tangency-labs/solidcraft": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-07",
       "fingerprint": "6240c2c6d2ad9655"
     },
     "github_repository:https://github.com/gnh1201/welsonjs": {
@@ -5202,7 +5202,7 @@
       "fingerprint": "9e413318d4ca87d6"
     },
     "official_repository:https://github.com/huggingface/deep-rl-class": {
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-07",
       "fingerprint": "40e42d104c86fe74"
     },
     "hf_model:https://huggingface.co/models/abenzerps/Qwen-Image-2.1-Turbo-Quantized": {
@@ -6104,6 +6104,46 @@
     "hf_space:https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing": {
       "last_seen": "2026-12-04",
       "fingerprint": "0c84fb000950305f"
+    },
+    "github_repository:https://github.com/deviffyy/OpenQuota": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "ea2eb00dce3d74fb"
+    },
+    "github_repository:https://github.com/gsamat/amanu": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "d971a2a99561bd93"
+    },
+    "github_repository:https://github.com/tarpetos/mimvox": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "b9235c2c3052d7f0"
+    },
+    "github_repository:https://github.com/Windsander/Mebular": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "f64ea43cc3642766"
+    },
+    "github_repository:https://github.com/respanai/respan-gateway": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "2f31742e05b9a060"
+    },
+    "github_repository:https://github.com/rocketride-org/rocketride-server": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "5687b843dd5bc6b9"
+    },
+    "hf_model:https://huggingface.co/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "d4f35dbad6a0a7ef"
+    },
+    "hf_model:https://huggingface.co/models/Qwen/Qwen4-35B-A3B-FP8": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "94a5063c62f02179"
+    },
+    "hf_model:https://huggingface.co/models/google/medgemma-2-26B-A4B-it": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "cc64cb0574e374c2"
+    },
+    "hf_model:https://huggingface.co/models/google/medgemma-2-E4B-it": {
+      "last_seen": "2026-12-07",
+      "fingerprint": "33349e1c9b14e1d1"
     }
   }
 }

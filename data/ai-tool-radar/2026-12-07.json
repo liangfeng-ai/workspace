@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:20:24.700904+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 26,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/huggingface/deep-rl-class",
+      "kind": "official_repository",
+      "name": "huggingface/deep-rl-class",
+      "url": "https://github.com/huggingface/deep-rl-class",
+      "provider": "huggingface",
+      "description": "This repo contains the Hugging Face Deep Reinforcement Learning Course.",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 5115,
+        "pushed_at": "2026-11-17T06:24:34Z",
+        "updated_at": "2026-12-07T04:06:17Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "40e42d104c86fe74",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/promptfoo/promptfoo",
+      "kind": "github_repository",
+      "name": "promptfoo/promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "provider": "GitHub",
+      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 28083,
+        "forks": 2945,
+        "pushed_at": "2026-12-07T04:19:18Z",
+        "updated_at": "2026-12-07T04:02:06Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "517fefaefa4c0acf",
+        "novel": false,
+        "dedup_age_days": 35
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/tangency-labs/solidcraft",
+      "kind": "github_repository",
+      "name": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "provider": "GitHub",
+      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 20208,
+        "forks": 2905,
+        "pushed_at": "2026-12-07T04:18:05Z",
+        "updated_at": "2026-12-07T04:17:46Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "6240c2c6d2ad9655",
+        "novel": false,
+        "dedup_age_days": 35
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/rocketride-org/rocketride-server",
+      "kind": "github_repository",
+      "name": "rocketride-org/rocketride-server",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "provider": "GitHub",
+      "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 19915,
+        "forks": 8605,
+        "pushed_at": "2026-12-07T04:19:13Z",
+        "updated_at": "2026-12-07T04:08:58Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "5687b843dd5bc6b9",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/leon-ai/leon",
+      "kind": "github_repository",
+      "name": "leon-ai/leon",
+      "url": "https://github.com/leon-ai/leon",
+      "provider": "GitHub",
+      "description": "🧠 Leon is your open-source personal assistant.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 17763,
+        "forks": 1495,
+        "pushed_at": "2026-12-07T04:01:55Z",
+        "updated_at": "2026-12-06T14:14:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2bbde92ccf0cbf6b",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/RapidAI/RapidOCR",
+      "kind": "github_repository",
+      "name": "RapidAI/RapidOCR",
+      "url": "https://github.com/RapidAI/RapidOCR",
+      "provider": "GitHub",
+      "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 8726,
+        "forks": 791,
+        "pushed_at": "2026-12-07T03:29:35Z",
+        "updated_at": "2026-12-07T04:01:07Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9e4f350fffecc054",
+        "novel": false,
+        "dedup_age_days": 83
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+      "kind": "hf_space",
+      "name": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+      "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 3873,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d35b1252805401be",
+        "novel": false,
+        "dedup_age_days": 82
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/FB208/OpenBidKit_Yibiao",
+      "kind": "github_repository",
+      "name": "FB208/OpenBidKit_Yibiao",
+      "url": "https://github.com/FB208/OpenBidKit_Yibiao",
+      "provider": "GitHub",
+      "description": "开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3445,
+        "forks": 902,
+        "pushed_at": "2026-12-07T04:17:25Z",
+        "updated_at": "2026-12-07T02:03:39Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "839c5f7cccfafd62",
+        "novel": false,
+        "dedup_age_days": 31
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/r3gm/wan2-2-fp8da-aoti-preview",
+      "kind": "hf_space",
+      "name": "r3gm/wan2-2-fp8da-aoti-preview",
+      "url": "https://huggingface.co/spaces/r3gm/wan2-2-fp8da-aoti-preview",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 3291,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "608decf7243866a3",
+        "novel": false,
+        "dedup_age_days": 77
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/handy-computer/transcribe.cpp",
+      "kind": "github_repository",
+      "name": "handy-computer/transcribe.cpp",
+      "url": "https://github.com/handy-computer/transcribe.cpp",
+      "provider": "GitHub",
+      "description": "ggml speech-to-text inference for 16+ model families",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2236,
+        "forks": 185,
+        "pushed_at": "2026-12-07T03:32:51Z",
+        "updated_at": "2026-12-06T20:10:07Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "bc8754fe7146b6cb",
+        "novel": false,
+        "dedup_age_days": 74
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/respanai/respan-gateway",
+      "kind": "github_repository",
+      "name": "respanai/respan-gateway",
+      "url": "https://github.com/respanai/respan-gateway",
+      "provider": "GitHub",
+      "description": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1287,
+        "forks": 201,
+        "pushed_at": "2026-12-07T04:16:51Z",
+        "updated_at": "2026-12-07T03:11:15Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2f31742e05b9a060",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/tarpetos/mimvox",
+      "kind": "github_repository",
+      "name": "tarpetos/mimvox",
+      "url": "https://github.com/tarpetos/mimvox",
+      "provider": "GitHub",
+      "description": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1157,
+        "forks": 113,
+        "pushed_at": "2026-12-07T03:20:21Z",
+        "updated_at": "2026-12-07T04:15:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b9235c2c3052d7f0",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "kind": "hf_model",
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/models/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "abliteration",
+        "atomic-chat",
+        "base_model:quantized:qwen/qwen4-35b-a3b",
+        "base_model:qwen/qwen4-35b-a3b",
+        "conversational",
+        "endpoints_compatible",
+        "gguf",
+        "image-text-to-text",
+        "imatrix",
+        "license:apache-2.0",
+        "llama.cpp",
+        "qwen4",
+        "region:us",
+        "uncensored"
+      ],
+      "input_output": "image-text-to-text -> inference result",
+      "signals": {
+        "downloads": 1876298,
+        "likes": 1119,
+        "updated_at": null,
+        "pipeline_tag": "image-text-to-text"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d4f35dbad6a0a7ef",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/dengxibo/sumatrapdf-plus",
+      "kind": "github_repository",
+      "name": "dengxibo/sumatrapdf-plus",
+      "url": "https://github.com/dengxibo/sumatrapdf-plus",
+      "provider": "GitHub",
+      "description": "SumatraPDF fork: Chinese EPUB/MOBI, smart PDF dark mode, OCR, TTS, offline dictionary.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1047,
+        "forks": 51,
+        "pushed_at": "2026-12-07T03:22:19Z",
+        "updated_at": "2026-12-06T11:36:49Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "909597cb080124e1",
+        "novel": false,
+        "dedup_age_days": 42
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/Qwen/Qwen4-35B-A3B-FP8",
+      "kind": "hf_model",
+      "name": "Qwen/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/models/Qwen/Qwen4-35B-A3B-FP8",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "base_model:quantized:qwen/qwen4-35b-a3b",
+        "base_model:qwen/qwen4-35b-a3b",
+        "endpoints_compatible",
+        "fp8",
+        "image-text-to-text",
+        "license:apache-2.0",
+        "qwen4_moe",
+        "region:us",
+        "safetensors",
+        "transformers"
+      ],
+      "input_output": "image-text-to-text -> inference result",
+      "signals": {
+        "downloads": 62978,
+        "likes": 556,
+        "updated_at": null,
+        "pipeline_tag": "image-text-to-text"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "94a5063c62f02179",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/google/medgemma-2-26B-A4B-it",
+      "kind": "hf_model",
+      "name": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/models/google/medgemma-2-26B-A4B-it",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "arxiv:1605.01397",
+        "arxiv:1909.06146",
+        "arxiv:2009.13081",
+        "arxiv:2102.09542",
+        "arxiv:2203.14371",
+        "arxiv:2308.16458",
+        "arxiv:2404.05590",
+        "arxiv:2405.03162",
+        "arxiv:2410.21591",
+        "arxiv:2411.15640",
+        "arxiv:2412.19260",
+        "arxiv:2505.11733",
+        "arxiv:2506.04405",
+        "arxiv:2510.01179",
+        "arxiv:2511.15718",
+        "arxiv:2601.13918",
+        "arxiv:2603.09018",
+        "arxiv:2604.05081",
+        "arxiv:2605.20176",
+        "conversational",
+        "endpoints_compatible",
+        "gemma4",
+        "image-text-to-text",
+        "license:other",
+        "region:us",
+        "safetensors",
+        "transformers"
+      ],
+      "input_output": "image-text-to-text -> inference result",
+      "signals": {
+        "downloads": 5446,
+        "likes": 471,
+        "updated_at": null,
+        "pipeline_tag": "image-text-to-text"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "cc64cb0574e374c2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ZumingHuang/awesome-ocr-resources",
+      "kind": "github_repository",
+      "name": "ZumingHuang/awesome-ocr-resources",
+      "url": "https://github.com/ZumingHuang/awesome-ocr-resources",
+      "provider": "GitHub",
+      "description": "A collection of resources (including the papers and datasets) of OCR (Optical Character Recognition).",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 448,
+        "forks": 81,
+        "pushed_at": "2026-12-07T03:45:23Z",
+        "updated_at": "2026-12-07T03:49:22Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "57db755a418e1686",
+        "novel": false,
+        "dedup_age_days": 35
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Windsander/Mebular",
+      "kind": "github_repository",
+      "name": "Windsander/Mebular",
+      "url": "https://github.com/Windsander/Mebular",
+      "provider": "GitHub",
+      "description": "🌌 Mebular 忆云 · 智能体共享记忆与任务协作 | One shared memory and task graph for all your AI agents and devices: automatic or on-demand, secure, controllable, and decentralized!",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 427,
+        "forks": 79,
+        "pushed_at": "2026-12-07T04:18:54Z",
+        "updated_at": "2026-12-07T04:11:21Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f64ea43cc3642766",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/cortexkit/aft",
+      "kind": "github_repository",
+      "name": "cortexkit/aft",
+      "url": "https://github.com/cortexkit/aft",
+      "provider": "GitHub",
+      "description": "Give your agent a proper IDE and OS. The sensorimotor cortex for coding agents (OpenCode + Pi), part of CortexKit: symbol-aware edits, semantic search, code health, fast grep/glob, bash compression, background tasks, PTY.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 353,
+        "forks": 50,
+        "pushed_at": "2026-12-07T03:52:23Z",
+        "updated_at": "2026-12-06T16:43:19Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "70dbcf012b818d56",
+        "novel": false,
+        "dedup_age_days": 42
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Dicklesworthstone/franken_ocr",
+      "kind": "github_repository",
+      "name": "Dicklesworthstone/franken_ocr",
+      "url": "https://github.com/Dicklesworthstone/franken_ocr",
+      "provider": "GitHub",
+      "description": "Pure-Rust, CPU-only OCR engine for Baidu Unlimited-OCR, a 3B mixture-of-experts vision-language model derived from DeepSeek-OCR, and related models, with custom int8 kernels: no ML framework, Python, or GPU.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 350,
+        "forks": 42,
+        "pushed_at": "2026-12-07T04:19:37Z",
+        "updated_at": "2026-12-03T11:25:47Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "33b4105fb78c45ed",
+        "novel": false,
+        "dedup_age_days": 39
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/google/medgemma-2-E4B-it",
+      "kind": "hf_model",
+      "name": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/models/google/medgemma-2-E4B-it",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "any-to-any",
+        "arxiv:1605.01397",
+        "arxiv:1909.06146",
+        "arxiv:2009.13081",
+        "arxiv:2102.09542",
+        "arxiv:2203.14371",
+        "arxiv:2308.16458",
+        "arxiv:2404.05590",
+        "arxiv:2405.03162",
+        "arxiv:2410.21591",
+        "arxiv:2411.15640",
+        "arxiv:2412.19260",
+        "arxiv:2505.11733",
+        "arxiv:2506.04405",
+        "arxiv:2510.01179",
+        "arxiv:2511.15718",
+        "arxiv:2601.13918",
+        "arxiv:2603.09018",
+        "arxiv:2604.05081",
+        "arxiv:2605.20176",
+        "endpoints_compatible",
+        "gemma4",
+        "image-text-to-text",
+        "license:other",
+        "region:us",
+        "safetensors",
+        "transformers"
+      ],
+      "input_output": "any-to-any -> inference result",
+      "signals": {
+        "downloads": 4575,
+        "likes": 326,
+        "updated_at": null,
+        "pipeline_tag": "any-to-any"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "33349e1c9b14e1d1",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/shaharia-lab/slackcli",
+      "kind": "github_repository",
+      "name": "shaharia-lab/slackcli",
+      "url": "https://github.com/shaharia-lab/slackcli",
+      "provider": "GitHub",
+      "description": "Slack CLI for humans and AI agents. Read, send, search and reply across one or many Slack workspaces from the terminal. No Slack app needed.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 304,
+        "forks": 75,
+        "pushed_at": "2026-12-07T03:18:28Z",
+        "updated_at": "2026-12-05T02:38:10Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1cce8df68d958a0f",
+        "novel": false,
+        "dedup_age_days": 59
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Aayush9029/petal",
+      "kind": "github_repository",
+      "name": "Aayush9029/petal",
+      "url": "https://github.com/Aayush9029/petal",
+      "provider": "GitHub",
+      "description": "Petal is a native macOS menu bar app for fast, local-first audio transcription.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 280,
+        "forks": 14,
+        "pushed_at": "2026-12-07T04:01:39Z",
+        "updated_at": "2026-11-21T04:44:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "def3157c3f83de10",
+        "novel": false,
+        "dedup_age_days": 83
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/gsamat/amanu",
+      "kind": "github_repository",
+      "name": "gsamat/amanu",
+      "url": "https://github.com/gsamat/amanu",
+      "provider": "GitHub",
+      "description": "Records and transcribes online meetings. Automatically",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 262,
+        "forks": 53,
+        "pushed_at": "2026-12-07T03:51:24Z",
+        "updated_at": "2026-12-04T13:25:37Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d971a2a99561bd93",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/deviffyy/OpenQuota",
+      "kind": "github_repository",
+      "name": "deviffyy/OpenQuota",
+      "url": "https://github.com/deviffyy/OpenQuota",
+      "provider": "GitHub",
+      "description": "Open-source, cross-platform tracker for AI coding usage, limits, reset times, and spend.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 254,
+        "forks": 36,
+        "pushed_at": "2026-12-07T03:36:21Z",
+        "updated_at": "2026-12-06T20:33:41Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "ea2eb00dce3d74fb",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/engasnm111/lnwjud",
+      "kind": "github_repository",
+      "name": "engasnm111/lnwjud",
+      "url": "https://github.com/engasnm111/lnwjud",
+      "provider": "GitHub",
+      "description": "lnwjud — local AI-agent runtime & MCP gateway (Rust + Tauri, original React UI)",
+      "capability_tags": [
+        "ai-agents",
+        "ai-tools",
+        "mcp",
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 212,
+        "forks": 90,
+        "pushed_at": "2026-12-07T04:20:15Z",
+        "updated_at": "2026-11-30T08:14:00Z",
+        "archived": false,
+        "source_count": 4
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1fcfb7202df42012",
+        "novel": false,
+        "dedup_age_days": 59
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
