@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:18:25.313493+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 25,
+  "candidates": [
+    {
+      "id": "github_repository:https://github.com/langchain-ai/langchain",
+      "kind": "github_repository",
+      "name": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "provider": "GitHub",
+      "description": "The agent engineering platform.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 150509,
+        "forks": 25246,
+        "pushed_at": "2026-12-08T08:10:56Z",
+        "updated_at": "2026-12-08T08:17:16Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "73e858f6bb99f293",
+        "novel": false,
+        "dedup_age_days": 92
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/lobehub/lobehub",
+      "kind": "github_repository",
+      "name": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "provider": "GitHub",
+      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 86516,
+        "forks": 16409,
+        "pushed_at": "2026-12-08T08:15:26Z",
+        "updated_at": "2026-12-08T08:14:31Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "6aec81c7117bc347",
+        "novel": false,
+        "dedup_age_days": 48
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/bytedance/deer-flow",
+      "kind": "github_repository",
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "provider": "GitHub",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 86253,
+        "forks": 12201,
+        "pushed_at": "2026-12-08T08:17:33Z",
+        "updated_at": "2026-12-08T08:17:44Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a6eaf81c770a1f48",
+        "novel": false,
+        "dedup_age_days": 36
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/tesseract-ocr/tesseract",
+      "kind": "github_repository",
+      "name": "tesseract-ocr/tesseract",
+      "url": "https://github.com/tesseract-ocr/tesseract",
+      "provider": "GitHub",
+      "description": "Tesseract Open Source OCR Engine (main repository)",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 77831,
+        "forks": 10939,
+        "pushed_at": "2026-12-08T07:13:30Z",
+        "updated_at": "2026-12-08T07:28:33Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "17d5141b7012b317",
+        "novel": false,
+        "dedup_age_days": 50
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/JCodesMore/ai-website-cloner-template",
+      "kind": "github_repository",
+      "name": "JCodesMore/ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "provider": "GitHub",
+      "description": "Clone any website with one command using AI coding agents",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 40860,
+        "forks": 6054,
+        "pushed_at": "2026-12-08T07:27:44Z",
+        "updated_at": "2026-12-08T08:18:02Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "565cfc9c0903ed3e",
+        "novel": false,
+        "dedup_age_days": 81
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/QuentinFuxa/WhisperLiveKit",
+      "kind": "github_repository",
+      "name": "QuentinFuxa/WhisperLiveKit",
+      "url": "https://github.com/QuentinFuxa/WhisperLiveKit",
+      "provider": "GitHub",
+      "description": "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 11342,
+        "forks": 1172,
+        "pushed_at": "2026-12-08T08:11:55Z",
+        "updated_at": "2026-12-08T03:23:35Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "11212beb66ced0b3",
+        "novel": false,
+        "dedup_age_days": 90
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/beenuar/AiSOC",
+      "kind": "github_repository",
+      "name": "beenuar/AiSOC",
+      "url": "https://github.com/beenuar/AiSOC",
+      "provider": "GitHub",
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 9740,
+        "forks": 954,
+        "pushed_at": "2026-12-08T08:17:09Z",
+        "updated_at": "2026-12-08T08:17:52Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "93de5a43f0931409",
+        "novel": false,
+        "dedup_age_days": 47
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/STranslate/STranslate",
+      "kind": "github_repository",
+      "name": "STranslate/STranslate",
+      "url": "https://github.com/STranslate/STranslate",
+      "provider": "GitHub",
+      "description": "A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用即走的翻译、OCR工具",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 8849,
+        "forks": 482,
+        "pushed_at": "2026-12-08T06:55:15Z",
+        "updated_at": "2026-12-08T07:39:45Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "22e15e61085b4d92",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/agavra/tuicr",
+      "kind": "github_repository",
+      "name": "agavra/tuicr",
+      "url": "https://github.com/agavra/tuicr",
+      "provider": "GitHub",
+      "description": "a code review TUI with vim keybindings",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3754,
+        "forks": 366,
+        "pushed_at": "2026-12-08T07:21:48Z",
+        "updated_at": "2026-12-08T06:40:53Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f78de16e646117d3",
+        "novel": false,
+        "dedup_age_days": 91
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/AnalyseDeCircuit/oxideterm",
+      "kind": "github_repository",
+      "name": "AnalyseDeCircuit/oxideterm",
+      "url": "https://github.com/AnalyseDeCircuit/oxideterm",
+      "provider": "GitHub",
+      "description": "SSH, Mosh, SFTP, Docker, Serial, Telnet, BLE, RDP/VNC/SPICE, SSH tunnels, built-in IDE & AI/MCP in one native window — Rust + GPUI, no GC, no WebView, no telemetry.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2160,
+        "forks": 190,
+        "pushed_at": "2026-12-08T08:04:00Z",
+        "updated_at": "2026-12-08T07:57:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "476e46541fac9611",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Muesli-HQ/muesli",
+      "kind": "github_repository",
+      "name": "Muesli-HQ/muesli",
+      "url": "https://github.com/Muesli-HQ/muesli",
+      "provider": "GitHub",
+      "description": "Muesli: agent-native local meeting transcription + dictation for macOS (Granola + WisprFlow + Littlebird alternative)",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1708,
+        "forks": 162,
+        "pushed_at": "2026-12-08T07:20:55Z",
+        "updated_at": "2026-12-08T08:18:09Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "6b0dd337a7290861",
+        "novel": false,
+        "dedup_age_days": 105
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/HG-ha/MTools",
+      "kind": "github_repository",
+      "name": "HG-ha/MTools",
+      "url": "https://github.com/HG-ha/MTools",
+      "provider": "GitHub",
+      "description": "MTools 是一个功能强大的多功能桌面应用程序，集成了音视频处理、图片编辑、文本操作和编码工具，内置AI增强功能，并提供本地 MCP 服务。旨在简化您的工作流程，提升生产效率",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1396,
+        "forks": 137,
+        "pushed_at": "2026-12-08T08:12:04Z",
+        "updated_at": "2026-12-08T07:39:21Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "22cc93ef0d80b86b",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/miuuyy/Octopus-SI-OS",
+      "kind": "github_repository",
+      "name": "miuuyy/Octopus-SI-OS",
+      "url": "https://github.com/miuuyy/Octopus-SI-OS",
+      "provider": "GitHub",
+      "description": "A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1219,
+        "forks": 136,
+        "pushed_at": "2026-12-08T08:11:17Z",
+        "updated_at": "2026-12-08T08:17:50Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c63d24414509b3a7",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/VersusControl/versus-incident",
+      "kind": "github_repository",
+      "name": "VersusControl/versus-incident",
+      "url": "https://github.com/VersusControl/versus-incident",
+      "provider": "GitHub",
+      "description": "The self-hosted AI SRE agent. You don't have to monitor your systems alone. Versus Incident will keep track of your services, applications, and systems, detect new or unexpected problems, and provide your team with the evidence needed to investigate.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 979,
+        "forks": 179,
+        "pushed_at": "2026-12-08T07:26:35Z",
+        "updated_at": "2026-12-07T03:10:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "64171e1daf3e185a",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "kind": "hf_model",
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "arxiv:2604.18556",
+        "arxiv:2605.00649",
+        "base_model:quantized:qwen/qwen4-35b-a3b",
+        "base_model:qwen/qwen4-35b-a3b",
+        "gguf",
+        "gsq",
+        "image-text-to-text",
+        "ist-daslab",
+        "license:apache-2.0",
+        "mixed-precision",
+        "moe",
+        "quantization",
+        "qwen4",
+        "rco",
+        "region:us"
+      ],
+      "input_output": "image-text-to-text -> inference result",
+      "signals": {
+        "downloads": 491350,
+        "likes": 907,
+        "updated_at": null,
+        "pipeline_tag": "image-text-to-text"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "cbe12e5847e9a3a5",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/coipond/coi",
+      "kind": "github_repository",
+      "name": "coipond/coi",
+      "url": "https://github.com/coipond/coi",
+      "provider": "GitHub",
+      "description": "Give the agent a machine. Just not yours. Each AI coding agent gets its own isolated machine with root, Docker, and systemd - active defense detects and stops threats automatically.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 811,
+        "forks": 69,
+        "pushed_at": "2026-12-08T08:02:28Z",
+        "updated_at": "2026-12-08T04:19:15Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f4e61faa6bb1f006",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/humanfia/humanize",
+      "kind": "github_repository",
+      "name": "humanfia/humanize",
+      "url": "https://github.com/humanfia/humanize",
+      "provider": "GitHub",
+      "description": "The agent flow system for token maxxing.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 475,
+        "forks": 58,
+        "pushed_at": "2026-12-08T08:13:13Z",
+        "updated_at": "2026-12-08T08:13:57Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "21a774a0ed6c4401",
+        "novel": false,
+        "dedup_age_days": 53
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/nobell001/YES-BD2",
+      "kind": "github_repository",
+      "name": "nobell001/YES-BD2",
+      "url": "https://github.com/nobell001/YES-BD2",
+      "provider": "GitHub",
+      "description": "Brown Dust 2 (BD2) PC automation tool: daily tasks, map runs, trading, Fiend Hunt. 棕色塵埃2 PC 自動化工具",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 387,
+        "forks": 8,
+        "pushed_at": "2026-12-08T08:18:05Z",
+        "updated_at": "2026-12-08T08:07:31Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "0828adf2e1c5f340",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/CohereLabs/cohere-transcribe-2.0",
+      "kind": "hf_model",
+      "name": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/models/CohereLabs/cohere-transcribe-2.0",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "ar",
+        "audio",
+        "automatic-speech-recognition",
+        "cohere_asr_v2",
+        "de",
+        "el",
+        "en",
+        "endpoints_compatible",
+        "es",
+        "forced-alignment",
+        "fr",
+        "hf-asr-leaderboard",
+        "it",
+        "ja",
+        "ko",
+        "license:apache-2.0",
+        "nl",
+        "pl",
+        "pt",
+        "region:us",
+        "safetensors",
+        "speech-recognition",
+        "transcription",
+        "transformers",
+        "vi",
+        "word-timestamps",
+        "zh"
+      ],
+      "input_output": "automatic-speech-recognition -> inference result",
+      "signals": {
+        "downloads": 10,
+        "likes": 310,
+        "updated_at": null,
+        "pipeline_tag": "automatic-speech-recognition"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7d421f74b4887313",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/AMD-AGI/Hyperloom",
+      "kind": "github_repository",
+      "name": "AMD-AGI/Hyperloom",
+      "url": "https://github.com/AMD-AGI/Hyperloom",
+      "provider": "GitHub",
+      "description": "An agentic system that auto-optimizes LLM workloads on AMD GPUs.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 305,
+        "forks": 100,
+        "pushed_at": "2026-12-08T08:11:39Z",
+        "updated_at": "2026-12-08T07:03:47Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "85f063b981232068",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/MongLong0214/logic-pro-mcp",
+      "kind": "github_repository",
+      "name": "MongLong0214/logic-pro-mcp",
+      "url": "https://github.com/MongLong0214/logic-pro-mcp",
+      "provider": "GitHub",
+      "description": "Local MCP server for stateful, fail-closed Logic Pro control and live project readback.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 240,
+        "forks": 53,
+        "pushed_at": "2026-12-08T08:17:00Z",
+        "updated_at": "2026-12-08T04:17:27Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "6787b7645926ba63",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Anton2025-11-06/DRAGON-AI",
+      "kind": "github_repository",
+      "name": "Anton2025-11-06/DRAGON-AI",
+      "url": "https://github.com/Anton2025-11-06/DRAGON-AI",
+      "provider": "GitHub",
+      "description": "🐉 DRAGON-AI — is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 213,
+        "forks": 8,
+        "pushed_at": "2026-12-08T06:57:06Z",
+        "updated_at": "2026-12-06T19:19:58Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c16d946184463fb2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/devkitshq/notifkit",
+      "kind": "github_repository",
+      "name": "devkitshq/notifkit",
+      "url": "https://github.com/devkitshq/notifkit",
+      "provider": "GitHub",
+      "description": "Self-hosted notification infrastructure for product notifications. One notify() call handles email, SMS, push, etc, with preferences, quiet hours, retries, fallback, scheduling, workflows, and delivery logs built in.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 206,
+        "forks": 20,
+        "pushed_at": "2026-12-08T08:15:40Z",
+        "updated_at": "2026-12-08T07:25:49Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "4258e7c8ad40efe0",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+      "kind": "hf_space",
+      "name": "hf-Asdqqq/wan2-2-i2v-v3",
+      "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 42,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "364e373ec32f909f",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+      "kind": "hf_space",
+      "name": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 41,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "cd9cd46b63e7ef51",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}

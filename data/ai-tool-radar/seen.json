@@ -770,7 +770,7 @@
       "fingerprint": "519ae24dd1ce20f0"
     },
     "github_repository:https://github.com/STranslate/STranslate": {
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-08",
       "fingerprint": "22e15e61085b4d92"
     },
     "github_repository:https://github.com/karolswdev/HoldSpeak": {
@@ -974,7 +974,7 @@
       "fingerprint": "bda441f024851353"
     },
     "github_repository:https://github.com/bytedance/deer-flow": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-08",
       "fingerprint": "a6eaf81c770a1f48"
     },
     "github_repository:https://github.com/monarchjuno/tradingcodex": {
@@ -1042,7 +1042,7 @@
       "fingerprint": "4cb43c7eea4d3666"
     },
     "github_repository:https://github.com/Muesli-HQ/muesli": {
-      "last_seen": "2026-08-25",
+      "last_seen": "2026-12-08",
       "fingerprint": "6b0dd337a7290861"
     },
     "github_repository:https://github.com/HeyWillow/willow": {
@@ -1254,7 +1254,7 @@
       "fingerprint": "dac09e7c43f386df"
     },
     "github_repository:https://github.com/tesseract-ocr/tesseract": {
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-08",
       "fingerprint": "17d5141b7012b317"
     },
     "github_repository:https://github.com/eikek/docspell": {
@@ -1826,7 +1826,7 @@
       "fingerprint": "434443c110248eeb"
     },
     "github_repository:https://github.com/langchain-ai/langchain": {
-      "last_seen": "2026-09-07",
+      "last_seen": "2026-12-08",
       "fingerprint": "73e858f6bb99f293"
     },
     "github_repository:https://github.com/antflydb/antfly": {
@@ -1870,7 +1870,7 @@
       "fingerprint": "dc7b9c5034710c40"
     },
     "github_repository:https://github.com/agavra/tuicr": {
-      "last_seen": "2026-09-08",
+      "last_seen": "2026-12-08",
       "fingerprint": "f78de16e646117d3"
     },
     "github_repository:https://github.com/zelon88/HRConvert2": {
@@ -1954,7 +1954,7 @@
       "fingerprint": "a0ae692fb5b4e932"
     },
     "github_repository:https://github.com/lobehub/lobehub": {
-      "last_seen": "2026-10-21",
+      "last_seen": "2026-12-08",
       "fingerprint": "6aec81c7117bc347"
     },
     "github_repository:https://github.com/Brhiza/mingyu": {
@@ -3362,7 +3362,7 @@
       "fingerprint": "97f3e631284247f5"
     },
     "github_repository:https://github.com/QuentinFuxa/WhisperLiveKit": {
-      "last_seen": "2026-09-09",
+      "last_seen": "2026-12-08",
       "fingerprint": "11212beb66ced0b3"
     },
     "github_repository:https://github.com/redhat-et/ripwire": {
@@ -3710,7 +3710,7 @@
       "fingerprint": "e76ba59fee741055"
     },
     "github_repository:https://github.com/JCodesMore/ai-website-cloner-template": {
-      "last_seen": "2026-09-18",
+      "last_seen": "2026-12-08",
       "fingerprint": "565cfc9c0903ed3e"
     },
     "github_repository:https://github.com/mrpulor-gh/nuphus-mcp": {
@@ -4666,7 +4666,7 @@
       "fingerprint": "449f0310a0429eaa"
     },
     "github_repository:https://github.com/humanfia/humanize": {
-      "last_seen": "2026-10-16",
+      "last_seen": "2026-12-08",
       "fingerprint": "21a774a0ed6c4401"
     },
     "official_repository:https://github.com/mistralai/timestral": {
@@ -4850,7 +4850,7 @@
       "fingerprint": "42999212d116a522"
     },
     "github_repository:https://github.com/beenuar/AiSOC": {
-      "last_seen": "2026-10-22",
+      "last_seen": "2026-12-08",
       "fingerprint": "93de5a43f0931409"
     },
     "github_repository:https://github.com/xerj-org/xerj": {
@@ -5218,7 +5218,7 @@
       "fingerprint": "1b5a69ad4a8df59d"
     },
     "github_repository:https://github.com/AnalyseDeCircuit/oxideterm": {
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-08",
       "fingerprint": "476e46541fac9611"
     },
     "github_repository:https://github.com/zilliztech/memsearch": {
@@ -6144,6 +6144,58 @@
     "hf_model:https://huggingface.co/models/google/medgemma-2-E4B-it": {
       "last_seen": "2026-12-07",
       "fingerprint": "33349e1c9b14e1d1"
+    },
+    "github_repository:https://github.com/coipond/coi": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "f4e61faa6bb1f006"
+    },
+    "github_repository:https://github.com/VersusControl/versus-incident": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "64171e1daf3e185a"
+    },
+    "github_repository:https://github.com/nobell001/YES-BD2": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "0828adf2e1c5f340"
+    },
+    "github_repository:https://github.com/Anton2025-11-06/DRAGON-AI": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "c16d946184463fb2"
+    },
+    "github_repository:https://github.com/MongLong0214/logic-pro-mcp": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "6787b7645926ba63"
+    },
+    "github_repository:https://github.com/devkitshq/notifkit": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "4258e7c8ad40efe0"
+    },
+    "github_repository:https://github.com/HG-ha/MTools": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "22cc93ef0d80b86b"
+    },
+    "github_repository:https://github.com/miuuyy/Octopus-SI-OS": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "c63d24414509b3a7"
+    },
+    "github_repository:https://github.com/AMD-AGI/Hyperloom": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "85f063b981232068"
+    },
+    "hf_model:https://huggingface.co/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "cbe12e5847e9a3a5"
+    },
+    "hf_model:https://huggingface.co/models/CohereLabs/cohere-transcribe-2.0": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "7d421f74b4887313"
+    },
+    "hf_space:https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "cd9cd46b63e7ef51"
+    },
+    "hf_space:https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3": {
+      "last_seen": "2026-12-08",
+      "fingerprint": "364e373ec32f909f"
     }
   }
 }
