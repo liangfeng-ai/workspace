@@ -238,7 +238,7 @@
       "fingerprint": "9c3de148d4ed44e0"
     },
     "official_repository:https://github.com/groq/kustomize-lint": {
-      "last_seen": "2026-09-22",
+      "last_seen": "2026-12-09",
       "fingerprint": "b63b3dd74bc8dade"
     },
     "official_repository:https://github.com/openai/codex": {
@@ -858,7 +858,7 @@
       "fingerprint": "1b51eea56b0829ce"
     },
     "official_repository:https://github.com/huggingface/smolagents": {
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-09",
       "fingerprint": "188634f04cdf1679"
     },
     "hf_model:https://huggingface.co/models/DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF": {
@@ -990,7 +990,7 @@
       "fingerprint": "995981aca03f2fd4"
     },
     "official_repository:https://github.com/openai/orchard": {
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-09",
       "fingerprint": "33a5edab97cff2d2"
     },
     "official_repository:https://github.com/huggingface/speech-to-speech": {
@@ -2398,7 +2398,7 @@
       "fingerprint": "d0705ba32a035cf7"
     },
     "official_repository:https://github.com/openai/openai-agents-js": {
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-09",
       "fingerprint": "30c18b0681efbc09"
     },
     "official_repository:https://github.com/huggingface/text-embeddings-inference": {
@@ -6196,6 +6196,10 @@
     "hf_space:https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3": {
       "last_seen": "2026-12-08",
       "fingerprint": "364e373ec32f909f"
+    },
+    "hf_model:https://huggingface.co/models/GensPI/Vidu-S3": {
+      "last_seen": "2026-12-09",
+      "fingerprint": "c47270b2d8dc2a86"
     }
   }
 }
