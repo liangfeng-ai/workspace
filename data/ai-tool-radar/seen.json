@@ -26,7 +26,7 @@
       "fingerprint": "58b449d020f6c941"
     },
     "github_repository:https://github.com/webbrain-one/webbrain": {
-      "last_seen": "2026-10-16",
+      "last_seen": "2026-12-10",
       "fingerprint": "ffabc82a3f480a29"
     },
     "github_repository:https://github.com/Gitlawb/openclaude": {
@@ -498,7 +498,7 @@
       "fingerprint": "f73e07ccd3b52335"
     },
     "github_repository:https://github.com/TypeWhisper/typewhisper-mac": {
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-10",
       "fingerprint": "21be25c577ceec48"
     },
     "github_repository:https://github.com/Blaizzy/mlx-audio-swift": {
@@ -758,7 +758,7 @@
       "fingerprint": "01ba1ac36b1e46ef"
     },
     "github_repository:https://github.com/y3owk1n/neru": {
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-10",
       "fingerprint": "de28a185635212eb"
     },
     "github_repository:https://github.com/dataelement/bisheng": {
@@ -818,7 +818,7 @@
       "fingerprint": "3d98e56cef163a9d"
     },
     "github_repository:https://github.com/Ikalus1988/MisakaNet": {
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-10",
       "fingerprint": "23fafb5b5b0377d2"
     },
     "github_repository:https://github.com/Canner/WrenAI": {
@@ -2562,7 +2562,7 @@
       "fingerprint": "a6b4145d522f0205"
     },
     "github_repository:https://github.com/labsai/EDDI": {
-      "last_seen": "2026-10-20",
+      "last_seen": "2026-12-10",
       "fingerprint": "c32be577b51ac4f0"
     },
     "github_repository:https://github.com/caura-ai/caura": {
@@ -2654,7 +2654,7 @@
       "fingerprint": "55fc066d6a40d880"
     },
     "github_repository:https://github.com/mkiol/dsnote": {
-      "last_seen": "2026-08-24",
+      "last_seen": "2026-12-10",
       "fingerprint": "0d92cb92901b4c0f"
     },
     "github_repository:https://github.com/razzant/claudexor": {
@@ -3338,7 +3338,7 @@
       "fingerprint": "60ed299b1d9fe274"
     },
     "official_repository:https://github.com/huggingface/funes": {
-      "last_seen": "2026-10-14",
+      "last_seen": "2026-12-10",
       "fingerprint": "0253bf6e213719f7"
     },
     "hf_model:https://huggingface.co/models/openbmb/MiniCPM5-2B": {
@@ -4378,7 +4378,7 @@
       "fingerprint": "7f3c7453596c0682"
     },
     "github_repository:https://github.com/langbot-app/LangBot": {
-      "last_seen": "2026-11-10",
+      "last_seen": "2026-12-10",
       "fingerprint": "b2dac87836418b83"
     },
     "github_repository:https://github.com/autonomous-ai/Physical-AI-Operating-System": {
@@ -4466,7 +4466,7 @@
       "fingerprint": "206b024ad55c12aa"
     },
     "github_repository:https://github.com/mozilla-ai/llamafile": {
-      "last_seen": "2026-10-12",
+      "last_seen": "2026-12-10",
       "fingerprint": "9a0a74e690def3a6"
     },
     "github_repository:https://github.com/nirholas/three.ws": {
@@ -4842,7 +4842,7 @@
       "fingerprint": "1f988b3e96073811"
     },
     "github_repository:https://github.com/laihenyi/NBLM2PPTX": {
-      "last_seen": "2026-10-22",
+      "last_seen": "2026-12-10",
       "fingerprint": "d145622076f4bc3e"
     },
     "github_repository:https://github.com/impossibleG/phorminx": {
@@ -6200,6 +6200,54 @@
     "hf_model:https://huggingface.co/models/GensPI/Vidu-S3": {
       "last_seen": "2026-12-09",
       "fingerprint": "c47270b2d8dc2a86"
+    },
+    "github_repository:https://github.com/CerealAxis/Nola-Translator": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "48816ba62afd6d30"
+    },
+    "github_repository:https://github.com/AI-WorkDeck/aiworkdeck": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "d84b920a9e0e821c"
+    },
+    "github_repository:https://github.com/tajirhas9/pdf2epub-ai": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "dba30df70c8e5a32"
+    },
+    "github_repository:https://github.com/dkaraush/tinyasr": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "813e664a2d82802c"
+    },
+    "github_repository:https://github.com/liebridunin1973/meshmuse": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "c762e0bf11eca9e8"
+    },
+    "github_repository:https://github.com/goat-si/goat": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "532f1adb70f263f7"
+    },
+    "github_repository:https://github.com/feenlace/mcp-1c": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "416c564363af42b6"
+    },
+    "github_repository:https://github.com/kunkundi/crossdesk": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "d31cd34b1675e0e7"
+    },
+    "github_repository:https://github.com/onehumanbeing/esp32-iphone-agent": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "8c0edf41732e40f9"
+    },
+    "official_repository:https://github.com/openai/textgrain": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "74b3bd9850d04a57"
+    },
+    "official_repository:https://github.com/huggingface/voice-agent": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "05ec9ededd803402"
+    },
+    "hf_model:https://huggingface.co/models/ideogram-ai/Ideogram-4.6-dev": {
+      "last_seen": "2026-12-10",
+      "fingerprint": "8def8280c1ef2441"
     }
   }
 }

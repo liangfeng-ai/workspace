@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:19:59.233006+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 22,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/huggingface/funes",
+      "kind": "official_repository",
+      "name": "huggingface/funes",
+      "url": "https://github.com/huggingface/funes",
+      "provider": "huggingface",
+      "description": "Durable, searchable memory of your past agent sessions.",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 817,
+        "pushed_at": "2026-12-09T15:36:40Z",
+        "updated_at": "2026-12-10T11:08:51Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "0253bf6e213719f7",
+        "novel": false,
+        "dedup_age_days": 57
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/openai/textgrain",
+      "kind": "official_repository",
+      "name": "openai/textgrain",
+      "url": "https://github.com/openai/textgrain",
+      "provider": "openai",
+      "description": "Python reference implementation of \"textGrain: Entropy-Calibrated Watermarking for Language Model Text.\"",
+      "capability_tags": [
+        "official",
+        "openai"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 38,
+        "pushed_at": "2026-12-08T19:43:33Z",
+        "updated_at": "2026-12-10T11:19:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "74b3bd9850d04a57",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/voice-agent",
+      "kind": "official_repository",
+      "name": "huggingface/voice-agent",
+      "url": "https://github.com/huggingface/voice-agent",
+      "provider": "huggingface",
+      "description": "",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 28,
+        "pushed_at": "2026-12-09T13:43:13Z",
+        "updated_at": "2026-12-10T11:13:54Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "05ec9ededd803402",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/mozilla-ai/llamafile",
+      "kind": "github_repository",
+      "name": "mozilla-ai/llamafile",
+      "url": "https://github.com/mozilla-ai/llamafile",
+      "provider": "GitHub",
+      "description": "Distribute and run LLMs with a single file.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 26841,
+        "forks": 1692,
+        "pushed_at": "2026-12-10T09:55:14Z",
+        "updated_at": "2026-12-10T10:45:25Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9a0a74e690def3a6",
+        "novel": false,
+        "dedup_age_days": 59
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/langbot-app/LangBot",
+      "kind": "github_repository",
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "provider": "GitHub",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 21080,
+        "forks": 1984,
+        "pushed_at": "2026-12-10T11:19:53Z",
+        "updated_at": "2026-12-10T11:18:02Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b2dac87836418b83",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/kunkundi/crossdesk",
+      "kind": "github_repository",
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "provider": "GitHub",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 13237,
+        "forks": 1448,
+        "pushed_at": "2026-12-10T11:16:56Z",
+        "updated_at": "2026-12-10T11:18:49Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d31cd34b1675e0e7",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/onehumanbeing/esp32-iphone-agent",
+      "kind": "github_repository",
+      "name": "onehumanbeing/esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "provider": "GitHub",
+      "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 6069,
+        "forks": 824,
+        "pushed_at": "2026-12-10T11:16:04Z",
+        "updated_at": "2026-12-10T11:11:37Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8c0edf41732e40f9",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/TypeWhisper/typewhisper-mac",
+      "kind": "github_repository",
+      "name": "TypeWhisper/typewhisper-mac",
+      "url": "https://github.com/TypeWhisper/typewhisper-mac",
+      "provider": "GitHub",
+      "description": "Local speech-to-text for macOS on-device AI, fully private, optional cloud",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1970,
+        "forks": 170,
+        "pushed_at": "2026-12-10T10:04:08Z",
+        "updated_at": "2026-12-10T05:37:08Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "21be25c577ceec48",
+        "novel": false,
+        "dedup_age_days": 36
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/webbrain-one/webbrain",
+      "kind": "github_repository",
+      "name": "webbrain-one/webbrain",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "provider": "GitHub",
+      "description": "Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1876,
+        "forks": 259,
+        "pushed_at": "2026-12-10T11:15:55Z",
+        "updated_at": "2026-12-09T20:08:29Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "ffabc82a3f480a29",
+        "novel": false,
+        "dedup_age_days": 55
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/mkiol/dsnote",
+      "kind": "github_repository",
+      "name": "mkiol/dsnote",
+      "url": "https://github.com/mkiol/dsnote",
+      "provider": "GitHub",
+      "description": "Speech Note Linux app. Note taking, reading and translating with offline Speech to Text, Text to Speech and Machine translation.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1737,
+        "forks": 77,
+        "pushed_at": "2026-12-10T11:01:13Z",
+        "updated_at": "2026-12-09T16:01:23Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "0d92cb92901b4c0f",
+        "novel": false,
+        "dedup_age_days": 108
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/liebridunin1973/meshmuse",
+      "kind": "github_repository",
+      "name": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "provider": "GitHub",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1422,
+        "forks": 19,
+        "pushed_at": "2026-12-10T11:18:08Z",
+        "updated_at": "2026-12-10T10:21:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c762e0bf11eca9e8",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/y3owk1n/neru",
+      "kind": "github_repository",
+      "name": "y3owk1n/neru",
+      "url": "https://github.com/y3owk1n/neru",
+      "provider": "GitHub",
+      "description": "Hints, grids and vim keys for your whole desktop. Built for macOS, linux and windows, natively.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 993,
+        "forks": 86,
+        "pushed_at": "2026-12-10T11:06:18Z",
+        "updated_at": "2026-12-10T05:47:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "de28a185635212eb",
+        "novel": false,
+        "dedup_age_days": 45
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Ikalus1988/MisakaNet",
+      "kind": "github_repository",
+      "name": "Ikalus1988/MisakaNet",
+      "url": "https://github.com/Ikalus1988/MisakaNet",
+      "provider": "GitHub",
+      "description": "Failure-memory MCP server for coding agents: 1.2k+ verified lessons, a provenance gate in CI, and an open benchmark corpus.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 570,
+        "forks": 236,
+        "pushed_at": "2026-12-10T11:19:32Z",
+        "updated_at": "2026-12-10T10:42:28Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "23fafb5b5b0377d2",
+        "novel": false,
+        "dedup_age_days": 52
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/ideogram-ai/Ideogram-4.6-dev",
+      "kind": "hf_model",
+      "name": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/models/ideogram-ai/Ideogram-4.6-dev",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "diffusers",
+        "diffusers:ideogram46pipeline",
+        "diffusion",
+        "dit",
+        "flow-matching",
+        "ideogram",
+        "image-editing",
+        "image-generation",
+        "image-to-image",
+        "license:other",
+        "region:us",
+        "safetensors",
+        "text-to-image"
+      ],
+      "input_output": "image-to-image -> inference result",
+      "signals": {
+        "downloads": 106,
+        "likes": 469,
+        "updated_at": null,
+        "pipeline_tag": "image-to-image"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8def8280c1ef2441",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/labsai/EDDI",
+      "kind": "github_repository",
+      "name": "labsai/EDDI",
+      "url": "https://github.com/labsai/EDDI",
+      "provider": "GitHub",
+      "description": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 421,
+        "forks": 135,
+        "pushed_at": "2026-12-10T11:18:47Z",
+        "updated_at": "2026-12-10T11:00:17Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c32be577b51ac4f0",
+        "novel": false,
+        "dedup_age_days": 51
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/CerealAxis/Nola-Translator",
+      "kind": "github_repository",
+      "name": "CerealAxis/Nola-Translator",
+      "url": "https://github.com/CerealAxis/Nola-Translator",
+      "provider": "GitHub",
+      "description": "An open-source app and browser extension for bilingual translation.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 362,
+        "forks": 17,
+        "pushed_at": "2026-12-10T10:21:58Z",
+        "updated_at": "2026-12-10T07:57:13Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "48816ba62afd6d30",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/laihenyi/NBLM2PPTX",
+      "kind": "github_repository",
+      "name": "laihenyi/NBLM2PPTX",
+      "url": "https://github.com/laihenyi/NBLM2PPTX",
+      "provider": "GitHub",
+      "description": "NBLM2PPTX for macOS: turn NotebookLM PDFs into editable PowerPoint on your Mac — offline, no API key, nothing uploaded. (The earlier Gemini web version is no longer updated.)",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 354,
+        "forks": 76,
+        "pushed_at": "2026-12-10T10:57:15Z",
+        "updated_at": "2026-12-08T23:48:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d145622076f4bc3e",
+        "novel": false,
+        "dedup_age_days": 49
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/tajirhas9/pdf2epub-ai",
+      "kind": "github_repository",
+      "name": "tajirhas9/pdf2epub-ai",
+      "url": "https://github.com/tajirhas9/pdf2epub-ai",
+      "provider": "GitHub",
+      "description": "LLM-assisted PDF to reflowable EPUB3 converter",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 305,
+        "forks": 15,
+        "pushed_at": "2026-12-10T09:50:03Z",
+        "updated_at": "2026-12-10T11:10:21Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "dba30df70c8e5a32",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/dkaraush/tinyasr",
+      "kind": "github_repository",
+      "name": "dkaraush/tinyasr",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "provider": "GitHub",
+      "description": "Rust library for running small Zipformer models, trained for speech recognition on device.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 280,
+        "forks": 27,
+        "pushed_at": "2026-12-10T10:43:27Z",
+        "updated_at": "2026-12-10T10:05:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "813e664a2d82802c",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/feenlace/mcp-1c",
+      "kind": "github_repository",
+      "name": "feenlace/mcp-1c",
+      "url": "https://github.com/feenlace/mcp-1c",
+      "provider": "GitHub",
+      "description": "MCP server for 1С:Enterprise — AI assistant sees your configuration and generates accurate BSL code. One binary, zero dependencies, 19 tools.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 271,
+        "forks": 53,
+        "pushed_at": "2026-12-10T11:17:03Z",
+        "updated_at": "2026-12-09T21:10:09Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "416c564363af42b6",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/goat-si/goat",
+      "kind": "github_repository",
+      "name": "goat-si/goat",
+      "url": "https://github.com/goat-si/goat",
+      "provider": "GitHub",
+      "description": "GOAT: one control surface for Claude Code, Codex, Cursor and more, across your machines. Fork of T3 Code.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 207,
+        "forks": 26,
+        "pushed_at": "2026-12-10T11:19:14Z",
+        "updated_at": "2026-12-10T07:01:43Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "532f1adb70f263f7",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/AI-WorkDeck/aiworkdeck",
+      "kind": "github_repository",
+      "name": "AI-WorkDeck/aiworkdeck",
+      "url": "https://github.com/AI-WorkDeck/aiworkdeck",
+      "provider": "GitHub",
+      "description": "Open-source AI workspace for legal & document work: native Word tracked changes, linked sources, Git history, local MCP server & plugin SDK. 开源法律 AI 文档工作台",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 200,
+        "forks": 32,
+        "pushed_at": "2026-12-10T11:17:31Z",
+        "updated_at": "2026-12-10T08:00:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d84b920a9e0e821c",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    }
+  ],
+  "errors": [
+    "https://api.github.com/search/repositories?q=topic%3Aai-agents+stars%3A%3E%3D200+pushed%3A%3E%3D2026-11-10+archived%3Afalse&sort=updated&order=desc&per_page=10: rate limit exceeded"
+  ],
+  "status": "partial"
+}
