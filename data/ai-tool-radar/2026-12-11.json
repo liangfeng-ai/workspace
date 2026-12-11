@@ -1,0 +1,604 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:07:41.334270+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 22,
+  "candidates": [
+    {
+      "id": "github_repository:https://github.com/BaaRai/ARTEX",
+      "kind": "github_repository",
+      "name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "provider": "GitHub",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 37448,
+        "forks": 13546,
+        "pushed_at": "2026-12-11T12:06:17Z",
+        "updated_at": "2026-12-11T12:06:32Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "ee4cef88b288850a",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/arc53/DocsGPT",
+      "kind": "github_repository",
+      "name": "arc53/DocsGPT",
+      "url": "https://github.com/arc53/DocsGPT",
+      "provider": "GitHub",
+      "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 18413,
+        "forks": 2288,
+        "pushed_at": "2026-12-11T11:39:48Z",
+        "updated_at": "2026-12-11T08:16:32Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "bdfa8cdc7a8ebfa4",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/Lightricks/LTX-2.5",
+      "kind": "hf_model",
+      "name": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/models/Lightricks/LTX-2.5",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "arxiv:2601.03233",
+        "audio-to-audio",
+        "audio-to-video",
+        "comfyui",
+        "de",
+        "diffusion-single-file",
+        "en",
+        "es",
+        "fr",
+        "image-text-to-audio-video",
+        "image-text-to-video",
+        "image-to-audio-video",
+        "image-to-video",
+        "it",
+        "ja",
+        "ko",
+        "license:other",
+        "lightricks",
+        "ltx",
+        "ltx-2.5",
+        "ltx-video",
+        "pt",
+        "region:us",
+        "text-to-audio",
+        "text-to-audio-video",
+        "text-to-video",
+        "video-to-audio",
+        "video-to-video",
+        "zh"
+      ],
+      "input_output": "image-to-video -> inference result",
+      "signals": {
+        "downloads": 3148309,
+        "likes": 15161,
+        "updated_at": null,
+        "pipeline_tag": "image-to-video"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "865809ece42a1c9f",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/getopenscreen/openscreen",
+      "kind": "github_repository",
+      "name": "getopenscreen/openscreen",
+      "url": "https://github.com/getopenscreen/openscreen",
+      "provider": "GitHub",
+      "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 9291,
+        "forks": 662,
+        "pushed_at": "2026-12-11T11:36:23Z",
+        "updated_at": "2026-12-11T11:49:21Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "aab3616c91c426c2",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ThinkInAIXYZ/deepchat",
+      "kind": "github_repository",
+      "name": "ThinkInAIXYZ/deepchat",
+      "url": "https://github.com/ThinkInAIXYZ/deepchat",
+      "provider": "GitHub",
+      "description": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 6442,
+        "forks": 825,
+        "pushed_at": "2026-12-11T12:05:04Z",
+        "updated_at": "2026-12-11T11:18:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "69b3078b7f189bc0",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ramjke/Translumo",
+      "kind": "github_repository",
+      "name": "ramjke/Translumo",
+      "url": "https://github.com/ramjke/Translumo",
+      "provider": "GitHub",
+      "description": "Advanced real-time screen translator for games, hardcoded subtitles in videos, static text and etc.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 5980,
+        "forks": 375,
+        "pushed_at": "2026-12-11T11:02:40Z",
+        "updated_at": "2026-12-11T06:03:47Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a2c8d2f70eded6f5",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/gptme/gptme",
+      "kind": "github_repository",
+      "name": "gptme/gptme",
+      "url": "https://github.com/gptme/gptme",
+      "provider": "GitHub",
+      "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4509,
+        "forks": 500,
+        "pushed_at": "2026-12-11T11:47:38Z",
+        "updated_at": "2026-12-10T20:29:05Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7736b440aff007f2",
+        "novel": false,
+        "dedup_age_days": 58
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/AtomicBot-ai/Atomic-Chat",
+      "kind": "github_repository",
+      "name": "AtomicBot-ai/Atomic-Chat",
+      "url": "https://github.com/AtomicBot-ai/Atomic-Chat",
+      "provider": "GitHub",
+      "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2766,
+        "forks": 322,
+        "pushed_at": "2026-12-11T11:41:18Z",
+        "updated_at": "2026-12-11T11:53:44Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "183b2d36439d1db1",
+        "novel": false,
+        "dedup_age_days": 56
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/future-agi/future-agi",
+      "kind": "github_repository",
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "provider": "GitHub",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2390,
+        "forks": 749,
+        "pushed_at": "2026-12-11T12:06:39Z",
+        "updated_at": "2026-12-11T12:07:17Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "3593d1f6e34273b7",
+        "novel": false,
+        "dedup_age_days": 101
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/autonomous-ai/openharness",
+      "kind": "github_repository",
+      "name": "autonomous-ai/openharness",
+      "url": "https://github.com/autonomous-ai/openharness",
+      "provider": "GitHub",
+      "description": "The ultimate harness for coding agents and beyond. All your agents. All your machines. One command center. Start with code, then follow your curiosity and build across disciplines: CAD, circuits, robots, games and music.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1586,
+        "forks": 162,
+        "pushed_at": "2026-12-11T12:05:46Z",
+        "updated_at": "2026-12-11T11:57:16Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "21143ce177a0f82e",
+        "novel": false,
+        "dedup_age_days": 79
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/hashgraph-online/hol-guard",
+      "kind": "github_repository",
+      "name": "hashgraph-online/hol-guard",
+      "url": "https://github.com/hashgraph-online/hol-guard",
+      "provider": "GitHub",
+      "description": "Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1143,
+        "forks": 318,
+        "pushed_at": "2026-12-11T12:04:38Z",
+        "updated_at": "2026-12-10T23:35:17Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "747d365b5a1712b4",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/TheStageAI/TheWhisper",
+      "kind": "github_repository",
+      "name": "TheStageAI/TheWhisper",
+      "url": "https://github.com/TheStageAI/TheWhisper",
+      "provider": "GitHub",
+      "description": "Optimized Whisper models for streaming and on-device use",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 915,
+        "forks": 58,
+        "pushed_at": "2026-12-11T11:37:23Z",
+        "updated_at": "2026-12-11T09:08:28Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8262d69afbec9412",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/cosZone/MoePeek",
+      "kind": "github_repository",
+      "name": "cosZone/MoePeek",
+      "url": "https://github.com/cosZone/MoePeek",
+      "provider": "GitHub",
+      "description": "A lightweight macOS selection translator built with pure Swift 6, featuring on-device Apple Translate for privacy, only 5MB install size and stable ~50MB memory usage. 一款轻量级 macOS 划词翻译工具，纯 Swift 6 开发，设备端 Apple 翻译保护隐私，安装体积仅 5MB，后台运行内存稳定约 50MB",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 896,
+        "forks": 75,
+        "pushed_at": "2026-12-11T11:07:16Z",
+        "updated_at": "2026-12-11T11:21:53Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7a757174f2e17129",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/Nanbeige/Nanbeige4.3-3B",
+      "kind": "hf_model",
+      "name": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/models/Nanbeige/Nanbeige4.3-3B",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "agent",
+        "base_model:finetune:nanbeige/nanbeige4.2-3b",
+        "base_model:nanbeige/nanbeige4.2-3b",
+        "conversational",
+        "custom_code",
+        "en",
+        "eval-results",
+        "license:apache-2.0",
+        "llm",
+        "nanbeige",
+        "region:us",
+        "safetensors",
+        "text-generation",
+        "transformers",
+        "zh"
+      ],
+      "input_output": "text-generation -> inference result",
+      "signals": {
+        "downloads": 5992,
+        "likes": 678,
+        "updated_at": null,
+        "pipeline_tag": "text-generation"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "588f17af3fb7012c",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/liunian-Jay/Awesome-RAG",
+      "kind": "github_repository",
+      "name": "liunian-Jay/Awesome-RAG",
+      "url": "https://github.com/liunian-Jay/Awesome-RAG",
+      "provider": "GitHub",
+      "description": "💡 Awesome RAG: A resource of Retrieval-Augmented Generation (RAG) for LLMs, focusing on the development of technology.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 522,
+        "forks": 36,
+        "pushed_at": "2026-12-11T12:05:37Z",
+        "updated_at": "2026-12-03T08:06:43Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c3a8c2e14a7753e9",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/nishimoto265/Claude-Code-Communication",
+      "kind": "github_repository",
+      "name": "nishimoto265/Claude-Code-Communication",
+      "url": "https://github.com/nishimoto265/Claude-Code-Communication",
+      "provider": "GitHub",
+      "description": "Hierarchical multi-agent orchestration for Claude Code via tmux (PRESIDENT → BOSS → Workers) — built in June 2025 prior to official subagents",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 496,
+        "forks": 216,
+        "pushed_at": "2026-12-11T12:06:13Z",
+        "updated_at": "2026-12-11T12:06:15Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c76dc35c7f6d0625",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/deepgram/deepgram-python-sdk",
+      "kind": "github_repository",
+      "name": "deepgram/deepgram-python-sdk",
+      "url": "https://github.com/deepgram/deepgram-python-sdk",
+      "provider": "GitHub",
+      "description": "Official Python SDK for Deepgram.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 492,
+        "forks": 148,
+        "pushed_at": "2026-12-11T11:23:35Z",
+        "updated_at": "2026-12-08T05:37:13Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b2871a038ae15552",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/aliasmode/aliasmode",
+      "kind": "github_repository",
+      "name": "aliasmode/aliasmode",
+      "url": "https://github.com/aliasmode/aliasmode",
+      "provider": "GitHub",
+      "description": "Free, open-source antidetect browser with its own open-source Firefox engine, Chromium support, unlimited profiles, Local mode, Cloud sync, and MCP.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 444,
+        "forks": 97,
+        "pushed_at": "2026-12-11T11:59:21Z",
+        "updated_at": "2026-12-10T19:10:00Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f0b7bf90a4c4e788",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/cbcoutinho/nextcloud-mcp-server",
+      "kind": "github_repository",
+      "name": "cbcoutinho/nextcloud-mcp-server",
+      "url": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+      "provider": "GitHub",
+      "description": "Nextcloud MCP Server",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 434,
+        "forks": 109,
+        "pushed_at": "2026-12-11T11:48:29Z",
+        "updated_at": "2026-12-10T07:07:32Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7e9b6da2029b45e3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/deepgram/deepgram-js-sdk",
+      "kind": "github_repository",
+      "name": "deepgram/deepgram-js-sdk",
+      "url": "https://github.com/deepgram/deepgram-js-sdk",
+      "provider": "GitHub",
+      "description": "Official JavaScript SDK for Deepgram.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 291,
+        "forks": 112,
+        "pushed_at": "2026-12-11T11:22:21Z",
+        "updated_at": "2026-12-05T06:01:21Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "3fd50dbcb0f8f5e0",
+        "novel": false,
+        "dedup_age_days": 127
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/yzsind/wodenbase",
+      "kind": "github_repository",
+      "name": "yzsind/wodenbase",
+      "url": "https://github.com/yzsind/wodenbase",
+      "provider": "GitHub",
+      "description": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 274,
+        "forks": 36,
+        "pushed_at": "2026-12-11T11:46:58Z",
+        "updated_at": "2026-12-10T14:56:11Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d8242228d6cc90fb",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/amigniter/mod_audio_stream",
+      "kind": "github_repository",
+      "name": "amigniter/mod_audio_stream",
+      "url": "https://github.com/amigniter/mod_audio_stream",
+      "provider": "GitHub",
+      "description": "FreeSWITCH module for low-latency, bidirectional audio streaming over WebSocket. Designed for realtime voice AI and telephony integrations.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 244,
+        "forks": 165,
+        "pushed_at": "2026-12-11T10:50:23Z",
+        "updated_at": "2026-12-05T13:08:39Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "94a7128d5726eb62",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
