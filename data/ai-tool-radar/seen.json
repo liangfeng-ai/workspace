@@ -218,7 +218,7 @@
       "fingerprint": "2149099ea4e39512"
     },
     "official_repository:https://github.com/mistralai/mistral-vibe": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-14",
       "fingerprint": "edcf512a3a9ed1a9"
     },
     "official_repository:https://github.com/mistralai/cookbook": {
@@ -242,7 +242,7 @@
       "fingerprint": "b63b3dd74bc8dade"
     },
     "official_repository:https://github.com/openai/codex": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-14",
       "fingerprint": "dac02e4c63100563"
     },
     "official_repository:https://github.com/openai/openai-cookbook": {
@@ -338,19 +338,19 @@
       "fingerprint": "af7e8445d13d5fa5"
     },
     "official_reference:https://docs.mistral.ai/studio-api/document-processing/basic_ocr": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-14",
       "fingerprint": "555413e54238b570"
     },
     "official_reference:https://console.groq.com/docs/speech-to-text": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-14",
       "fingerprint": "5bd9b7b6f01ac268"
     },
     "official_reference:https://github.com/openai/openai-cookbook": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-14",
       "fingerprint": "8dbe68e7e462eff0"
     },
     "official_reference:https://huggingface.co/docs/huggingface_hub/guides/search": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-14",
       "fingerprint": "9f902fe83c066dbd"
     },
     "github_repository:https://github.com/rahilp/second-brain-cloudflare": {
@@ -1170,7 +1170,7 @@
       "fingerprint": "15a20427b068f124"
     },
     "github_repository:https://github.com/Zipstack/unstract": {
-      "last_seen": "2026-11-10",
+      "last_seen": "2026-12-14",
       "fingerprint": "13d07eb2c6e8b798"
     },
     "github_repository:https://github.com/ballerine-io/ballerine": {
@@ -1482,7 +1482,7 @@
       "fingerprint": "ca6a427107283bcf"
     },
     "github_repository:https://github.com/taracodlabs/aiden": {
-      "last_seen": "2026-07-30",
+      "last_seen": "2026-12-14",
       "fingerprint": "7fdf9b46266b4ad7"
     },
     "github_repository:https://github.com/testdriverai/testdriverai": {
@@ -2550,7 +2550,7 @@
       "fingerprint": "2aa4245e47dc40d5"
     },
     "github_repository:https://github.com/apify/apify-mcp-server": {
-      "last_seen": "2026-10-22",
+      "last_seen": "2026-12-14",
       "fingerprint": "cc6131597ce9949d"
     },
     "github_repository:https://github.com/CalebYcj/codex-rehome": {
@@ -2582,7 +2582,7 @@
       "fingerprint": "dbb28f4d2ba31ace"
     },
     "official_repository:https://github.com/huggingface/skills": {
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-14",
       "fingerprint": "a1611509c84ed523"
     },
     "hf_model:https://huggingface.co/models/HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF": {
@@ -3838,7 +3838,7 @@
       "fingerprint": "e133055a9b72d0fd"
     },
     "github_repository:https://github.com/HKUDS/DeepTutor": {
-      "last_seen": "2026-09-22",
+      "last_seen": "2026-12-14",
       "fingerprint": "143bb07dab36aac6"
     },
     "github_repository:https://github.com/Marker-Inc-Korea/AutoRAG": {
@@ -4582,7 +4582,7 @@
       "fingerprint": "3994fa796f8220fb"
     },
     "github_repository:https://github.com/mksglu/context-mode": {
-      "last_seen": "2026-10-14",
+      "last_seen": "2026-12-14",
       "fingerprint": "122d28732d994b4e"
     },
     "github_repository:https://github.com/Q00/ouroboros": {
@@ -5254,7 +5254,7 @@
       "fingerprint": "98bf322a47feb5ce"
     },
     "github_repository:https://github.com/RapidAI/RapidDoc": {
-      "last_seen": "2026-11-06",
+      "last_seen": "2026-12-14",
       "fingerprint": "a9a717f72d9c2f0c"
     },
     "github_repository:https://github.com/AGIHunt/blurt": {
@@ -5378,7 +5378,7 @@
       "fingerprint": "45be14e96b97ade1"
     },
     "github_repository:https://github.com/mg-chao/snow-shot": {
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-14",
       "fingerprint": "a7dd9b82ae6732a3"
     },
     "github_repository:https://github.com/eduwxyz/tucano": {
@@ -6300,6 +6300,46 @@
     "hf_model:https://huggingface.co/models/Nanbeige/Nanbeige4.3-3B": {
       "last_seen": "2026-12-11",
       "fingerprint": "588f17af3fb7012c"
+    },
+    "github_repository:https://github.com/borenchan/sdkmate": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "d9a61e12798b30cd"
+    },
+    "github_repository:https://github.com/LingyiChen-AI/huiyi": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "2faf4dd4658e4515"
+    },
+    "github_repository:https://github.com/rohitg00/ai-engineering-from-scratch": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "faaeed60ddc0ecb2"
+    },
+    "github_repository:https://github.com/tolkonepiu/best-of-mcp-servers": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "b47360873fcc59df"
+    },
+    "github_repository:https://github.com/yungSNAT/reformed-agent": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "b3b384a570ce2955"
+    },
+    "github_repository:https://github.com/modelcontextprotocol/registry": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "5eeac9b3425ba486"
+    },
+    "hf_model:https://huggingface.co/models/ACE-Music/ACE-Music-V1-Flash": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "a933a3c0ae6fc517"
+    },
+    "hf_model:https://huggingface.co/models/ideogram-ai/Ideogram-4.6-dev-Comfy": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "3f9219be25f6c3c8"
+    },
+    "hf_model:https://huggingface.co/models/ukisai/Swift-Qwen4-35B-A3B": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "e1e267f2a5169022"
+    },
+    "hf_space:https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras": {
+      "last_seen": "2026-12-14",
+      "fingerprint": "3c050e36da96f8e0"
     }
   }
 }
