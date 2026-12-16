@@ -762,7 +762,7 @@
       "fingerprint": "de28a185635212eb"
     },
     "github_repository:https://github.com/dataelement/bisheng": {
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-16",
       "fingerprint": "9db5959cebfc0b92"
     },
     "github_repository:https://github.com/garylab/MakeMoneyWithAI": {
@@ -3134,7 +3134,7 @@
       "fingerprint": "7c4987afc1152e20"
     },
     "github_repository:https://github.com/QwenAudio/Fun-ASR": {
-      "last_seen": "2026-09-02",
+      "last_seen": "2026-12-16",
       "fingerprint": "49797bbd884fdc5c"
     },
     "github_repository:https://github.com/Dominic789654/awesome-deepseek-harness": {
@@ -3162,7 +3162,7 @@
       "fingerprint": "0449b3a29a899f73"
     },
     "github_repository:https://github.com/1Panel-dev/MaxKB": {
-      "last_seen": "2026-10-15",
+      "last_seen": "2026-12-16",
       "fingerprint": "d7a4297295b8f76a"
     },
     "github_repository:https://github.com/tinyhumansai/openhuman": {
@@ -4178,7 +4178,7 @@
       "fingerprint": "5041788844f6ca20"
     },
     "github_repository:https://github.com/CrossPaste/crosspaste-desktop": {
-      "last_seen": "2026-11-06",
+      "last_seen": "2026-12-16",
       "fingerprint": "275d7cb1f080acf7"
     },
     "github_repository:https://github.com/kotaro-kinoshita/yomitoku": {
@@ -4902,7 +4902,7 @@
       "fingerprint": "50674fb5cc4d3e71"
     },
     "github_repository:https://github.com/xevrion/gyotaku": {
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-16",
       "fingerprint": "f1c2b027bf314d7c"
     },
     "github_repository:https://github.com/squirrelscan/squirrelscan": {
@@ -5490,7 +5490,7 @@
       "fingerprint": "1c759a104778be54"
     },
     "github_repository:https://github.com/CherryHQ/cherry-studio": {
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-16",
       "fingerprint": "63fec5700ffc2ac2"
     },
     "github_repository:https://github.com/sheprd-labs/sheprd": {
@@ -6380,6 +6380,54 @@
     "hf_space:https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle": {
       "last_seen": "2026-12-16",
       "fingerprint": "c0d0990f1cbe2823"
+    },
+    "github_repository:https://github.com/jackwener/OpenCLI": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "8529c88f733a23d2"
+    },
+    "github_repository:https://github.com/AIPMAndy/FreeToken": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "046e4aa30c7a3042"
+    },
+    "github_repository:https://github.com/artcc/freelingo": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "a1c41bdc3aab076a"
+    },
+    "github_repository:https://github.com/QwenAudio/SenseVoice": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "0c9730482e3acc32"
+    },
+    "github_repository:https://github.com/massCodeIO/massCode": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "e47c675cefeb72ce"
+    },
+    "github_repository:https://github.com/AVIDS2/memorix": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "0ea96fc9ffd9f23c"
+    },
+    "github_repository:https://github.com/IonAlfaro/loors": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "88ce2c7f8e9c6982"
+    },
+    "github_repository:https://github.com/HyunSeob/droidpod": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "a2c1356eaf1a215b"
+    },
+    "github_repository:https://github.com/gogoymh/ontology-anything": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "b9cdcb6af7a91d93"
+    },
+    "github_repository:https://github.com/tonyzedginidze/awesome-opensource-ai": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "1a91307b3d752027"
+    },
+    "official_repository:https://github.com/huggingface/diffusers.js": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "0e6853740e373467"
+    },
+    "hf_space:https://huggingface.co/spaces/cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing": {
+      "last_seen": "2026-12-16",
+      "fingerprint": "b753623767339d9c"
     }
   }
 }

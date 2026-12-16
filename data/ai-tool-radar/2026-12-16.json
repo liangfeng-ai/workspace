@@ -1,589 +1,443 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T16:51:50.291804+00:00",
+  "generated_at": "2026-12-16T10:13:29.466087+00:00",
   "lookback_days": 30,
   "dedup_days": 30,
-  "candidate_count": 23,
+  "candidate_count": 18,
   "candidates": [
     {
-      "id": "official_repository:https://github.com/openai/openai-agents-python",
+      "id": "official_repository:https://github.com/huggingface/diffusers.js",
       "kind": "official_repository",
-      "name": "openai/openai-agents-python",
-      "url": "https://github.com/openai/openai-agents-python",
-      "provider": "openai",
-      "description": "A lightweight, powerful framework for multi-agent workflows",
-      "capability_tags": [
-        "official",
-        "openai"
-      ],
-      "input_output": "Official repository README and release notes",
-      "signals": {
-        "stars": 31268,
-        "pushed_at": "2026-12-15T16:22:08Z",
-        "updated_at": "2026-12-15T16:51:45Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "77fd46ca26fe0c82",
-        "novel": false,
-        "dedup_age_days": 42
-      }
-    },
-    {
-      "id": "official_repository:https://github.com/huggingface/datasets",
-      "kind": "official_repository",
-      "name": "huggingface/datasets",
-      "url": "https://github.com/huggingface/datasets",
+      "name": "huggingface/diffusers.js",
+      "url": "https://github.com/huggingface/diffusers.js",
       "provider": "huggingface",
-      "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
+      "description": "Diffusers.js: image, video and music generation in your browser",
       "capability_tags": [
         "huggingface",
         "official"
       ],
       "input_output": "Official repository README and release notes",
       "signals": {
-        "stars": 22253,
-        "pushed_at": "2026-12-14T20:28:59Z",
-        "updated_at": "2026-12-15T16:48:36Z",
+        "stars": 83,
+        "pushed_at": "2026-12-15T08:56:31Z",
+        "updated_at": "2026-12-16T09:55:04Z",
         "archived": false
       },
       "source": "public_api",
       "selection": {
-        "fingerprint": "cc074e3293407998",
-        "novel": false,
-        "dedup_age_days": 56
+        "fingerprint": "0e6853740e373467",
+        "novel": true,
+        "dedup_age_days": null
       }
     },
     {
-      "id": "github_repository:https://github.com/morluto/rea",
+      "id": "github_repository:https://github.com/CherryHQ/cherry-studio",
       "kind": "github_repository",
-      "name": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
+      "name": "CherryHQ/cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
       "provider": "GitHub",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "description": "Your AI workspace for models, agents, and productivity.",
       "capability_tags": [
-        "mcp"
+        "rag"
       ],
       "input_output": "Repository README and examples",
       "signals": {
-        "stars": 500283,
-        "forks": 120016,
-        "pushed_at": "2026-12-15T16:46:02Z",
-        "updated_at": "2026-12-15T16:49:32Z",
+        "stars": 54464,
+        "forks": 5396,
+        "pushed_at": "2026-12-16T10:09:17Z",
+        "updated_at": "2026-12-16T10:05:38Z",
         "archived": false
       },
       "source": "public_api",
       "selection": {
-        "fingerprint": "9374a5c219ea57c0",
+        "fingerprint": "63fec5700ffc2ac2",
         "novel": false,
         "dedup_age_days": 30
       }
     },
     {
-      "id": "github_repository:https://github.com/paperclipai/paperclip",
+      "id": "github_repository:https://github.com/jackwener/OpenCLI",
       "kind": "github_repository",
-      "name": "paperclipai/paperclip",
-      "url": "https://github.com/paperclipai/paperclip",
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
       "provider": "GitHub",
-      "description": "The open-source app everyone uses to manage agents at work",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "capability_tags": [
-        "ai-agents",
         "ai-tools",
         "mcp"
       ],
       "input_output": "Repository README and examples",
       "signals": {
-        "stars": 122105,
-        "forks": 20410,
-        "pushed_at": "2026-12-15T16:51:08Z",
-        "updated_at": "2026-12-15T16:51:15Z",
+        "stars": 33526,
+        "forks": 3273,
+        "pushed_at": "2026-12-16T10:10:07Z",
+        "updated_at": "2026-12-16T10:12:47Z",
         "archived": false,
-        "source_count": 3
+        "source_count": 2
       },
       "source": "public_api",
       "selection": {
-        "fingerprint": "7ec7752c59b3fda3",
+        "fingerprint": "8529c88f733a23d2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/1Panel-dev/MaxKB",
+      "kind": "github_repository",
+      "name": "1Panel-dev/MaxKB",
+      "url": "https://github.com/1Panel-dev/MaxKB",
+      "provider": "GitHub",
+      "description": "🔥 MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 23376,
+        "forks": 3261,
+        "pushed_at": "2026-12-16T10:08:53Z",
+        "updated_at": "2026-12-16T10:08:24Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d7a4297295b8f76a",
+        "novel": false,
+        "dedup_age_days": 62
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/dataelement/bisheng",
+      "kind": "github_repository",
+      "name": "dataelement/bisheng",
+      "url": "https://github.com/dataelement/bisheng",
+      "provider": "GitHub",
+      "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 12642,
+        "forks": 2101,
+        "pushed_at": "2026-12-16T10:04:03Z",
+        "updated_at": "2026-12-16T09:02:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9db5959cebfc0b92",
         "novel": false,
         "dedup_age_days": 34
       }
     },
     {
-      "id": "github_repository:https://github.com/tt-a1i/archify",
+      "id": "github_repository:https://github.com/QwenAudio/SenseVoice",
       "kind": "github_repository",
-      "name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
+      "name": "QwenAudio/SenseVoice",
+      "url": "https://github.com/QwenAudio/SenseVoice",
       "provider": "GitHub",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "capability_tags": [
-        "ai-agents"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 110778,
-        "forks": 7606,
-        "pushed_at": "2026-12-15T16:45:49Z",
-        "updated_at": "2026-12-15T16:50:48Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "0f4234c4e9c6a1d0",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/cheaper-inference/OmniRoute",
-      "kind": "github_repository",
-      "name": "cheaper-inference/OmniRoute",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "provider": "GitHub",
-      "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "capability_tags": [
-        "ai-agents",
-        "mcp"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 94239,
-        "forks": 14960,
-        "pushed_at": "2026-12-15T16:51:09Z",
-        "updated_at": "2026-12-15T16:51:41Z",
-        "archived": false,
-        "source_count": 2
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "ed588cee49e7346f",
-        "novel": false,
-        "dedup_age_days": 50
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/yusufkaraaslan/Skill_Seekers",
-      "kind": "github_repository",
-      "name": "yusufkaraaslan/Skill_Seekers",
-      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
-      "provider": "GitHub",
-      "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
-      "capability_tags": [
-        "ai-tools",
-        "ocr"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 15508,
-        "forks": 1604,
-        "pushed_at": "2026-12-15T16:44:34Z",
-        "updated_at": "2026-12-15T16:45:19Z",
-        "archived": false,
-        "source_count": 2
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "5cbada2507d5f9e1",
-        "novel": false,
-        "dedup_age_days": 93
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/archestra-ai/archestra",
-      "kind": "github_repository",
-      "name": "archestra-ai/archestra",
-      "url": "https://github.com/archestra-ai/archestra",
-      "provider": "GitHub",
-      "description": "Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator",
-      "capability_tags": [
-        "mcp"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 4487,
-        "forks": 1229,
-        "pushed_at": "2026-12-15T16:49:12Z",
-        "updated_at": "2026-12-15T16:01:25Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "c3047252ae8fd1ef",
-        "novel": false,
-        "dedup_age_days": 55
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/Sumanth077/Hands-On-AI-Engineering",
-      "kind": "github_repository",
-      "name": "Sumanth077/Hands-On-AI-Engineering",
-      "url": "https://github.com/Sumanth077/Hands-On-AI-Engineering",
-      "provider": "GitHub",
-      "description": "A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.",
-      "capability_tags": [
-        "ai-agents",
-        "mcp",
-        "ocr",
-        "rag"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 4232,
-        "forks": 1005,
-        "pushed_at": "2026-12-15T16:47:55Z",
-        "updated_at": "2026-12-15T11:04:18Z",
-        "archived": false,
-        "source_count": 4
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "469dad0a693fd861",
-        "novel": false,
-        "dedup_age_days": 82
-      }
-    },
-    {
-      "id": "hf_model:https://huggingface.co/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "kind": "hf_model",
-      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "provider": "Hugging Face",
-      "description": "Trending Hugging Face models",
-      "capability_tags": [
-        "8-bit",
-        "conversational",
-        "deepseek_v41",
-        "endpoints_compatible",
-        "eval-results",
-        "fp8",
-        "image-text-to-text",
-        "license:mit",
-        "region:us",
-        "safetensors",
-        "text-generation",
-        "transformers"
-      ],
-      "input_output": "image-text-to-text -> inference result",
-      "signals": {
-        "downloads": 22018,
-        "likes": 2679,
-        "updated_at": null,
-        "pipeline_tag": "image-text-to-text"
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "e6c2786a38883788",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
-      "kind": "github_repository",
-      "name": "HUANGCHIHHUNGLeo/claude-real-video",
-      "url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
-      "provider": "GitHub",
-      "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT.",
-      "capability_tags": [
-        "ocr"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 2438,
-        "forks": 214,
-        "pushed_at": "2026-12-15T16:02:35Z",
-        "updated_at": "2026-12-15T03:00:18Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "892c4f1aa071165f",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/study8677/repobrain",
-      "kind": "github_repository",
-      "name": "study8677/repobrain",
-      "url": "https://github.com/study8677/repobrain",
-      "provider": "GitHub",
-      "description": "Local code context for AI coding agents. Trace HTTP, gRPC and event dependencies across Git repos in one query. Works with Codex, Claude Code and MCP.",
-      "capability_tags": [
-        "rag"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 1365,
-        "forks": 282,
-        "pushed_at": "2026-12-15T16:27:47Z",
-        "updated_at": "2026-12-15T16:35:45Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "86b047f77f187714",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/datalab-to/lift",
-      "kind": "github_repository",
-      "name": "datalab-to/lift",
-      "url": "https://github.com/datalab-to/lift",
-      "provider": "GitHub",
-      "description": "Extract structured data from documents quickly and accurately.",
-      "capability_tags": [
-        "ocr"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 1303,
-        "forks": 126,
-        "pushed_at": "2026-12-15T16:43:28Z",
-        "updated_at": "2026-12-13T22:55:27Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "fdd92e86692b5548",
-        "novel": false,
-        "dedup_age_days": 71
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/yuxino/Mimi",
-      "kind": "github_repository",
-      "name": "yuxino/Mimi",
-      "url": "https://github.com/yuxino/Mimi",
-      "provider": "GitHub",
-      "description": "把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.",
+      "description": "Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emotion recognition, and audio event detection.",
       "capability_tags": [
         "speech-to-text"
       ],
       "input_output": "Repository README and examples",
       "signals": {
-        "stars": 1188,
-        "forks": 76,
-        "pushed_at": "2026-12-15T15:56:28Z",
-        "updated_at": "2026-12-15T15:57:07Z",
+        "stars": 9936,
+        "forks": 865,
+        "pushed_at": "2026-12-16T09:42:54Z",
+        "updated_at": "2026-12-16T05:49:23Z",
         "archived": false
       },
       "source": "public_api",
       "selection": {
-        "fingerprint": "1ede05876f337686",
-        "novel": false,
-        "dedup_age_days": 33
+        "fingerprint": "0c9730482e3acc32",
+        "novel": true,
+        "dedup_age_days": null
       }
     },
     {
-      "id": "github_repository:https://github.com/Kieirra/murmure",
+      "id": "github_repository:https://github.com/massCodeIO/massCode",
       "kind": "github_repository",
-      "name": "Kieirra/murmure",
-      "url": "https://github.com/Kieirra/murmure",
+      "name": "massCodeIO/massCode",
+      "url": "https://github.com/massCodeIO/massCode",
       "provider": "GitHub",
-      "description": "Fully local, private and cross platform Speech-to-Text with LLM Post-processing",
+      "description": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 7131,
+        "forks": 291,
+        "pushed_at": "2026-12-16T10:13:17Z",
+        "updated_at": "2026-12-16T00:16:18Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e47c675cefeb72ce",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/tonyzedginidze/awesome-opensource-ai",
+      "kind": "github_repository",
+      "name": "tonyzedginidze/awesome-opensource-ai",
+      "url": "https://github.com/tonyzedginidze/awesome-opensource-ai",
+      "provider": "GitHub",
+      "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 5120,
+        "forks": 870,
+        "pushed_at": "2026-12-16T10:02:48Z",
+        "updated_at": "2026-12-15T19:39:04Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1a91307b3d752027",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/CrossPaste/crosspaste-desktop",
+      "kind": "github_repository",
+      "name": "CrossPaste/crosspaste-desktop",
+      "url": "https://github.com/CrossPaste/crosspaste-desktop",
+      "provider": "GitHub",
+      "description": "Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2784,
+        "forks": 147,
+        "pushed_at": "2026-12-16T08:56:41Z",
+        "updated_at": "2026-12-16T02:54:42Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "275d7cb1f080acf7",
+        "novel": false,
+        "dedup_age_days": 40
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/QwenAudio/Fun-ASR",
+      "kind": "github_repository",
+      "name": "QwenAudio/Fun-ASR",
+      "url": "https://github.com/QwenAudio/Fun-ASR",
+      "provider": "GitHub",
+      "description": "Fun-ASR speech recognition models, with native Hugging Face Transformers support for Fun-ASR-Nano and separate FunASR, vLLM and llama.cpp deployment paths.",
       "capability_tags": [
         "speech-to-text"
       ],
       "input_output": "Repository README and examples",
       "signals": {
-        "stars": 1182,
-        "forks": 109,
-        "pushed_at": "2026-12-15T15:17:57Z",
-        "updated_at": "2026-12-14T13:07:22Z",
+        "stars": 1635,
+        "forks": 167,
+        "pushed_at": "2026-12-16T08:48:17Z",
+        "updated_at": "2026-12-16T02:14:59Z",
         "archived": false
       },
       "source": "public_api",
       "selection": {
-        "fingerprint": "367d7514cb7e4e7c",
+        "fingerprint": "49797bbd884fdc5c",
         "novel": false,
-        "dedup_age_days": 107
+        "dedup_age_days": 105
       }
     },
     {
-      "id": "github_repository:https://github.com/superiorlu/AITreasureBox",
+      "id": "github_repository:https://github.com/AVIDS2/memorix",
       "kind": "github_repository",
-      "name": "superiorlu/AITreasureBox",
-      "url": "https://github.com/superiorlu/AITreasureBox",
+      "name": "AVIDS2/memorix",
+      "url": "https://github.com/AVIDS2/memorix",
       "provider": "GitHub",
-      "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
+      "description": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 992,
+        "forks": 93,
+        "pushed_at": "2026-12-16T10:12:11Z",
+        "updated_at": "2026-12-16T03:35:38Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "0ea96fc9ffd9f23c",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/gogoymh/ontology-anything",
+      "kind": "github_repository",
+      "name": "gogoymh/ontology-anything",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "provider": "GitHub",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 966,
+        "forks": 111,
+        "pushed_at": "2026-12-16T10:08:46Z",
+        "updated_at": "2026-12-16T10:08:54Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b9cdcb6af7a91d93",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/xevrion/gyotaku",
+      "kind": "github_repository",
+      "name": "xevrion/gyotaku",
+      "url": "https://github.com/xevrion/gyotaku",
+      "provider": "GitHub",
+      "description": "search every screenshot you've ever taken by the text inside it. native linux, offline, PaddleOCR + sqlite + gpui",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 452,
+        "forks": 28,
+        "pushed_at": "2026-12-16T08:44:59Z",
+        "updated_at": "2026-12-15T13:34:39Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f1c2b027bf314d7c",
+        "novel": false,
+        "dedup_age_days": 51
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/HyunSeob/droidpod",
+      "kind": "github_repository",
+      "name": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "provider": "GitHub",
+      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 413,
+        "forks": 64,
+        "pushed_at": "2026-12-16T10:09:08Z",
+        "updated_at": "2026-12-16T09:46:35Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a2c1356eaf1a215b",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/artcc/freelingo",
+      "kind": "github_repository",
+      "name": "artcc/freelingo",
+      "url": "https://github.com/artcc/freelingo",
+      "provider": "GitHub",
+      "description": "Open-source, self-hosted AI language learning platform with local or cloud LLMs, CEFR study plans, an AI tutor, voice conversations, flashcards, and spaced repetition.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 377,
+        "forks": 93,
+        "pushed_at": "2026-12-16T09:53:13Z",
+        "updated_at": "2026-12-16T09:16:15Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a1c41bdc3aab076a",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/IonAlfaro/loors",
+      "kind": "github_repository",
+      "name": "IonAlfaro/loors",
+      "url": "https://github.com/IonAlfaro/loors",
+      "provider": "GitHub",
+      "description": "Local-first platform for AI agents and repeatable workflows: desktop studio, CLI and self-hosted web panel (Tauri + Rust + llama.cpp). Alpha.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 237,
+        "forks": 3,
+        "pushed_at": "2026-12-16T10:10:57Z",
+        "updated_at": "2026-12-16T04:46:13Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "88ce2c7f8e9c6982",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/AIPMAndy/FreeToken",
+      "kind": "github_repository",
+      "name": "AIPMAndy/FreeToken",
+      "url": "https://github.com/AIPMAndy/FreeToken",
+      "provider": "GitHub",
+      "description": "免费 AI API 额度大全（定期复核）：Gemini、OpenRouter、Groq、DeepSeek、硅基流动等免费 Token 申请入口与限额｜Free LLM API keys & credits 2026 ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
       "capability_tags": [
         "ai-tools"
       ],
       "input_output": "Repository README and examples",
       "signals": {
-        "stars": 936,
-        "forks": 126,
-        "pushed_at": "2026-12-15T16:41:10Z",
-        "updated_at": "2026-12-13T13:04:31Z",
+        "stars": 225,
+        "forks": 27,
+        "pushed_at": "2026-12-16T09:56:21Z",
+        "updated_at": "2026-12-15T12:18:14Z",
         "archived": false
       },
       "source": "public_api",
       "selection": {
-        "fingerprint": "2ff255a277be7d91",
-        "novel": false,
-        "dedup_age_days": 30
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/bosun-ai/swiftide",
-      "kind": "github_repository",
-      "name": "bosun-ai/swiftide",
-      "url": "https://github.com/bosun-ai/swiftide",
-      "provider": "GitHub",
-      "description": "Fast, streaming indexing, query, and agentic LLM applications in Rust",
-      "capability_tags": [
-        "rag"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 822,
-        "forks": 76,
-        "pushed_at": "2026-12-15T16:46:08Z",
-        "updated_at": "2026-12-15T16:42:34Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "451ee076c01b6592",
+        "fingerprint": "046e4aa30c7a3042",
         "novel": true,
         "dedup_age_days": null
       }
     },
     {
-      "id": "github_repository:https://github.com/aeonfun/diel-cloud",
-      "kind": "github_repository",
-      "name": "aeonfun/diel-cloud",
-      "url": "https://github.com/aeonfun/diel-cloud",
-      "provider": "GitHub",
-      "description": "AI agents that ship PRs, find bugs and write your reports, 24/7.",
-      "capability_tags": [
-        "ai-agents",
-        "mcp"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 807,
-        "forks": 341,
-        "pushed_at": "2026-12-15T16:45:48Z",
-        "updated_at": "2026-12-15T15:57:50Z",
-        "archived": false,
-        "source_count": 2
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "35e90097851e3275",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "kind": "github_repository",
-      "name": "kairunwen/Awesome-Robot-Use-Agent",
-      "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "provider": "GitHub",
-      "description": "A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website.",
-      "capability_tags": [
-        "ai-agents"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 347,
-        "forks": 17,
-        "pushed_at": "2026-12-15T16:51:36Z",
-        "updated_at": "2026-12-15T11:22:48Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "ffcab5fcc3d6f593",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/JSONbored/awesome-claude",
-      "kind": "github_repository",
-      "name": "JSONbored/awesome-claude",
-      "url": "https://github.com/JSONbored/awesome-claude",
-      "provider": "GitHub",
-      "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
-      "capability_tags": [
-        "ai-tools"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 309,
-        "forks": 288,
-        "pushed_at": "2026-12-15T16:48:18Z",
-        "updated_at": "2026-12-06T03:40:24Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "0d701174acd5a148",
-        "novel": false,
-        "dedup_age_days": 121
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/XimilalaXiang/DeLive",
-      "kind": "github_repository",
-      "name": "XimilalaXiang/DeLive",
-      "url": "https://github.com/XimilalaXiang/DeLive",
-      "provider": "GitHub",
-      "description": "System audio capture + multi-provider ASR + local-first AI review workspace. Floating live captions, 12 ASR backends, 60+ languages, AI summary/chat/mindmap, Open API, MCP server, and Agent Skill.",
-      "capability_tags": [
-        "speech-to-text"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 263,
-        "forks": 19,
-        "pushed_at": "2026-12-15T16:48:40Z",
-        "updated_at": "2026-12-01T22:35:24Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "657a2ca0c6441141",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "github_repository:https://github.com/xy-tuoren/MSnip",
-      "kind": "github_repository",
-      "name": "xy-tuoren/MSnip",
-      "url": "https://github.com/xy-tuoren/MSnip",
-      "provider": "GitHub",
-      "description": "~3 MB pure Swift macOS alternative to CleanShot X & Shottr (0 deps, 0% idle CPU, free for personal use): pins, scrolling capture, GIF/MP4 record & trim, offline OCR/LaTeX, in-place & selection translation.",
-      "capability_tags": [
-        "ocr"
-      ],
-      "input_output": "Repository README and examples",
-      "signals": {
-        "stars": 239,
-        "forks": 23,
-        "pushed_at": "2026-12-15T15:40:23Z",
-        "updated_at": "2026-12-15T14:49:18Z",
-        "archived": false
-      },
-      "source": "public_api",
-      "selection": {
-        "fingerprint": "efcb8684c8322772",
-        "novel": true,
-        "dedup_age_days": null
-      }
-    },
-    {
-      "id": "hf_space:https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "id": "hf_space:https://huggingface.co/spaces/cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
       "kind": "hf_space",
-      "name": "pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
-      "url": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+      "name": "cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+      "url": "https://huggingface.co/spaces/cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
       "provider": "Hugging Face",
       "description": "Trending Hugging Face spaces",
       "capability_tags": [
@@ -594,18 +448,20 @@
       "input_output": "Hugging Face repository -> inference result",
       "signals": {
         "downloads": null,
-        "likes": 50,
+        "likes": 57,
         "updated_at": null,
         "pipeline_tag": null
       },
       "source": "public_api",
       "selection": {
-        "fingerprint": "c0d0990f1cbe2823",
+        "fingerprint": "b753623767339d9c",
         "novel": true,
         "dedup_age_days": null
       }
     }
   ],
-  "errors": [],
-  "status": "ok"
+  "errors": [
+    "https://api.github.com/search/repositories?q=topic%3Aai-agents+stars%3A%3E%3D200+pushed%3A%3E%3D2026-11-16+archived%3Afalse&sort=updated&order=desc&per_page=10: rate limit exceeded"
+  ],
+  "status": "partial"
 }
