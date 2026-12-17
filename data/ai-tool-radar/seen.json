@@ -174,7 +174,7 @@
       "fingerprint": "c298f932ea3f90ff"
     },
     "github_repository:https://github.com/langgenius/dify": {
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-17",
       "fingerprint": "472bbcf1726e26ef"
     },
     "github_repository:https://github.com/headroomlabs-ai/headroom": {
@@ -626,7 +626,7 @@
       "fingerprint": "eaf087af50450ed2"
     },
     "github_repository:https://github.com/Nexus-JPF/note-companion": {
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-17",
       "fingerprint": "ff4fdd9663271ee1"
     },
     "github_repository:https://github.com/SnapXL/SnapX": {
@@ -778,7 +778,7 @@
       "fingerprint": "67d2b7a7355f5ca3"
     },
     "github_repository:https://github.com/k2-fsa/sherpa-onnx": {
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-17",
       "fingerprint": "5ae8150dba8ab3fa"
     },
     "github_repository:https://github.com/handy-computer/transcribe.cpp": {
@@ -850,7 +850,7 @@
       "fingerprint": "353f2c707028f8c5"
     },
     "official_repository:https://github.com/mistralai/client-python": {
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-17",
       "fingerprint": "c22dc61d5841faca"
     },
     "official_repository:https://github.com/groq/openbench": {
@@ -3106,7 +3106,7 @@
       "fingerprint": "019120790ed0aae7"
     },
     "official_repository:https://github.com/huggingface/sentence-transformers": {
-      "last_seen": "2026-09-01",
+      "last_seen": "2026-12-17",
       "fingerprint": "1c5ea1f92f86fb01"
     },
     "hf_model:https://huggingface.co/models/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
@@ -3442,7 +3442,7 @@
       "fingerprint": "a2b4479903cc1b85"
     },
     "github_repository:https://github.com/farion1231/cc-switch": {
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-17",
       "fingerprint": "04e4312d3a4d50e6"
     },
     "github_repository:https://github.com/rockbenben/ChatGPT-Shortcut": {
@@ -4074,7 +4074,7 @@
       "fingerprint": "0467d52315343c47"
     },
     "github_repository:https://github.com/SylphxAI/anymd": {
-      "last_seen": "2026-10-30",
+      "last_seen": "2026-12-17",
       "fingerprint": "f81466e00a6d2c18"
     },
     "github_repository:https://github.com/jev-chat/jev-chat-jarvis-mac": {
@@ -4386,7 +4386,7 @@
       "fingerprint": "991a7abb3247df12"
     },
     "official_repository:https://github.com/openai/math": {
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-17",
       "fingerprint": "80a79aad2bd8a633"
     },
     "official_repository:https://github.com/huggingface/leLab": {
@@ -4590,7 +4590,7 @@
       "fingerprint": "367e1b588430ff19"
     },
     "github_repository:https://github.com/IncarnaMind/IncarnaMind": {
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-17",
       "fingerprint": "9f790ce64d5cd36b"
     },
     "github_repository:https://github.com/Arvo-AI/aurora": {
@@ -5414,7 +5414,7 @@
       "fingerprint": "9e96ed8f6ed8a1c3"
     },
     "github_repository:https://github.com/FrigadeHQ/yogurt": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-17",
       "fingerprint": "4ad892a476d4d748"
     },
     "github_repository:https://github.com/vercel-labs/agent-desktop": {
@@ -5522,7 +5522,7 @@
       "fingerprint": "ba513263436b885b"
     },
     "github_repository:https://github.com/hehehai/AudioSmith": {
-      "last_seen": "2026-11-17",
+      "last_seen": "2026-12-17",
       "fingerprint": "ca7edce67ccd66e0"
     },
     "github_repository:https://github.com/zovulrira1974/blender-ai-copilot-assets": {
@@ -6428,6 +6428,70 @@
     "hf_space:https://huggingface.co/spaces/cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing": {
       "last_seen": "2026-12-16",
       "fingerprint": "b753623767339d9c"
+    },
+    "github_repository:https://github.com/youichi-uda/godot-mcp-pro": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "ba42712c2a1c6d61"
+    },
+    "github_repository:https://github.com/kivio-app/kivio": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "cbd1608eaedf18aa"
+    },
+    "github_repository:https://github.com/juinwei7/Shiyin": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "c1a21c8db1f59b11"
+    },
+    "github_repository:https://github.com/snchimata/tokenfold": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "9d106cb64ea997e5"
+    },
+    "github_repository:https://github.com/nexu-io/opendesign-tv": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "132f3a146e6f77db"
+    },
+    "github_repository:https://github.com/Wh1isper/mcp-email-server": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "8b6cc95b8273e5db"
+    },
+    "github_repository:https://github.com/Tcotl/AgentCapture": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "afd17afb8ec37c0b"
+    },
+    "github_repository:https://github.com/Zen-Labs-Corp/hatamoto": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "22a112331ef991f8"
+    },
+    "github_repository:https://github.com/yijiejiang/kaogong-school": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "dc4e40c5e1af1960"
+    },
+    "github_repository:https://github.com/mirabase/mirabase": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "b1875086e873ffdd"
+    },
+    "github_repository:https://github.com/sagarmainkar/hermes-genui": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "24378df240872819"
+    },
+    "github_repository:https://github.com/openbot-hub/openbot": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "cbd0e3f8319612fe"
+    },
+    "github_repository:https://github.com/infinitary-labs/infinitary-apps": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "99cb7ee7510e6e08"
+    },
+    "official_repository:https://github.com/huggingface/safeagents": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "c53803876e40d638"
+    },
+    "hf_model:https://huggingface.co/models/SteelmanLabs/Dexter-1-0.8B": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "6ebde619c50a486a"
+    },
+    "hf_space:https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
+      "last_seen": "2026-12-17",
+      "fingerprint": "1d437e32ca0aa1e3"
     }
   }
 }
