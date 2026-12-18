@@ -6492,6 +6492,22 @@
     "hf_space:https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": {
       "last_seen": "2026-12-17",
       "fingerprint": "1d437e32ca0aa1e3"
+    },
+    "official_repository:https://github.com/huggingface/pi-swarm": {
+      "last_seen": "2026-12-18",
+      "fingerprint": "adf775700c39d196"
+    },
+    "official_repository:https://github.com/huggingface/oppi": {
+      "last_seen": "2026-12-18",
+      "fingerprint": "f60fdf10e39d40c1"
+    },
+    "hf_model:https://huggingface.co/models/thinkingmachines/Inkling-2-Mini-Base": {
+      "last_seen": "2026-12-18",
+      "fingerprint": "f48c5dd09ebcb8e2"
+    },
+    "hf_space:https://huggingface.co/spaces/Poij3012/Myspace": {
+      "last_seen": "2026-12-18",
+      "fingerprint": "58840cb5d5c20ab0"
     }
   }
 }
