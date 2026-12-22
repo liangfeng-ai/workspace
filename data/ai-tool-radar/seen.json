@@ -34,7 +34,7 @@
       "fingerprint": "99b32794d96a0a1e"
     },
     "github_repository:https://github.com/aqua5230/usage": {
-      "last_seen": "2026-11-10",
+      "last_seen": "2026-12-22",
       "fingerprint": "fd1c541ce7319604"
     },
     "github_repository:https://github.com/zzet/gortex": {
@@ -106,7 +106,7 @@
       "fingerprint": "c66e503ea50064f2"
     },
     "github_repository:https://github.com/screenpipe/screenpipe": {
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-22",
       "fingerprint": "3ec55f62278b5923"
     },
     "github_repository:https://github.com/watzon/pindrop": {
@@ -170,7 +170,7 @@
       "fingerprint": "a3247315f4d66162"
     },
     "github_repository:https://github.com/onyx-dot-app/onyx": {
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-22",
       "fingerprint": "c298f932ea3f90ff"
     },
     "github_repository:https://github.com/langgenius/dify": {
@@ -222,7 +222,7 @@
       "fingerprint": "edcf512a3a9ed1a9"
     },
     "official_repository:https://github.com/mistralai/cookbook": {
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-22",
       "fingerprint": "7eccd30351103cc1"
     },
     "official_repository:https://github.com/mistralai/client-ts": {
@@ -450,7 +450,7 @@
       "fingerprint": "7d5e4f36239feaa8"
     },
     "github_repository:https://github.com/lidge-jun/opencodex": {
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-22",
       "fingerprint": "23102615b9b2a991"
     },
     "github_repository:https://github.com/mrwogu/promptscript": {
@@ -514,7 +514,7 @@
       "fingerprint": "e7237a6de14af7d0"
     },
     "github_repository:https://github.com/DeusData/codebase-memory-mcp": {
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-22",
       "fingerprint": "6805c13b72ab2b8c"
     },
     "github_repository:https://github.com/Th0rgal/sandboxed.sh": {
@@ -690,7 +690,7 @@
       "fingerprint": "11ff0e91d9d23066"
     },
     "github_repository:https://github.com/HKUDS/LightRAG": {
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-22",
       "fingerprint": "1397a8b3d4e67035"
     },
     "github_repository:https://github.com/Graphify-Labs/graphify": {
@@ -786,7 +786,7 @@
       "fingerprint": "bc8754fe7146b6cb"
     },
     "github_repository:https://github.com/goodroot/hyprwhspr": {
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-22",
       "fingerprint": "57b7a9445ca2eaca"
     },
     "github_repository:https://github.com/osaurus-ai/osaurus": {
@@ -1882,7 +1882,7 @@
       "fingerprint": "7b907c0fafdf572a"
     },
     "github_repository:https://github.com/Open-Less/openless": {
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-22",
       "fingerprint": "964f6828aa299980"
     },
     "github_repository:https://github.com/deepgram/deepgram-js-sdk": {
@@ -1898,7 +1898,7 @@
       "fingerprint": "f86247887aea2b97"
     },
     "github_repository:https://github.com/QwenLM/qwen-code": {
-      "last_seen": "2026-10-20",
+      "last_seen": "2026-12-22",
       "fingerprint": "24ddee3cd7abc259"
     },
     "github_repository:https://github.com/genkit-ai/genkit": {
@@ -2006,7 +2006,7 @@
       "fingerprint": "b61959e43cbc1372"
     },
     "github_repository:https://github.com/rffrasca/PDFKeeper": {
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-22",
       "fingerprint": "003a78decedcd50d"
     },
     "github_repository:https://github.com/ahmetoner/whisper-asr-webservice": {
@@ -2034,7 +2034,7 @@
       "fingerprint": "0cf0f1fb64b66449"
     },
     "github_repository:https://github.com/FootprintAI/Containarium": {
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-22",
       "fingerprint": "2cf18bd8c9e9146a"
     },
     "github_repository:https://github.com/DemonDamon/AgenticX": {
@@ -2490,7 +2490,7 @@
       "fingerprint": "0dcba0e718580e60"
     },
     "github_repository:https://github.com/Dicklesworthstone/coding_agent_session_search": {
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-22",
       "fingerprint": "fd0327a9cc5e4634"
     },
     "github_repository:https://github.com/embabel/embabel-agent": {
@@ -3466,7 +3466,7 @@
       "fingerprint": "c49369b547a854b1"
     },
     "github_repository:https://github.com/Shubhamsaboo/awesome-llm-apps": {
-      "last_seen": "2026-09-11",
+      "last_seen": "2026-12-22",
       "fingerprint": "af8b2bb879f6b306"
     },
     "github_repository:https://github.com/nageoffer/ragent": {
@@ -4394,7 +4394,7 @@
       "fingerprint": "970475dddaa497bf"
     },
     "official_repository:https://github.com/huggingface/Repo2RLEnv": {
-      "last_seen": "2026-10-07",
+      "last_seen": "2026-12-22",
       "fingerprint": "48dbac200e047450"
     },
     "hf_model:https://huggingface.co/models/google/embeddinggemma-2": {
@@ -5362,7 +5362,7 @@
       "fingerprint": "92d0a7f3a1bf8a00"
     },
     "github_repository:https://github.com/expo/exact": {
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-22",
       "fingerprint": "79f6141ddbba6851"
     },
     "github_repository:https://github.com/chainloop-dev/chainloop": {
@@ -5446,7 +5446,7 @@
       "fingerprint": "ff74747e76ce6604"
     },
     "github_repository:https://github.com/kortix-ai/CompanyOS": {
-      "last_seen": "2026-11-13",
+      "last_seen": "2026-12-22",
       "fingerprint": "503b6ebabdb5225d"
     },
     "github_repository:https://github.com/shinyobjectz/raea": {
@@ -6568,6 +6568,30 @@
     "hf_space:https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental": {
       "last_seen": "2026-12-21",
       "fingerprint": "78d7a06c924465b5"
+    },
+    "github_repository:https://github.com/Valen-Team/open-skydive": {
+      "last_seen": "2026-12-22",
+      "fingerprint": "f399ba0eabf8e880"
+    },
+    "github_repository:https://github.com/qybaihe/skyphone": {
+      "last_seen": "2026-12-22",
+      "fingerprint": "268705c7f52998bf"
+    },
+    "github_repository:https://github.com/xibe-ai/xibe": {
+      "last_seen": "2026-12-22",
+      "fingerprint": "f8c2928ee08f7154"
+    },
+    "github_repository:https://github.com/study8677/awesome-architecture": {
+      "last_seen": "2026-12-22",
+      "fingerprint": "ae691e7bcd61c81f"
+    },
+    "github_repository:https://github.com/samvallad33/vestige": {
+      "last_seen": "2026-12-22",
+      "fingerprint": "eccd6f67b2e5f2ca"
+    },
+    "official_repository:https://github.com/openai/jillclimb": {
+      "last_seen": "2026-12-22",
+      "fingerprint": "c74a272a541bf2b3"
     }
   }
 }

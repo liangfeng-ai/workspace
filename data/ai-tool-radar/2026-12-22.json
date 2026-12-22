@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:58:17.856775+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 23,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/mistralai/cookbook",
+      "kind": "official_repository",
+      "name": "mistralai/cookbook",
+      "url": "https://github.com/mistralai/cookbook",
+      "provider": "mistralai",
+      "description": "",
+      "capability_tags": [
+        "mistralai",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 2381,
+        "pushed_at": "2026-12-02T16:14:07Z",
+        "updated_at": "2026-12-21T10:55:20Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7eccd30351103cc1",
+        "novel": false,
+        "dedup_age_days": 34
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/Repo2RLEnv",
+      "kind": "official_repository",
+      "name": "huggingface/Repo2RLEnv",
+      "url": "https://github.com/huggingface/Repo2RLEnv",
+      "provider": "huggingface",
+      "description": "Turn any repository into verifiable RL environments for coding agents - Harbor tasks you can train on, evaluate and share on the Hugging Face Hub",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 900,
+        "pushed_at": "2026-12-21T09:58:59Z",
+        "updated_at": "2026-12-22T03:55:42Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "48dbac200e047450",
+        "novel": false,
+        "dedup_age_days": 76
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/openai/jillclimb",
+      "kind": "official_repository",
+      "name": "openai/jillclimb",
+      "url": "https://github.com/openai/jillclimb",
+      "provider": "openai",
+      "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+      "capability_tags": [
+        "official",
+        "openai"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 550,
+        "pushed_at": "2026-12-21T13:19:36Z",
+        "updated_at": "2026-12-22T03:58:10Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c74a272a541bf2b3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "kind": "github_repository",
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "provider": "GitHub",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 148833,
+        "forks": 21968,
+        "pushed_at": "2026-12-22T03:50:17Z",
+        "updated_at": "2026-12-22T03:56:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "af8b2bb879f6b306",
+        "novel": false,
+        "dedup_age_days": 102
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/DeusData/codebase-memory-mcp",
+      "kind": "github_repository",
+      "name": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "provider": "GitHub",
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 50249,
+        "forks": 4178,
+        "pushed_at": "2026-12-22T03:53:47Z",
+        "updated_at": "2026-12-22T03:57:12Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "6805c13b72ab2b8c",
+        "novel": false,
+        "dedup_age_days": 54
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/HKUDS/LightRAG",
+      "kind": "github_repository",
+      "name": "HKUDS/LightRAG",
+      "url": "https://github.com/HKUDS/LightRAG",
+      "provider": "GitHub",
+      "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 41257,
+        "forks": 5943,
+        "pushed_at": "2026-12-22T03:41:16Z",
+        "updated_at": "2026-12-22T03:43:11Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1397a8b3d4e67035",
+        "novel": false,
+        "dedup_age_days": 36
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/onyx-dot-app/onyx",
+      "kind": "github_repository",
+      "name": "onyx-dot-app/onyx",
+      "url": "https://github.com/onyx-dot-app/onyx",
+      "provider": "GitHub",
+      "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 33886,
+        "forks": 4836,
+        "pushed_at": "2026-12-22T03:57:49Z",
+        "updated_at": "2026-12-22T03:47:41Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c298f932ea3f90ff",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/QwenLM/qwen-code",
+      "kind": "github_repository",
+      "name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "provider": "GitHub",
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 31520,
+        "forks": 3649,
+        "pushed_at": "2026-12-22T03:54:02Z",
+        "updated_at": "2026-12-22T03:57:05Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "24ddee3cd7abc259",
+        "novel": false,
+        "dedup_age_days": 63
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/screenpipe/screenpipe",
+      "kind": "github_repository",
+      "name": "screenpipe/screenpipe",
+      "url": "https://github.com/screenpipe/screenpipe",
+      "provider": "GitHub",
+      "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 22831,
+        "forks": 2352,
+        "pushed_at": "2026-12-22T03:53:16Z",
+        "updated_at": "2026-12-22T02:38:48Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "3ec55f62278b5923",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/kortix-ai/CompanyOS",
+      "kind": "github_repository",
+      "name": "kortix-ai/CompanyOS",
+      "url": "https://github.com/kortix-ai/CompanyOS",
+      "provider": "GitHub",
+      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 20946,
+        "forks": 3491,
+        "pushed_at": "2026-12-22T03:52:32Z",
+        "updated_at": "2026-12-22T02:48:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "503b6ebabdb5225d",
+        "novel": false,
+        "dedup_age_days": 39
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/lidge-jun/opencodex",
+      "kind": "github_repository",
+      "name": "lidge-jun/opencodex",
+      "url": "https://github.com/lidge-jun/opencodex",
+      "provider": "GitHub",
+      "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 19167,
+        "forks": 1574,
+        "pushed_at": "2026-12-22T03:52:38Z",
+        "updated_at": "2026-12-22T03:52:29Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "23102615b9b2a991",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/expo/exact",
+      "kind": "github_repository",
+      "name": "expo/exact",
+      "url": "https://github.com/expo/exact",
+      "provider": "GitHub",
+      "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 6377,
+        "forks": 256,
+        "pushed_at": "2026-12-22T03:56:54Z",
+        "updated_at": "2026-12-22T03:56:12Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "79f6141ddbba6851",
+        "novel": false,
+        "dedup_age_days": 41
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Open-Less/openless",
+      "kind": "github_repository",
+      "name": "Open-Less/openless",
+      "url": "https://github.com/Open-Less/openless",
+      "provider": "GitHub",
+      "description": "Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4335,
+        "forks": 425,
+        "pushed_at": "2026-12-22T01:59:32Z",
+        "updated_at": "2026-12-22T02:17:29Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "964f6828aa299980",
+        "novel": false,
+        "dedup_age_days": 34
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/study8677/awesome-architecture",
+      "kind": "github_repository",
+      "name": "study8677/awesome-architecture",
+      "url": "https://github.com/study8677/awesome-architecture",
+      "provider": "GitHub",
+      "description": "🧭 The System Design Primer for the AI Era: 40 bilingual tutorials, 31 real-system architecture maps (incl. Claude Code, Codex, RAG, Agents), and 6 end-to-end cases.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2632,
+        "forks": 310,
+        "pushed_at": "2026-12-22T03:41:06Z",
+        "updated_at": "2026-12-22T03:51:08Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "ae691e7bcd61c81f",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Dicklesworthstone/coding_agent_session_search",
+      "kind": "github_repository",
+      "name": "Dicklesworthstone/coding_agent_session_search",
+      "url": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+      "provider": "GitHub",
+      "description": "Unified TUI and CLI to index and search your local coding agent session history across 30+ providers (Codex, Claude Code, Gemini, Cursor, Aider, Copilot, and more) into one searchable timeline. Hybrid search plus robot/JSON output for agents.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1365,
+        "forks": 163,
+        "pushed_at": "2026-12-22T03:58:13Z",
+        "updated_at": "2026-12-21T19:44:47Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "fd0327a9cc5e4634",
+        "novel": false,
+        "dedup_age_days": 43
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/goodroot/hyprwhspr",
+      "kind": "github_repository",
+      "name": "goodroot/hyprwhspr",
+      "url": "https://github.com/goodroot/hyprwhspr",
+      "provider": "GitHub",
+      "description": "Native speech-to-text for Linux - Fast, accurate, private, and hackable system-wide dictation",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1309,
+        "forks": 120,
+        "pushed_at": "2026-12-22T02:37:55Z",
+        "updated_at": "2026-12-21T05:20:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "57b7a9445ca2eaca",
+        "novel": false,
+        "dedup_age_days": 47
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/samvallad33/vestige",
+      "kind": "github_repository",
+      "name": "samvallad33/vestige",
+      "url": "https://github.com/samvallad33/vestige",
+      "provider": "GitHub",
+      "description": "Stateful control plane for Claude Code, Cursor, and MCP agents in Rust. Pre-execution authority, causal memory, and signed commit provenance that stop agents from breaking your repo or forgetting decisions",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 667,
+        "forks": 75,
+        "pushed_at": "2026-12-22T03:53:09Z",
+        "updated_at": "2026-12-21T14:32:03Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "eccd6f67b2e5f2ca",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/xibe-ai/xibe",
+      "kind": "github_repository",
+      "name": "xibe-ai/xibe",
+      "url": "https://github.com/xibe-ai/xibe",
+      "provider": "GitHub",
+      "description": "AI pair programming in your terminal — one static binary, sub-ms startup, any model",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 579,
+        "forks": 36,
+        "pushed_at": "2026-12-22T03:50:42Z",
+        "updated_at": "2026-12-21T15:05:46Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f8c2928ee08f7154",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Valen-Team/open-skydive",
+      "kind": "github_repository",
+      "name": "Valen-Team/open-skydive",
+      "url": "https://github.com/Valen-Team/open-skydive",
+      "provider": "GitHub",
+      "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 567,
+        "forks": 138,
+        "pushed_at": "2026-12-22T03:01:57Z",
+        "updated_at": "2026-12-22T03:29:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f399ba0eabf8e880",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/qybaihe/skyphone",
+      "kind": "github_repository",
+      "name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "provider": "GitHub",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 439,
+        "forks": 77,
+        "pushed_at": "2026-12-22T03:56:19Z",
+        "updated_at": "2026-12-22T03:58:14Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "268705c7f52998bf",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/aqua5230/usage",
+      "kind": "github_repository",
+      "name": "aqua5230/usage",
+      "url": "https://github.com/aqua5230/usage",
+      "provider": "GitHub",
+      "description": "Keep your Claude Code, Codex, Antigravity, Grok CLI and Muse Code quota on screen: 5-hour and weekly limits with reset countdowns, in the macOS menu bar or Windows tray. Free, open source, no telemetry.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 403,
+        "forks": 75,
+        "pushed_at": "2026-12-22T03:57:52Z",
+        "updated_at": "2026-12-20T03:57:52Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "fd1c541ce7319604",
+        "novel": false,
+        "dedup_age_days": 42
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/FootprintAI/Containarium",
+      "kind": "github_repository",
+      "name": "FootprintAI/Containarium",
+      "url": "https://github.com/FootprintAI/Containarium",
+      "provider": "GitHub",
+      "description": "Open-source agent runtime — SSH-native isolation, eBPF egress policy, Kubernetes + LXC backends, GPU passthrough, MCP-native CLI",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 325,
+        "forks": 65,
+        "pushed_at": "2026-12-22T03:57:09Z",
+        "updated_at": "2026-12-15T01:24:00Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2cf18bd8c9e9146a",
+        "novel": false,
+        "dedup_age_days": 64
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/rffrasca/PDFKeeper",
+      "kind": "github_repository",
+      "name": "rffrasca/PDFKeeper",
+      "url": "https://github.com/rffrasca/PDFKeeper",
+      "provider": "GitHub",
+      "description": "Open Source PDF Document Management",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 241,
+        "forks": 18,
+        "pushed_at": "2026-12-22T02:58:01Z",
+        "updated_at": "2026-11-02T11:16:02Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "003a78decedcd50d",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
