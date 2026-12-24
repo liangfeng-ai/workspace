@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:27:08.589941+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 18,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/huggingface/transformers.js",
+      "kind": "official_repository",
+      "name": "huggingface/transformers.js",
+      "url": "https://github.com/huggingface/transformers.js",
+      "provider": "huggingface",
+      "description": "State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 16528,
+        "pushed_at": "2026-12-23T16:14:30Z",
+        "updated_at": "2026-12-24T03:22:40Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "bf32fd2b768bf415",
+        "novel": false,
+        "dedup_age_days": 80
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/speech-to-speech",
+      "kind": "official_repository",
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "provider": "huggingface",
+      "description": "Build voice agents with open-source models",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 14004,
+        "pushed_at": "2026-12-18T13:30:24Z",
+        "updated_at": "2026-12-24T03:24:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "94af92d0b43c764a",
+        "novel": false,
+        "dedup_age_days": 45
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/huggingface_hub",
+      "kind": "official_repository",
+      "name": "huggingface/huggingface_hub",
+      "url": "https://github.com/huggingface/huggingface_hub",
+      "provider": "huggingface",
+      "description": "The official CLI and Python client for the Hugging Face Hub.",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 4168,
+        "pushed_at": "2026-12-23T11:49:56Z",
+        "updated_at": "2026-12-24T03:23:01Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "17736985f2eb76cb",
+        "novel": false,
+        "dedup_age_days": 64
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/can1357/oh-my-pi",
+      "kind": "github_repository",
+      "name": "can1357/oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "provider": "GitHub",
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 41884,
+        "forks": 5023,
+        "pushed_at": "2026-12-24T03:22:21Z",
+        "updated_at": "2026-12-24T03:26:55Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a9fe0de22090af6f",
+        "novel": false,
+        "dedup_age_days": 45
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/zhouxiaoka/autoclip",
+      "kind": "github_repository",
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "provider": "GitHub",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 24946,
+        "forks": 3076,
+        "pushed_at": "2026-12-24T03:23:08Z",
+        "updated_at": "2026-12-24T03:26:34Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9e710143066dc585",
+        "novel": false,
+        "dedup_age_days": 70
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/OpenWhispr/openwhispr",
+      "kind": "github_repository",
+      "name": "OpenWhispr/openwhispr",
+      "url": "https://github.com/OpenWhispr/openwhispr",
+      "provider": "GitHub",
+      "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 14047,
+        "forks": 1866,
+        "pushed_at": "2026-12-24T02:26:18Z",
+        "updated_at": "2026-12-24T03:01:21Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "124ead8d0c7fe936",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/anomalyco/hex",
+      "kind": "github_repository",
+      "name": "anomalyco/hex",
+      "url": "https://github.com/anomalyco/hex",
+      "provider": "GitHub",
+      "description": "Local voice dictation for mac, windows and linux",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 11712,
+        "forks": 930,
+        "pushed_at": "2026-12-24T02:06:45Z",
+        "updated_at": "2026-12-24T03:23:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "61849fd173e139a4",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/melgarafael/DeskcommCRM",
+      "kind": "github_repository",
+      "name": "melgarafael/DeskcommCRM",
+      "url": "https://github.com/melgarafael/DeskcommCRM",
+      "provider": "GitHub",
+      "description": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 5802,
+        "forks": 1793,
+        "pushed_at": "2026-12-24T03:25:44Z",
+        "updated_at": "2026-12-24T02:59:47Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b90426ebdca2a808",
+        "novel": false,
+        "dedup_age_days": 43
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/zilliztech/memsearch",
+      "kind": "github_repository",
+      "name": "zilliztech/memsearch",
+      "url": "https://github.com/zilliztech/memsearch",
+      "provider": "GitHub",
+      "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3103,
+        "forks": 326,
+        "pushed_at": "2026-12-24T03:06:18Z",
+        "updated_at": "2026-12-23T15:48:01Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8a8e32308623ee81",
+        "novel": false,
+        "dedup_age_days": 49
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/cogwheel0/conduit",
+      "kind": "github_repository",
+      "name": "cogwheel0/conduit",
+      "url": "https://github.com/cogwheel0/conduit",
+      "provider": "GitHub",
+      "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2672,
+        "forks": 308,
+        "pushed_at": "2026-12-24T03:23:09Z",
+        "updated_at": "2026-12-24T02:02:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "179f06484475becb",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/RustXNG/RustXNG",
+      "kind": "github_repository",
+      "name": "RustXNG/RustXNG",
+      "url": "https://github.com/RustXNG/RustXNG",
+      "provider": "GitHub",
+      "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1655,
+        "forks": 132,
+        "pushed_at": "2026-12-24T03:06:18Z",
+        "updated_at": "2026-12-24T03:24:54Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e303902087743f4a",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/liliu-z/stashbase",
+      "kind": "github_repository",
+      "name": "liliu-z/stashbase",
+      "url": "https://github.com/liliu-z/stashbase",
+      "provider": "GitHub",
+      "description": "Open-source local-first desktop AI workspace. Let Claude Code, Codex, Antigravity, and other agents search and work with your local PDFs, Office docs, and Markdown.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1560,
+        "forks": 58,
+        "pushed_at": "2026-12-24T01:56:07Z",
+        "updated_at": "2026-12-23T08:00:04Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e643523aef05549b",
+        "novel": false,
+        "dedup_age_days": 80
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/bpwhelan/GameSentenceMiner",
+      "kind": "github_repository",
+      "name": "bpwhelan/GameSentenceMiner",
+      "url": "https://github.com/bpwhelan/GameSentenceMiner",
+      "provider": "GitHub",
+      "description": "An immersion toolkit for learning Languages through games and other visual media.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1002,
+        "forks": 64,
+        "pushed_at": "2026-12-24T01:39:29Z",
+        "updated_at": "2026-12-23T19:08:40Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "61280f87e9339021",
+        "novel": false,
+        "dedup_age_days": 85
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/decionis/agent-safe-pipeline",
+      "kind": "github_repository",
+      "name": "decionis/agent-safe-pipeline",
+      "url": "https://github.com/decionis/agent-safe-pipeline",
+      "provider": "GitHub",
+      "description": "Your AI agents act only within the authority you delegate: your policy clears routine calls, exceptions wait for a person, and every decision leaves a record an auditor can check. Open-source runtime for Decionis Control: library, HTTP gateway, MCP proxy and CLI.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 650,
+        "forks": 71,
+        "pushed_at": "2026-12-24T03:24:28Z",
+        "updated_at": "2026-12-24T02:29:32Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9986b31fc58bf2d1",
+        "novel": false,
+        "dedup_age_days": 99
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/plmbr/notebook-intelligence",
+      "kind": "github_repository",
+      "name": "plmbr/notebook-intelligence",
+      "url": "https://github.com/plmbr/notebook-intelligence",
+      "provider": "GitHub",
+      "description": "A JupyterLab extension supporting Claude Code, Copilot, Ollama, and OpenAI-compatible LLMs, with MCP, skills, plugins, and notebook agents.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 364,
+        "forks": 70,
+        "pushed_at": "2026-12-24T02:35:24Z",
+        "updated_at": "2026-12-24T01:40:25Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1dcd3d8cd574aba9",
+        "novel": false,
+        "dedup_age_days": 98
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/therandomsecurityguy/signet",
+      "kind": "github_repository",
+      "name": "therandomsecurityguy/signet",
+      "url": "https://github.com/therandomsecurityguy/signet",
+      "provider": "GitHub",
+      "description": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 231,
+        "forks": 2,
+        "pushed_at": "2026-12-24T03:22:11Z",
+        "updated_at": "2026-12-11T05:33:44Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "564995dcb17e9423",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/customermates/customermates",
+      "kind": "github_repository",
+      "name": "customermates/customermates",
+      "url": "https://github.com/customermates/customermates",
+      "provider": "GitHub",
+      "description": "CRM to follow up on every client conversation: LinkedIn and email beside each client, dated next steps, MCP for Claude and ChatGPT, self-hostable core.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 227,
+        "forks": 36,
+        "pushed_at": "2026-12-24T03:25:29Z",
+        "updated_at": "2026-12-23T16:41:32Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d71b16cd36a672e3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ximizhou/convenient_window_free",
+      "kind": "github_repository",
+      "name": "ximizhou/convenient_window_free",
+      "url": "https://github.com/ximizhou/convenient_window_free",
+      "provider": "GitHub",
+      "description": "Windows 11 window tools for hot corners, edge hiding, mouse gestures and layouts. Available as a standalone desktop app and a DeepSeek Harness (DSH) plugin.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 212,
+        "forks": 10,
+        "pushed_at": "2026-12-24T03:18:43Z",
+        "updated_at": "2026-12-22T05:20:55Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "ebd37fdf0c4f878b",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
