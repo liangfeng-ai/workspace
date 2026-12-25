@@ -54,7 +54,7 @@
       "fingerprint": "bdc25d48fb447e2a"
     },
     "github_repository:https://github.com/ShareX/ShareX": {
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-25",
       "fingerprint": "bc7b30c6a34fb6eb"
     },
     "github_repository:https://github.com/opendataloader-project/opendataloader-pdf": {
@@ -142,7 +142,7 @@
       "fingerprint": "7b419af92a61e20d"
     },
     "github_repository:https://github.com/heygen-com/hyperframes": {
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-25",
       "fingerprint": "0a895c1fcda1a8e7"
     },
     "github_repository:https://github.com/speakeasy-api/gram": {
@@ -214,7 +214,7 @@
       "fingerprint": "32401ba5aed008d7"
     },
     "github_repository:https://github.com/stablyai/orca": {
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-25",
       "fingerprint": "2149099ea4e39512"
     },
     "official_repository:https://github.com/mistralai/mistral-vibe": {
@@ -3482,7 +3482,7 @@
       "fingerprint": "1854b555b4d28738"
     },
     "official_repository:https://github.com/groq/groq-frontend-base": {
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-25",
       "fingerprint": "8bbc530b5ca95b09"
     },
     "official_repository:https://github.com/openai/snap-o": {
@@ -3542,7 +3542,7 @@
       "fingerprint": "9e4f350fffecc054"
     },
     "github_repository:https://github.com/JudgePeach/math-question-bank": {
-      "last_seen": "2026-10-27",
+      "last_seen": "2026-12-25",
       "fingerprint": "bf072a44bd6dd3ae"
     },
     "github_repository:https://github.com/wxyhgk/retain-pdf": {
@@ -5350,7 +5350,7 @@
       "fingerprint": "3ad9379e260d2fef"
     },
     "github_repository:https://github.com/poco-ai/Agentero": {
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-25",
       "fingerprint": "b7cbf995fe5747a6"
     },
     "github_repository:https://github.com/Gentleman-Programming/gentle-shell": {
@@ -6636,6 +6636,58 @@
     "github_repository:https://github.com/cogwheel0/conduit": {
       "last_seen": "2026-12-24",
       "fingerprint": "179f06484475becb"
+    },
+    "github_repository:https://github.com/Ahoo-Wang/Wow": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "8826dae5c020fbb6"
+    },
+    "github_repository:https://github.com/naxhq/NexQ": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "542dc1c3bc568ebf"
+    },
+    "github_repository:https://github.com/Blue-B/Cueaxis": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "34e049f9df7aee65"
+    },
+    "github_repository:https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "40d1e32bdb30859b"
+    },
+    "github_repository:https://github.com/harshalgajjar/Reminal": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "598152576058c154"
+    },
+    "github_repository:https://github.com/pipelab-org/pipelock": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "12136d34c61a44da"
+    },
+    "github_repository:https://github.com/infino-ai/infino": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "420f16eb7fa18ea1"
+    },
+    "github_repository:https://github.com/Luciole-Studio/Misaka-Agent": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "fc112131980dc93e"
+    },
+    "github_repository:https://github.com/getzipzi/zipzi-2d": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "4760ccef6faf72b0"
+    },
+    "github_repository:https://github.com/M87shaonv/workdaddy-M87": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "dd1fafebbba4e71e"
+    },
+    "github_repository:https://github.com/Ontos-AI/knowhere": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "71a8d11edd27aa64"
+    },
+    "hf_model:https://huggingface.co/models/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "f75922a9c56d61cc"
+    },
+    "hf_space:https://huggingface.co/spaces/Roh29/qwen-image-21-uncensored": {
+      "last_seen": "2026-12-25",
+      "fingerprint": "f98907e885cea312"
     }
   }
 }

@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T03:13:17.249662+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 19,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/groq/groq-frontend-base",
+      "kind": "official_repository",
+      "name": "groq/groq-frontend-base",
+      "url": "https://github.com/groq/groq-frontend-base",
+      "provider": "groq",
+      "description": "Base project for bootstrapping frontend projects",
+      "capability_tags": [
+        "groq",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 18,
+        "pushed_at": "2026-11-25T17:56:30Z",
+        "updated_at": "2026-12-12T18:56:57Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8bbc530b5ca95b09",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/stablyai/orca",
+      "kind": "github_repository",
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "provider": "GitHub",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 211231,
+        "forks": 13710,
+        "pushed_at": "2026-12-25T03:12:50Z",
+        "updated_at": "2026-12-25T03:13:04Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2149099ea4e39512",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/heygen-com/hyperframes",
+      "kind": "github_repository",
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "provider": "GitHub",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 113459,
+        "forks": 10718,
+        "pushed_at": "2026-12-25T03:11:27Z",
+        "updated_at": "2026-12-25T03:11:16Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "0a895c1fcda1a8e7",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ShareX/ShareX",
+      "kind": "github_repository",
+      "name": "ShareX/ShareX",
+      "url": "https://github.com/ShareX/ShareX",
+      "provider": "GitHub",
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 42655,
+        "forks": 4194,
+        "pushed_at": "2026-12-25T02:07:12Z",
+        "updated_at": "2026-12-25T02:58:23Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "bc7b30c6a34fb6eb",
+        "novel": false,
+        "dedup_age_days": 67
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Ontos-AI/knowhere",
+      "kind": "github_repository",
+      "name": "Ontos-AI/knowhere",
+      "url": "https://github.com/Ontos-AI/knowhere",
+      "provider": "GitHub",
+      "description": "Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4357,
+        "forks": 330,
+        "pushed_at": "2026-12-25T03:10:50Z",
+        "updated_at": "2026-12-25T03:10:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "71a8d11edd27aa64",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/poco-ai/Agentero",
+      "kind": "github_repository",
+      "name": "poco-ai/Agentero",
+      "url": "https://github.com/poco-ai/Agentero",
+      "provider": "GitHub",
+      "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3374,
+        "forks": 258,
+        "pushed_at": "2026-12-25T02:54:19Z",
+        "updated_at": "2026-12-25T02:42:38Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b7cbf995fe5747a6",
+        "novel": false,
+        "dedup_age_days": 44
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/pipelab-org/pipelock",
+      "kind": "github_repository",
+      "name": "pipelab-org/pipelock",
+      "url": "https://github.com/pipelab-org/pipelock",
+      "provider": "GitHub",
+      "description": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action receipts: verifiable audit evidence from outside the agent.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1069,
+        "forks": 122,
+        "pushed_at": "2026-12-25T03:13:05Z",
+        "updated_at": "2026-12-24T09:42:45Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "12136d34c61a44da",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "kind": "github_repository",
+      "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "provider": "GitHub",
+      "description": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 948,
+        "forks": 112,
+        "pushed_at": "2026-12-25T03:12:58Z",
+        "updated_at": "2026-12-25T03:13:01Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "40d1e32bdb30859b",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Blue-B/Cueaxis",
+      "kind": "github_repository",
+      "name": "Blue-B/Cueaxis",
+      "url": "https://github.com/Blue-B/Cueaxis",
+      "provider": "GitHub",
+      "description": "A free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimited use, no signup, no cloud.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 889,
+        "forks": 73,
+        "pushed_at": "2026-12-25T01:29:55Z",
+        "updated_at": "2026-12-24T03:32:56Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "34e049f9df7aee65",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/JudgePeach/math-question-bank",
+      "kind": "github_repository",
+      "name": "JudgePeach/math-question-bank",
+      "url": "https://github.com/JudgePeach/math-question-bank",
+      "provider": "GitHub",
+      "description": "本地化高中数学题库管理系统，支持 LaTeX 实时渲染、智能大模型 AI 解析与 OCR 公式识别。Localized High School Math Question Bank Management System, supporting real-time LaTeX rendering, smart LLM AI parsing & solving, and formula OCR recognition.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 503,
+        "forks": 132,
+        "pushed_at": "2026-12-25T02:55:52Z",
+        "updated_at": "2026-12-25T02:53:43Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "bf072a44bd6dd3ae",
+        "novel": false,
+        "dedup_age_days": 59
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "kind": "hf_model",
+      "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/models/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "arxiv:2604.18556",
+        "arxiv:2605.00649",
+        "base_model:meta-models/muse-glimmer-1.5-30b",
+        "base_model:quantized:meta-models/muse-glimmer-1.5-30b",
+        "conversational",
+        "dense",
+        "endpoints_compatible",
+        "gguf",
+        "gsq",
+        "image-text-to-text",
+        "imatrix",
+        "ist-daslab",
+        "license:apache-2.0",
+        "mixed-precision",
+        "muse-glimmer",
+        "quantization",
+        "rco",
+        "region:us"
+      ],
+      "input_output": "image-text-to-text -> inference result",
+      "signals": {
+        "downloads": 538169,
+        "likes": 438,
+        "updated_at": null,
+        "pipeline_tag": "image-text-to-text"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f75922a9c56d61cc",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/M87shaonv/workdaddy-M87",
+      "kind": "github_repository",
+      "name": "M87shaonv/workdaddy-M87",
+      "url": "https://github.com/M87shaonv/workdaddy-M87",
+      "provider": "GitHub",
+      "description": "WorkBuddy系列与CodeBuddy系列产品桌面端增强助手workdaddy与codedaddy修复更新分支，含WorkBuddyCLI插件：多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；会话指标与用量计算配额等等更多持续更新实用功能，账号与配置全部留在本机。 本机回环 CDP 注入",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 347,
+        "forks": 84,
+        "pushed_at": "2026-12-25T03:10:55Z",
+        "updated_at": "2026-12-25T02:47:56Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "dd1fafebbba4e71e",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/harshalgajjar/Reminal",
+      "kind": "github_repository",
+      "name": "harshalgajjar/Reminal",
+      "url": "https://github.com/harshalgajjar/Reminal",
+      "provider": "GitHub",
+      "description": "Close the lid and walk away — every window, desktop and terminal on your machines, live in any browser. E2E-encrypted, no open ports, no client, no account.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 314,
+        "forks": 14,
+        "pushed_at": "2026-12-25T03:10:51Z",
+        "updated_at": "2026-12-24T05:56:38Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "598152576058c154",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Ahoo-Wang/Wow",
+      "kind": "github_repository",
+      "name": "Ahoo-Wang/Wow",
+      "url": "https://github.com/Ahoo-Wang/Wow",
+      "provider": "GitHub",
+      "description": "Domain Model as a Service for Kotlin & TypeScript — write aggregates once; get event-sourced APIs, read models, typed clients, data workbenches, and AI tools.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 304,
+        "forks": 45,
+        "pushed_at": "2026-12-25T03:12:34Z",
+        "updated_at": "2026-12-25T01:19:10Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8826dae5c020fbb6",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/getzipzi/zipzi-2d",
+      "kind": "github_repository",
+      "name": "getzipzi/zipzi-2d",
+      "url": "https://github.com/getzipzi/zipzi-2d",
+      "provider": "GitHub",
+      "description": "An AI Agent-Ready 2D Modeling and Animation Tool.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 284,
+        "forks": 28,
+        "pushed_at": "2026-12-25T03:12:20Z",
+        "updated_at": "2026-12-24T14:33:56Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "4760ccef6faf72b0",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Luciole-Studio/Misaka-Agent",
+      "kind": "github_repository",
+      "name": "Luciole-Studio/Misaka-Agent",
+      "url": "https://github.com/Luciole-Studio/Misaka-Agent",
+      "provider": "GitHub",
+      "description": "A multi-agent research system for the humanities and social sciences.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 257,
+        "forks": 20,
+        "pushed_at": "2026-12-25T02:57:02Z",
+        "updated_at": "2026-12-21T11:35:09Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "fc112131980dc93e",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/infino-ai/infino",
+      "kind": "github_repository",
+      "name": "infino-ai/infino",
+      "url": "https://github.com/infino-ai/infino",
+      "provider": "GitHub",
+      "description": "Full-text, vector, hybrid and SQL search over one copy of your data. 2× faster than Lucene. No servers: the index is plain Parquet on S3 or local disk.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 241,
+        "forks": 42,
+        "pushed_at": "2026-12-25T03:02:16Z",
+        "updated_at": "2026-12-23T03:42:18Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "420f16eb7fa18ea1",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/naxhq/NexQ",
+      "kind": "github_repository",
+      "name": "naxhq/NexQ",
+      "url": "https://github.com/naxhq/NexQ",
+      "provider": "GitHub",
+      "description": "Open-source AI meeting assistant for Windows, with macOS and Linux betas. Transcribes both sides of a call live and answers from your own notes, with local models or the AI you already use. https://getnexq.com",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 241,
+        "forks": 71,
+        "pushed_at": "2026-12-25T01:40:16Z",
+        "updated_at": "2026-12-24T19:07:37Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "542dc1c3bc568ebf",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/Roh29/qwen-image-21-uncensored",
+      "kind": "hf_space",
+      "name": "Roh29/qwen-image-21-uncensored",
+      "url": "https://huggingface.co/spaces/Roh29/qwen-image-21-uncensored",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 67,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f98907e885cea312",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
