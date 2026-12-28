@@ -1,0 +1,774 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T02:56:05.903968+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 25,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/openai/openai-node",
+      "kind": "official_repository",
+      "name": "openai/openai-node",
+      "url": "https://github.com/openai/openai-node",
+      "provider": "openai",
+      "description": "Official JavaScript / TypeScript library for the OpenAI API",
+      "capability_tags": [
+        "official",
+        "openai"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 11340,
+        "pushed_at": "2026-12-26T23:55:49Z",
+        "updated_at": "2026-12-28T02:54:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8df81deee2b33aa8",
+        "novel": false,
+        "dedup_age_days": 91
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/chat-ui",
+      "kind": "official_repository",
+      "name": "huggingface/chat-ui",
+      "url": "https://github.com/huggingface/chat-ui",
+      "provider": "huggingface",
+      "description": "The open source codebase powering HuggingChat",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 11096,
+        "pushed_at": "2026-12-26T13:35:05Z",
+        "updated_at": "2026-12-28T02:54:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9b177dcab16205b8",
+        "novel": false,
+        "dedup_age_days": 104
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/tau",
+      "kind": "official_repository",
+      "name": "huggingface/tau",
+      "url": "https://github.com/huggingface/tau",
+      "provider": "huggingface",
+      "description": "A Python port of Pi’s minimalist coding agent.",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 3126,
+        "pushed_at": "2026-12-27T16:23:22Z",
+        "updated_at": "2026-12-28T02:48:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a6b82e6a173cf32d",
+        "novel": false,
+        "dedup_age_days": 59
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/openai/openai-live-esp32",
+      "kind": "official_repository",
+      "name": "openai/openai-live-esp32",
+      "url": "https://github.com/openai/openai-live-esp32",
+      "provider": "openai",
+      "description": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+      "capability_tags": [
+        "official",
+        "openai"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 1141,
+        "pushed_at": "2026-12-27T00:02:36Z",
+        "updated_at": "2026-12-28T02:54:56Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a698228a806d9ec3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/mistralai/cli",
+      "kind": "official_repository",
+      "name": "mistralai/cli",
+      "url": "https://github.com/mistralai/cli",
+      "provider": "mistralai",
+      "description": "",
+      "capability_tags": [
+        "mistralai",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 9,
+        "pushed_at": "2026-12-23T13:56:04Z",
+        "updated_at": "2026-12-27T20:17:59Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "541cb2183af89f07",
+        "novel": false,
+        "dedup_age_days": 53
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/NousResearch/hermes-agent",
+      "kind": "github_repository",
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "provider": "GitHub",
+      "description": "The agent that grows with you",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 276720,
+        "forks": 63595,
+        "pushed_at": "2026-12-28T02:55:57Z",
+        "updated_at": "2026-12-28T02:54:14Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "3029a56adfe06d26",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/MemTensor/MemOS",
+      "kind": "github_repository",
+      "name": "MemTensor/MemOS",
+      "url": "https://github.com/MemTensor/MemOS",
+      "provider": "GitHub",
+      "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 12716,
+        "forks": 1153,
+        "pushed_at": "2026-12-28T02:42:52Z",
+        "updated_at": "2026-12-28T02:47:02Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "01cb9bb55ec07232",
+        "novel": false,
+        "dedup_age_days": 122
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/superdesigndev/treg",
+      "kind": "github_repository",
+      "name": "superdesigndev/treg",
+      "url": "https://github.com/superdesigndev/treg",
+      "provider": "GitHub",
+      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 11339,
+        "forks": 1363,
+        "pushed_at": "2026-12-28T02:53:28Z",
+        "updated_at": "2026-12-28T02:55:48Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "fb92a25f767a34c3",
+        "novel": false,
+        "dedup_age_days": 49
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/BuilderIO/agent-native",
+      "kind": "github_repository",
+      "name": "BuilderIO/agent-native",
+      "url": "https://github.com/BuilderIO/agent-native",
+      "provider": "GitHub",
+      "description": "Apps that adapt to every person",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 7897,
+        "forks": 752,
+        "pushed_at": "2026-12-28T02:54:19Z",
+        "updated_at": "2026-12-28T02:54:43Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "fb9f2f29a8209b50",
+        "novel": false,
+        "dedup_age_days": 39
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/dataease/SQLBot",
+      "kind": "github_repository",
+      "name": "dataease/SQLBot",
+      "url": "https://github.com/dataease/SQLBot",
+      "provider": "GitHub",
+      "description": "🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 7376,
+        "forks": 988,
+        "pushed_at": "2026-12-28T02:48:22Z",
+        "updated_at": "2026-12-28T02:33:24Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "cf8ab5915a8a6573",
+        "novel": false,
+        "dedup_age_days": 56
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/NVlabs/nanolize",
+      "kind": "github_repository",
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "provider": "GitHub",
+      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4087,
+        "forks": 321,
+        "pushed_at": "2026-12-28T02:52:34Z",
+        "updated_at": "2026-12-28T02:53:11Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "cc76da0bdc43eca2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/TensorBlock/awesome-mcp-servers",
+      "kind": "github_repository",
+      "name": "TensorBlock/awesome-mcp-servers",
+      "url": "https://github.com/TensorBlock/awesome-mcp-servers",
+      "provider": "GitHub",
+      "description": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1535,
+        "forks": 4211,
+        "pushed_at": "2026-12-28T02:55:00Z",
+        "updated_at": "2026-12-28T00:54:18Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "315945693fe36746",
+        "novel": false,
+        "dedup_age_days": 147
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/hashgraph-online/awesome-ai-plugins",
+      "kind": "github_repository",
+      "name": "hashgraph-online/awesome-ai-plugins",
+      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+      "provider": "GitHub",
+      "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1363,
+        "forks": 1667,
+        "pushed_at": "2026-12-28T02:55:34Z",
+        "updated_at": "2026-12-28T02:39:16Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "07ddc30c9a0e6266",
+        "novel": false,
+        "dedup_age_days": 95
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/codelibs/fess",
+      "kind": "github_repository",
+      "name": "codelibs/fess",
+      "url": "https://github.com/codelibs/fess",
+      "provider": "GitHub",
+      "description": "Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1170,
+        "forks": 184,
+        "pushed_at": "2026-12-28T02:49:08Z",
+        "updated_at": "2026-12-28T02:50:43Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b733130a95a23fb4",
+        "novel": false,
+        "dedup_age_days": 98
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/rshankras/claude-code-apple-skills",
+      "kind": "github_repository",
+      "name": "rshankras/claude-code-apple-skills",
+      "url": "https://github.com/rshankras/claude-code-apple-skills",
+      "provider": "GitHub",
+      "description": "Claude Code skills for Apple platform development (iOS, macOS, iPadOS) — product validation, code generation, App Store optimization, and more",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 972,
+        "forks": 87,
+        "pushed_at": "2026-12-28T02:41:02Z",
+        "updated_at": "2026-12-27T20:24:33Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "28509f89ffb1478c",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Snailclimb/AIGuide",
+      "kind": "github_repository",
+      "name": "Snailclimb/AIGuide",
+      "url": "https://github.com/Snailclimb/AIGuide",
+      "provider": "GitHub",
+      "description": "AI 应用开发、AI 编程实战与面试指南，涵盖 LLM、Agent、RAG、MCP、Claude Code、Codex 等核心技术与工程实践。",
+      "capability_tags": [
+        "ai-agents",
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 816,
+        "forks": 93,
+        "pushed_at": "2026-12-28T02:52:00Z",
+        "updated_at": "2026-12-27T11:20:49Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "12d35092a9c718be",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/aqm857886159/Nomi",
+      "kind": "github_repository",
+      "name": "aqm857886159/Nomi",
+      "url": "https://github.com/aqm857886159/Nomi",
+      "provider": "GitHub",
+      "description": "Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 722,
+        "forks": 157,
+        "pushed_at": "2026-12-28T02:54:47Z",
+        "updated_at": "2026-12-26T02:04:33Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b337b5a5bb50358b",
+        "novel": false,
+        "dedup_age_days": 118
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/TelegramMessenger/TinyASR",
+      "kind": "hf_model",
+      "name": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/models/TelegramMessenger/TinyASR",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "af",
+        "am",
+        "ar",
+        "as",
+        "asr",
+        "automatic-speech-recognition",
+        "az",
+        "ba",
+        "be",
+        "bg",
+        "bn",
+        "bs",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fa",
+        "fi",
+        "fr",
+        "gu",
+        "he",
+        "hi",
+        "hr",
+        "hu",
+        "hy",
+        "id",
+        "int4",
+        "is",
+        "it",
+        "ja",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "ku",
+        "ky",
+        "license:gpl-3.0",
+        "lo",
+        "lt",
+        "lv",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "multilingual",
+        "my",
+        "nb",
+        "nl",
+        "nn",
+        "on-device",
+        "or",
+        "pa",
+        "pl",
+        "pt",
+        "quantized",
+        "region:us",
+        "ro",
+        "ru",
+        "safetensors",
+        "si",
+        "sk",
+        "sl",
+        "speech-recognition",
+        "sq",
+        "sr",
+        "streaming",
+        "sv",
+        "ta",
+        "te",
+        "tg",
+        "th",
+        "tinyasr",
+        "tk",
+        "tr",
+        "tt",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "yue",
+        "zapformer",
+        "zh",
+        "zipformer"
+      ],
+      "input_output": "automatic-speech-recognition -> inference result",
+      "signals": {
+        "downloads": 0,
+        "likes": 658,
+        "updated_at": null,
+        "pipeline_tag": "automatic-speech-recognition"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2df95d9e4ef3c25f",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/FermionResearch/Neutrino-2",
+      "kind": "hf_model",
+      "name": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/models/FermionResearch/Neutrino-2",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "apple-silicon",
+        "base_model:quantized:thinkingmachines/inkling-2-mini",
+        "base_model:thinkingmachines/inkling-2-mini",
+        "bn",
+        "conversational",
+        "de",
+        "edge-ai",
+        "en",
+        "es",
+        "fermion-kv",
+        "fermion-research",
+        "fr",
+        "ja",
+        "license:other",
+        "local-agents",
+        "looped",
+        "neutrino-2",
+        "neutrino2",
+        "reasoning",
+        "region:us",
+        "ru",
+        "sw",
+        "te",
+        "text-generation",
+        "th",
+        "zh"
+      ],
+      "input_output": "text-generation -> inference result",
+      "signals": {
+        "downloads": 12050,
+        "likes": 633,
+        "updated_at": null,
+        "pipeline_tag": "text-generation"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9444bec8ddb2f832",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/tencent/Hy4.1-flash",
+      "kind": "hf_model",
+      "name": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/models/tencent/Hy4.1-flash",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "conversational",
+        "endpoints_compatible",
+        "hunyuan",
+        "hy4.1-flash",
+        "hy_v4_flash",
+        "image-text-to-text",
+        "instruct",
+        "license:other",
+        "moe",
+        "multimodal",
+        "region:us",
+        "safetensors",
+        "text-generation",
+        "transformers"
+      ],
+      "input_output": "image-text-to-text -> inference result",
+      "signals": {
+        "downloads": 6320,
+        "likes": 479,
+        "updated_at": null,
+        "pipeline_tag": "image-text-to-text"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2f35f253dec69905",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/inclusionAI/Ling-3.3-flash",
+      "kind": "hf_model",
+      "name": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/models/inclusionAI/Ling-3.3-flash",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "bailing_moe_v3_vl",
+        "conversational",
+        "custom_code",
+        "en",
+        "fp8",
+        "image-text-to-text",
+        "license:mit",
+        "region:us",
+        "safetensors",
+        "zh"
+      ],
+      "input_output": "image-text-to-text -> inference result",
+      "signals": {
+        "downloads": 2934,
+        "likes": 452,
+        "updated_at": null,
+        "pipeline_tag": "image-text-to-text"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7a053b15a3b0798e",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/istupakov/onnx-asr",
+      "kind": "github_repository",
+      "name": "istupakov/onnx-asr",
+      "url": "https://github.com/istupakov/onnx-asr",
+      "provider": "GitHub",
+      "description": "A lightweight Python package for Automatic Speech Recognition using ONNX models",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 404,
+        "forks": 41,
+        "pushed_at": "2026-12-28T02:11:07Z",
+        "updated_at": "2026-12-25T14:04:24Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c66e503ea50064f2",
+        "novel": false,
+        "dedup_age_days": 133
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/YyAdnBug/kitty-tools",
+      "kind": "github_repository",
+      "name": "YyAdnBug/kitty-tools",
+      "url": "https://github.com/YyAdnBug/kitty-tools",
+      "provider": "GitHub",
+      "description": "免费开源的 macOS / Windows 效率工具：剪贴板历史、划词翻译、截图翻译、截图标注、长截图、录屏、启动器、便签、刘海岛、菜单栏管理。Free, open-source menu bar app for Mac: clipboard manager, screenshot & OCR, screen recorder, translator, app launcher, notch. Native Swift, macOS 15+.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 363,
+        "forks": 63,
+        "pushed_at": "2026-12-28T02:47:58Z",
+        "updated_at": "2026-12-28T02:31:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "42456df24863733b",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/elitan/kvist",
+      "kind": "github_repository",
+      "name": "elitan/kvist",
+      "url": "https://github.com/elitan/kvist",
+      "provider": "GitHub",
+      "description": "Give every AI agent its own database. Postgres-compatible, with instant, disposable branches. Built in Rust.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 246,
+        "forks": 4,
+        "pushed_at": "2026-12-28T02:54:37Z",
+        "updated_at": "2026-12-28T02:53:55Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e6f854c7d362ded5",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm",
+      "kind": "hf_space",
+      "name": "Tbill7787/wan2-2-i2v-v3jm",
+      "url": "https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 59,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f368dae4845091a7",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}

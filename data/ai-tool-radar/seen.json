@@ -102,7 +102,7 @@
       "fingerprint": "217acbd04b5164e0"
     },
     "github_repository:https://github.com/istupakov/onnx-asr": {
-      "last_seen": "2026-08-17",
+      "last_seen": "2026-12-28",
       "fingerprint": "c66e503ea50064f2"
     },
     "github_repository:https://github.com/screenpipe/screenpipe": {
@@ -394,7 +394,7 @@
       "fingerprint": "f5ed541ee5844dbb"
     },
     "official_repository:https://github.com/huggingface/tau": {
-      "last_seen": "2026-10-30",
+      "last_seen": "2026-12-28",
       "fingerprint": "a6b82e6a173cf32d"
     },
     "github_repository:https://github.com/1jehuang/jcode": {
@@ -570,7 +570,7 @@
       "fingerprint": "ff91598b44324e88"
     },
     "github_repository:https://github.com/NousResearch/hermes-agent": {
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-28",
       "fingerprint": "3029a56adfe06d26"
     },
     "official_repository:https://github.com/mistralai/platform-docs-public": {
@@ -1662,7 +1662,7 @@
       "fingerprint": "75cd270d22d3ba9d"
     },
     "github_repository:https://github.com/TensorBlock/awesome-mcp-servers": {
-      "last_seen": "2026-08-03",
+      "last_seen": "2026-12-28",
       "fingerprint": "315945693fe36746"
     },
     "github_repository:https://github.com/openclaw/mcporter": {
@@ -2122,7 +2122,7 @@
       "fingerprint": "d30a8834919eb8ba"
     },
     "github_repository:https://github.com/codelibs/fess": {
-      "last_seen": "2026-09-21",
+      "last_seen": "2026-12-28",
       "fingerprint": "b733130a95a23fb4"
     },
     "github_repository:https://github.com/kodustech/kodus-ai": {
@@ -2214,7 +2214,7 @@
       "fingerprint": "3eb0d2e12353728a"
     },
     "github_repository:https://github.com/superdesigndev/treg": {
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-28",
       "fingerprint": "fb92a25f767a34c3"
     },
     "github_repository:https://github.com/googleapis/mcp-toolbox": {
@@ -2498,7 +2498,7 @@
       "fingerprint": "261815133b681ec9"
     },
     "official_repository:https://github.com/mistralai/cli": {
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-28",
       "fingerprint": "541cb2183af89f07"
     },
     "official_repository:https://github.com/openai/openai-python": {
@@ -2506,7 +2506,7 @@
       "fingerprint": "edd1b3b4fa25a618"
     },
     "official_repository:https://github.com/openai/openai-node": {
-      "last_seen": "2026-09-28",
+      "last_seen": "2026-12-28",
       "fingerprint": "8df81deee2b33aa8"
     },
     "hf_model:https://huggingface.co/models/Gazingstars123/Anima-2.9B": {
@@ -2950,7 +2950,7 @@
       "fingerprint": "749e5a5222cf3277"
     },
     "github_repository:https://github.com/MemTensor/MemOS": {
-      "last_seen": "2026-08-28",
+      "last_seen": "2026-12-28",
       "fingerprint": "01cb9bb55ec07232"
     },
     "github_repository:https://github.com/GreptimeTeam/greptimedb": {
@@ -3086,7 +3086,7 @@
       "fingerprint": "a24b297a6c95a795"
     },
     "github_repository:https://github.com/aqm857886159/Nomi": {
-      "last_seen": "2026-09-01",
+      "last_seen": "2026-12-28",
       "fingerprint": "b337b5a5bb50358b"
     },
     "github_repository:https://github.com/casdoor/casdoor": {
@@ -3574,7 +3574,7 @@
       "fingerprint": "ee1c8ad7008ecfaa"
     },
     "official_repository:https://github.com/huggingface/chat-ui": {
-      "last_seen": "2026-09-15",
+      "last_seen": "2026-12-28",
       "fingerprint": "9b177dcab16205b8"
     },
     "hf_model:https://huggingface.co/models/XHToken/Spark-X2.5-4B": {
@@ -3934,7 +3934,7 @@
       "fingerprint": "c0e72ac6aac93573"
     },
     "github_repository:https://github.com/hashgraph-online/awesome-ai-plugins": {
-      "last_seen": "2026-09-24",
+      "last_seen": "2026-12-28",
       "fingerprint": "07ddc30c9a0e6266"
     },
     "github_repository:https://github.com/yaojingang/GEOFlow": {
@@ -5114,7 +5114,7 @@
       "fingerprint": "d48d64914b13f200"
     },
     "github_repository:https://github.com/dataease/SQLBot": {
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-28",
       "fingerprint": "cf8ab5915a8a6573"
     },
     "github_repository:https://github.com/aws-samples/generative-ai-use-cases": {
@@ -5594,7 +5594,7 @@
       "fingerprint": "29edca742788f3a2"
     },
     "github_repository:https://github.com/BuilderIO/agent-native": {
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-28",
       "fingerprint": "fb9f2f29a8209b50"
     },
     "github_repository:https://github.com/davila7/claude-code-templates": {
@@ -6688,6 +6688,50 @@
     "hf_space:https://huggingface.co/spaces/Roh29/qwen-image-21-uncensored": {
       "last_seen": "2026-12-25",
       "fingerprint": "f98907e885cea312"
+    },
+    "github_repository:https://github.com/rshankras/claude-code-apple-skills": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "28509f89ffb1478c"
+    },
+    "github_repository:https://github.com/YyAdnBug/kitty-tools": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "42456df24863733b"
+    },
+    "github_repository:https://github.com/NVlabs/nanolize": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "cc76da0bdc43eca2"
+    },
+    "github_repository:https://github.com/Snailclimb/AIGuide": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "12d35092a9c718be"
+    },
+    "github_repository:https://github.com/elitan/kvist": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "e6f854c7d362ded5"
+    },
+    "official_repository:https://github.com/openai/openai-live-esp32": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "a698228a806d9ec3"
+    },
+    "hf_model:https://huggingface.co/models/FermionResearch/Neutrino-2": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "9444bec8ddb2f832"
+    },
+    "hf_model:https://huggingface.co/models/TelegramMessenger/TinyASR": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "2df95d9e4ef3c25f"
+    },
+    "hf_model:https://huggingface.co/models/inclusionAI/Ling-3.3-flash": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "7a053b15a3b0798e"
+    },
+    "hf_model:https://huggingface.co/models/tencent/Hy4.1-flash": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "2f35f253dec69905"
+    },
+    "hf_space:https://huggingface.co/spaces/Tbill7787/wan2-2-i2v-v3jm": {
+      "last_seen": "2026-12-28",
+      "fingerprint": "f368dae4845091a7"
     }
   }
 }
