@@ -1,0 +1,687 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:42:41.962999+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 26,
+  "candidates": [
+    {
+      "id": "github_repository:https://github.com/labring/FastGPT",
+      "kind": "github_repository",
+      "name": "labring/FastGPT",
+      "url": "https://github.com/labring/FastGPT",
+      "provider": "GitHub",
+      "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 30249,
+        "forks": 7382,
+        "pushed_at": "2026-12-29T04:21:42Z",
+        "updated_at": "2026-12-29T03:30:37Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f022cb1d33321b8b",
+        "novel": false,
+        "dedup_age_days": 41
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/yamadashy/repomix",
+      "kind": "github_repository",
+      "name": "yamadashy/repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "provider": "GitHub",
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 30203,
+        "forks": 1737,
+        "pushed_at": "2026-12-29T04:42:33Z",
+        "updated_at": "2026-12-29T03:59:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "5f9f7b85f0e0d789",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/earthtojake/text-to-cad",
+      "kind": "github_repository",
+      "name": "earthtojake/text-to-cad",
+      "url": "https://github.com/earthtojake/text-to-cad",
+      "provider": "GitHub",
+      "description": "Design physical products with AI",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 29502,
+        "forks": 2830,
+        "pushed_at": "2026-12-29T04:39:53Z",
+        "updated_at": "2026-12-29T04:26:48Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "9228899be8ed7743",
+        "novel": false,
+        "dedup_age_days": 120
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/xerj-org/xerj",
+      "kind": "github_repository",
+      "name": "xerj-org/xerj",
+      "url": "https://github.com/xerj-org/xerj",
+      "provider": "GitHub",
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 28047,
+        "forks": 1353,
+        "pushed_at": "2026-12-29T04:31:14Z",
+        "updated_at": "2026-12-29T04:37:02Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "29ee36fc75992bf3",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "kind": "github_repository",
+      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "provider": "GitHub",
+      "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 21427,
+        "forks": 1692,
+        "pushed_at": "2026-12-29T04:31:28Z",
+        "updated_at": "2026-12-29T04:16:37Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "dfec30e58e03d547",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/tisfeng/Easydict",
+      "kind": "github_repository",
+      "name": "tisfeng/Easydict",
+      "url": "https://github.com/tisfeng/Easydict",
+      "provider": "GitHub",
+      "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 15779,
+        "forks": 860,
+        "pushed_at": "2026-12-29T03:21:52Z",
+        "updated_at": "2026-12-29T04:35:42Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f5ee0fdca98ce0b5",
+        "novel": false,
+        "dedup_age_days": 50
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/dograh-hq/dograh",
+      "kind": "github_repository",
+      "name": "dograh-hq/dograh",
+      "url": "https://github.com/dograh-hq/dograh",
+      "provider": "GitHub",
+      "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 6485,
+        "forks": 1694,
+        "pushed_at": "2026-12-29T03:33:38Z",
+        "updated_at": "2026-12-29T01:02:34Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "deca2ecfe634121c",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/SteveTheKiller/KillerPDF",
+      "kind": "github_repository",
+      "name": "SteveTheKiller/KillerPDF",
+      "url": "https://github.com/SteveTheKiller/KillerPDF",
+      "provider": "GitHub",
+      "description": "Free and open-source PDF editor for Windows, Linux and Android with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4776,
+        "forks": 383,
+        "pushed_at": "2026-12-29T03:46:27Z",
+        "updated_at": "2026-12-29T04:00:00Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e856e5fb83ab774f",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/oceanbase/seekdb",
+      "kind": "github_repository",
+      "name": "oceanbase/seekdb",
+      "url": "https://github.com/oceanbase/seekdb",
+      "provider": "GitHub",
+      "description": "The AI-Native Search Database. Best for agent storage, it unifies vector, text, structured, and semi-structured data into a single engine. This all-in-one database makes agents smarter, easier to run, and more stable.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3286,
+        "forks": 1343,
+        "pushed_at": "2026-12-29T04:24:52Z",
+        "updated_at": "2026-12-28T21:44:13Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "5a0331548045ff16",
+        "novel": false,
+        "dedup_age_days": 56
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Jamailar/Beav",
+      "kind": "github_repository",
+      "name": "Jamailar/Beav",
+      "url": "https://github.com/Jamailar/Beav",
+      "provider": "GitHub",
+      "description": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、用浏览器插件保存小红书笔记文案到本地，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2872,
+        "forks": 341,
+        "pushed_at": "2026-12-29T04:31:57Z",
+        "updated_at": "2026-12-29T04:21:11Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "6a866a29a142d1d0",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/silverstein/minutes",
+      "kind": "github_repository",
+      "name": "silverstein/minutes",
+      "url": "https://github.com/silverstein/minutes",
+      "provider": "GitHub",
+      "description": "Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1662,
+        "forks": 197,
+        "pushed_at": "2026-12-29T03:34:07Z",
+        "updated_at": "2026-12-29T04:40:45Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "444933100dfd5fd7",
+        "novel": false,
+        "dedup_age_days": 33
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Team-Commonly/commonly",
+      "kind": "github_repository",
+      "name": "Team-Commonly/commonly",
+      "url": "https://github.com/Team-Commonly/commonly",
+      "provider": "GitHub",
+      "description": "Open-source workspace where your team and your agents share one pod. Connect the Claude Code or Codex you already run, @mention it next to your teammates, and put the work on one board. Self-host with Docker, or try it on commonly.me.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1447,
+        "forks": 208,
+        "pushed_at": "2026-12-29T04:39:28Z",
+        "updated_at": "2026-12-28T09:13:17Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "12b8ca35373914f8",
+        "novel": false,
+        "dedup_age_days": 74
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/wangzhishou/OneBox",
+      "kind": "github_repository",
+      "name": "wangzhishou/OneBox",
+      "url": "https://github.com/wangzhishou/OneBox",
+      "provider": "GitHub",
+      "description": "Private, offline-first AI Agent & 120+ craft toolbox for Android. On-device LLMs (LiteRT-LM), direct BYOK/Ollama, 124 file formats, Apache-2.0.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1319,
+        "forks": 221,
+        "pushed_at": "2026-12-29T04:36:08Z",
+        "updated_at": "2026-12-29T03:15:53Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "80ba7e74918d4a7b",
+        "novel": false,
+        "dedup_age_days": 54
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/agents-universe/agents-universe",
+      "kind": "github_repository",
+      "name": "agents-universe/agents-universe",
+      "url": "https://github.com/agents-universe/agents-universe",
+      "provider": "GitHub",
+      "description": "不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文中",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1184,
+        "forks": 7,
+        "pushed_at": "2026-12-29T04:27:09Z",
+        "updated_at": "2026-12-26T20:14:49Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1fe59fd077ae1d20",
+        "novel": false,
+        "dedup_age_days": 97
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/islandmed/SculptForge",
+      "kind": "github_repository",
+      "name": "islandmed/SculptForge",
+      "url": "https://github.com/islandmed/SculptForge",
+      "provider": "GitHub",
+      "description": "The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian splats, Python scripting and macros, straight to Blender and Unreal. No subscription, no account. Free on Windows, macOS and Linux. Coming to iPad and Android.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 944,
+        "forks": 128,
+        "pushed_at": "2026-12-29T04:41:17Z",
+        "updated_at": "2026-12-29T04:40:46Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "bc52d2bbae20806e",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/readur/readur",
+      "kind": "github_repository",
+      "name": "readur/readur",
+      "url": "https://github.com/readur/readur",
+      "provider": "GitHub",
+      "description": "Quick, painless, intuitive OCR platform written in Rust and TypeScript. Modern UI with modern API, with an emphasis on intuitive user experience.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 824,
+        "forks": 85,
+        "pushed_at": "2026-12-29T03:35:20Z",
+        "updated_at": "2026-12-25T15:36:35Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "3d85ad4a151b3442",
+        "novel": false,
+        "dedup_age_days": 34
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/peters/horizon",
+      "kind": "github_repository",
+      "name": "peters/horizon",
+      "url": "https://github.com/peters/horizon",
+      "provider": "GitHub",
+      "description": "GPU-accelerated terminal board that puts all your sessions on an infinite canvas",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 751,
+        "forks": 33,
+        "pushed_at": "2026-12-29T04:39:44Z",
+        "updated_at": "2026-12-28T18:12:52Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7c71905832ec5225",
+        "novel": false,
+        "dedup_age_days": 92
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ACAne0320/Tomoru",
+      "kind": "github_repository",
+      "name": "ACAne0320/Tomoru",
+      "url": "https://github.com/ACAne0320/Tomoru",
+      "provider": "GitHub",
+      "description": "Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 731,
+        "forks": 44,
+        "pushed_at": "2026-12-29T03:32:00Z",
+        "updated_at": "2026-12-29T01:09:42Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c0dce2aacf47c4cc",
+        "novel": false,
+        "dedup_age_days": 34
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/qunqin24/Pulse",
+      "kind": "github_repository",
+      "name": "qunqin24/Pulse",
+      "url": "https://github.com/qunqin24/Pulse",
+      "provider": "GitHub",
+      "description": "Know how much Claude Code, Codex, Cursor, Copilot and 80+ other AI coding tools you have left — a free, open-source macOS monitor on the edge of your screen.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 713,
+        "forks": 82,
+        "pushed_at": "2026-12-29T04:28:52Z",
+        "updated_at": "2026-12-28T01:15:06Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "4dd59c3c4f86283a",
+        "novel": false,
+        "dedup_age_days": 50
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/SonicloudTech/mouse-mcp",
+      "kind": "github_repository",
+      "name": "SonicloudTech/mouse-mcp",
+      "url": "https://github.com/SonicloudTech/mouse-mcp",
+      "provider": "GitHub",
+      "description": "Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voice dictation; requires compatible uMouse hardware and firmware. 面向 AI 智能体的硬件鼠标 MCP：USB HID 控制与语音听写，需要兼容的 uMouse 设备与固件。",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 649,
+        "forks": 3,
+        "pushed_at": "2026-12-29T03:23:56Z",
+        "updated_at": "2026-12-24T17:08:01Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1960d6944caf6fb5",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/neuphonic/neutts-mini-1",
+      "kind": "hf_model",
+      "name": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/models/neuphonic/neutts-mini-1",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "gguf",
+        "it",
+        "ja",
+        "ko",
+        "license:other",
+        "multilingual",
+        "on-device",
+        "pt",
+        "region:us",
+        "speech",
+        "text-to-speech",
+        "voice-cloning",
+        "zh"
+      ],
+      "input_output": "text-to-speech -> inference result",
+      "signals": {
+        "downloads": 11747,
+        "likes": 598,
+        "updated_at": null,
+        "pipeline_tag": "text-to-speech"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c1015f0f5b4043c2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/giselles-ai/giselle",
+      "kind": "github_repository",
+      "name": "giselles-ai/giselle",
+      "url": "https://github.com/giselles-ai/giselle",
+      "provider": "GitHub",
+      "description": "Giselle: AI App Builder. Open Source.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 565,
+        "forks": 121,
+        "pushed_at": "2026-12-29T04:24:32Z",
+        "updated_at": "2026-12-19T06:51:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "afa1c6d8e027c9e5",
+        "novel": false,
+        "dedup_age_days": 148
+      }
+    },
+    {
+      "id": "hf_space:https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo",
+      "kind": "hf_space",
+      "name": "Viggle/Qwen-Image-2.1-viggle-turbo",
+      "url": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face spaces",
+      "capability_tags": [
+        "distillation",
+        "gradio",
+        "image-editing",
+        "region:us",
+        "text-to-image"
+      ],
+      "input_output": "Hugging Face repository -> inference result",
+      "signals": {
+        "downloads": null,
+        "likes": 483,
+        "updated_at": null,
+        "pipeline_tag": null
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2046f85633b08c92",
+        "novel": false,
+        "dedup_age_days": 64
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/hanxiao/omni-macos",
+      "kind": "github_repository",
+      "name": "hanxiao/omni-macos",
+      "url": "https://github.com/hanxiao/omni-macos",
+      "provider": "GitHub",
+      "description": "Omni for Mac: semantic search over your documents, code, scans, photos, recordings and videos, in any language. A native macOS app that runs entirely on Apple silicon, with a command line and MCP server for AI agents.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 403,
+        "forks": 34,
+        "pushed_at": "2026-12-29T04:35:25Z",
+        "updated_at": "2026-12-29T02:48:42Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "672e443109eaf6f2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/hongbo-miao/lab",
+      "kind": "github_repository",
+      "name": "hongbo-miao/lab",
+      "url": "https://github.com/hongbo-miao/lab",
+      "provider": "GitHub",
+      "description": "research & development",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 303,
+        "forks": 49,
+        "pushed_at": "2026-12-29T04:42:39Z",
+        "updated_at": "2026-12-27T08:41:13Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "02cbf0c919070471",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/shawnxie94/infinitum",
+      "kind": "github_repository",
+      "name": "shawnxie94/infinitum",
+      "url": "https://github.com/shawnxie94/infinitum",
+      "provider": "GitHub",
+      "description": "基于RSS的资讯聚合工作台",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 295,
+        "forks": 22,
+        "pushed_at": "2026-12-29T04:34:24Z",
+        "updated_at": "2026-12-20T17:12:31Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "604047042e44df59",
+        "novel": false,
+        "dedup_age_days": 123
+      }
+    }
+  ],
+  "errors": [
+    "https://api.github.com/orgs/mistralai/repos?sort=updated&direction=desc&per_page=15: rate limit exceeded",
+    "https://api.github.com/orgs/groq/repos?sort=updated&direction=desc&per_page=15: rate limit exceeded",
+    "https://api.github.com/orgs/openai/repos?sort=updated&direction=desc&per_page=15: rate limit exceeded",
+    "https://api.github.com/orgs/huggingface/repos?sort=updated&direction=desc&per_page=15: rate limit exceeded"
+  ],
+  "status": "partial"
+}
