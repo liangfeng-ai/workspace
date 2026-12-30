@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T03:33:47.683924+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 27,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/huggingface/AnyLanguageModel",
+      "kind": "official_repository",
+      "name": "huggingface/AnyLanguageModel",
+      "url": "https://github.com/huggingface/AnyLanguageModel",
+      "provider": "huggingface",
+      "description": "An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers.",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 1004,
+        "pushed_at": "2026-12-29T22:12:40Z",
+        "updated_at": "2026-12-30T03:23:20Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "cff3b13cf94370ac",
+        "novel": false,
+        "dedup_age_days": 55
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/debpalash/VoiceStudio",
+      "kind": "github_repository",
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "provider": "GitHub",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 137863,
+        "forks": 15466,
+        "pushed_at": "2026-12-30T03:29:44Z",
+        "updated_at": "2026-12-30T03:33:07Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a2d898ea662b9619",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/shanraisshan/claude-code-best-practice",
+      "kind": "github_repository",
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "provider": "GitHub",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 76955,
+        "forks": 7401,
+        "pushed_at": "2026-12-30T03:31:54Z",
+        "updated_at": "2026-12-30T03:33:14Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "256c955736ef1aa0",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/getzep/graphiti",
+      "kind": "github_repository",
+      "name": "getzep/graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "provider": "GitHub",
+      "description": "Build Real-Time Knowledge Graphs for AI Agents",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 34042,
+        "forks": 3546,
+        "pushed_at": "2026-12-30T03:30:04Z",
+        "updated_at": "2026-12-30T03:18:56Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e5d145bd749b4236",
+        "novel": false,
+        "dedup_age_days": 120
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/OrchestratorInc/agent-orchestrator",
+      "kind": "github_repository",
+      "name": "OrchestratorInc/agent-orchestrator",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "provider": "GitHub",
+      "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ coding agents.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 16312,
+        "forks": 2226,
+        "pushed_at": "2026-12-30T03:32:34Z",
+        "updated_at": "2026-12-30T03:32:53Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "dd297827ee683aa9",
+        "novel": false,
+        "dedup_age_days": 35
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Neywa-Labs/mlx-audio",
+      "kind": "github_repository",
+      "name": "Neywa-Labs/mlx-audio",
+      "url": "https://github.com/Neywa-Labs/mlx-audio",
+      "provider": "GitHub",
+      "description": "A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 8558,
+        "forks": 872,
+        "pushed_at": "2026-12-30T03:02:36Z",
+        "updated_at": "2026-12-30T01:50:31Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a49c7b0c03cd60c3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ModelEngine-Group/nexent",
+      "kind": "github_repository",
+      "name": "ModelEngine-Group/nexent",
+      "url": "https://github.com/ModelEngine-Group/nexent",
+      "provider": "GitHub",
+      "description": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 6489,
+        "forks": 830,
+        "pushed_at": "2026-12-30T03:24:45Z",
+        "updated_at": "2026-12-29T17:41:18Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1d791fa095896025",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/0xShug0/audio.cpp",
+      "kind": "github_repository",
+      "name": "0xShug0/audio.cpp",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "provider": "GitHub",
+      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 5222,
+        "forks": 715,
+        "pushed_at": "2026-12-30T03:17:57Z",
+        "updated_at": "2026-12-30T00:52:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a3579054edfd7cbf",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/bytebase/dbhub",
+      "kind": "github_repository",
+      "name": "bytebase/dbhub",
+      "url": "https://github.com/bytebase/dbhub",
+      "provider": "GitHub",
+      "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4221,
+        "forks": 419,
+        "pushed_at": "2026-12-30T03:33:41Z",
+        "updated_at": "2026-12-30T02:41:08Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f9ee94b7df55c04e",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Open-Source-Legal/OpenContracts",
+      "kind": "github_repository",
+      "name": "Open-Source-Legal/OpenContracts",
+      "url": "https://github.com/Open-Source-Legal/OpenContracts",
+      "provider": "GitHub",
+      "description": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1595,
+        "forks": 208,
+        "pushed_at": "2026-12-30T03:23:29Z",
+        "updated_at": "2026-12-29T20:57:00Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "70beb27a64fe5943",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ttop32/MouseTooltipTranslator",
+      "kind": "github_repository",
+      "name": "ttop32/MouseTooltipTranslator",
+      "url": "https://github.com/ttop32/MouseTooltipTranslator",
+      "provider": "GitHub",
+      "description": "Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, HOVER, DICTIONARY, WEBTOON, EDGE, JAPANESE, ENGLISH",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1401,
+        "forks": 195,
+        "pushed_at": "2026-12-30T03:25:23Z",
+        "updated_at": "2026-12-29T14:29:41Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1612543fbaeaf1d4",
+        "novel": false,
+        "dedup_age_days": 135
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ChatCut-Inc/agent-plugin",
+      "kind": "github_repository",
+      "name": "ChatCut-Inc/agent-plugin",
+      "url": "https://github.com/ChatCut-Inc/agent-plugin",
+      "provider": "GitHub",
+      "description": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1243,
+        "forks": 109,
+        "pushed_at": "2026-12-30T03:32:03Z",
+        "updated_at": "2026-12-29T22:41:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "76eae978deb317f7",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/aicodedecode/awesome-muse-skills",
+      "kind": "github_repository",
+      "name": "aicodedecode/awesome-muse-skills",
+      "url": "https://github.com/aicodedecode/awesome-muse-skills",
+      "provider": "GitHub",
+      "description": "3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1123,
+        "forks": 207,
+        "pushed_at": "2026-12-30T03:31:08Z",
+        "updated_at": "2026-12-30T03:02:04Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e4c35ac733034715",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Sagargupta16/awesome-mcp-servers",
+      "kind": "github_repository",
+      "name": "Sagargupta16/awesome-mcp-servers",
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+      "provider": "GitHub",
+      "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+      "capability_tags": [
+        "ai-tools",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1118,
+        "forks": 1293,
+        "pushed_at": "2026-12-30T03:30:44Z",
+        "updated_at": "2026-12-30T03:24:58Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "60a339ea2c142cff",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/MMFoundation/OhMyShot",
+      "kind": "github_repository",
+      "name": "MMFoundation/OhMyShot",
+      "url": "https://github.com/MMFoundation/OhMyShot",
+      "provider": "GitHub",
+      "description": "A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 15+.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1008,
+        "forks": 105,
+        "pushed_at": "2026-12-30T03:22:15Z",
+        "updated_at": "2026-12-30T03:11:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "ddf6e370f04e7296",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/toolsdk-ai/toolsdk-mcp-registry",
+      "kind": "github_repository",
+      "name": "toolsdk-ai/toolsdk-mcp-registry",
+      "url": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
+      "provider": "GitHub",
+      "description": "MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 933,
+        "forks": 1705,
+        "pushed_at": "2026-12-30T03:22:19Z",
+        "updated_at": "2026-12-30T02:40:55Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7eac6aad5b7b1a11",
+        "novel": false,
+        "dedup_age_days": 57
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "kind": "github_repository",
+      "name": "zhaoyang51/vpn-tizi-fanqiang",
+      "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "provider": "GitHub",
+      "description": "2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Codex GPT、跨境电商、运营） & 全网最便宜",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 755,
+        "forks": 4,
+        "pushed_at": "2026-12-30T03:29:52Z",
+        "updated_at": "2026-12-30T02:53:32Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "f33a9db1f6795c24",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/avibe-bot/avibe",
+      "kind": "github_repository",
+      "name": "avibe-bot/avibe",
+      "url": "https://github.com/avibe-bot/avibe",
+      "provider": "GitHub",
+      "description": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, works out of the box, and developers can run Claude Code, Codex and OpenCode unchanged beside it.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 666,
+        "forks": 110,
+        "pushed_at": "2026-12-30T03:33:42Z",
+        "updated_at": "2026-12-28T02:49:19Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2f61caa2acec1719",
+        "novel": false,
+        "dedup_age_days": 139
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/sand-ai/MAGI-2",
+      "kind": "hf_model",
+      "name": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/models/sand-ai/MAGI-2",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "audio-generation",
+        "image-to-video",
+        "license:other",
+        "magi-2",
+        "mixture-of-experts",
+        "region:us",
+        "safetensors",
+        "text-to-video",
+        "video-generation"
+      ],
+      "input_output": "text-to-video -> inference result",
+      "signals": {
+        "downloads": 80,
+        "likes": 526,
+        "updated_at": null,
+        "pipeline_tag": "text-to-video"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d4cbf755cf7830d6",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/qpst4/XGesture",
+      "kind": "github_repository",
+      "name": "qpst4/XGesture",
+      "url": "https://github.com/qpst4/XGesture",
+      "provider": "GitHub",
+      "description": "The ultimate open-source Android gesture & one-hand navigation suite. An all-in-one OHO+ (One Hand Operation+), FooView & Quick Cursor alternative with offline OCR and Shizuku.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 484,
+        "forks": 45,
+        "pushed_at": "2026-12-30T03:15:40Z",
+        "updated_at": "2026-12-30T03:22:08Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d96839ed70c63acd",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/lifan-builds/poe2brain",
+      "kind": "github_repository",
+      "name": "lifan-builds/poe2brain",
+      "url": "https://github.com/lifan-builds/poe2brain",
+      "provider": "GitHub",
+      "description": "Agent-native Path of Exile 2 (1.0) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 456,
+        "forks": 42,
+        "pushed_at": "2026-12-30T03:31:23Z",
+        "updated_at": "2026-12-30T03:33:28Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b559df9872dfea5d",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/liuguowei4/LocalDoc",
+      "kind": "github_repository",
+      "name": "liuguowei4/LocalDoc",
+      "url": "https://github.com/liuguowei4/LocalDoc",
+      "provider": "GitHub",
+      "description": "🔒 Seven PDF & image tools in one offline HTML file. Redact one file or a batch without losing edits. Check metadata, compare contracts, merge, split, convert, compress, watermark and run OCR. No uploads. | 免费开源，解压即用。PDF 与图片智能打码，单份预览、批量复核自动切换，保留编辑。支持元数据清理、合同逐字对比、合并拆分、互转、压缩、水印和中英文 OCR。文件不上传。",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 426,
+        "forks": 45,
+        "pushed_at": "2026-12-30T03:20:19Z",
+        "updated_at": "2026-12-30T03:30:21Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "757de2c5774942c5",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/modelstudioai/cli",
+      "kind": "github_repository",
+      "name": "modelstudioai/cli",
+      "url": "https://github.com/modelstudioai/cli",
+      "provider": "GitHub",
+      "description": "Official Model Studio CLI（阿里云百炼 CLI）built for AI Agent frameworks, exposing models, search, multimodal, and workflow capabilities as structured tool calls.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 393,
+        "forks": 42,
+        "pushed_at": "2026-12-30T03:32:09Z",
+        "updated_at": "2026-12-29T06:02:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1a548fae0db72054",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Knuckles92/OpenWhisper",
+      "kind": "github_repository",
+      "name": "Knuckles92/OpenWhisper",
+      "url": "https://github.com/Knuckles92/OpenWhisper",
+      "provider": "GitHub",
+      "description": "Local-first desktop app for dictation, meeting notes, audio files, and narrated walkthroughs on Windows, macOS, and Linux. Runs Parakeet, Whisper, Qwen3-ASR, or cloud APIs, with AI cleanup, LAN/Tailscale engine sharing, and MCP.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 374,
+        "forks": 65,
+        "pushed_at": "2026-12-30T02:37:44Z",
+        "updated_at": "2026-12-29T11:41:38Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "5f6e55844d224072",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/mahimairaja/voiceai",
+      "kind": "github_repository",
+      "name": "mahimairaja/voiceai",
+      "url": "https://github.com/mahimairaja/voiceai",
+      "provider": "GitHub",
+      "description": "Set of 📝 with 🔗 to help those building Voice AI agents 🎙️🤖",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 361,
+        "forks": 66,
+        "pushed_at": "2026-12-30T02:41:33Z",
+        "updated_at": "2026-12-29T17:11:37Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a0ae692fb5b4e932",
+        "novel": false,
+        "dedup_age_days": 145
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Siddhant-K-code/agent-trace",
+      "kind": "github_repository",
+      "name": "Siddhant-K-code/agent-trace",
+      "url": "https://github.com/Siddhant-K-code/agent-trace",
+      "provider": "GitHub",
+      "description": "Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM. Reads Claude Code, Codex, Copilot, Cursor/Grok Build, Gemini CLI and OpenCode sessions, plus Entire checkpoints, git-ai notes and Agent Trace records.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 320,
+        "forks": 75,
+        "pushed_at": "2026-12-30T03:33:06Z",
+        "updated_at": "2026-12-30T02:57:41Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2ecc732d600048fc",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/llm4s/llm4s",
+      "kind": "github_repository",
+      "name": "llm4s/llm4s",
+      "url": "https://github.com/llm4s/llm4s",
+      "provider": "GitHub",
+      "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 302,
+        "forks": 203,
+        "pushed_at": "2026-12-30T03:24:08Z",
+        "updated_at": "2026-12-30T02:35:41Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "75782ff98093e48c",
+        "novel": false,
+        "dedup_age_days": 34
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
