@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:44:16.058068+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 28,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/huggingface/agents-course",
+      "kind": "official_repository",
+      "name": "huggingface/agents-course",
+      "url": "https://github.com/huggingface/agents-course",
+      "provider": "huggingface",
+      "description": "This repository contains the Hugging Face Agents Course.",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 37477,
+        "pushed_at": "2026-12-30T15:32:12Z",
+        "updated_at": "2026-12-31T03:35:14Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e40fd5a2c5062391",
+        "novel": false,
+        "dedup_age_days": 34
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/tokenizers",
+      "kind": "official_repository",
+      "name": "huggingface/tokenizers",
+      "url": "https://github.com/huggingface/tokenizers",
+      "provider": "huggingface",
+      "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 11461,
+        "pushed_at": "2026-12-29T13:16:55Z",
+        "updated_at": "2026-12-31T03:35:49Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "50184f9eadf88fa9",
+        "novel": false,
+        "dedup_age_days": 34
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/mistralai/client-ts",
+      "kind": "official_repository",
+      "name": "mistralai/client-ts",
+      "url": "https://github.com/mistralai/client-ts",
+      "provider": "mistralai",
+      "description": "TS Client library for Mistral AI platform",
+      "capability_tags": [
+        "mistralai",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 163,
+        "pushed_at": "2026-12-30T23:56:17Z",
+        "updated_at": "2026-12-30T14:35:51Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "32e9d43bc101d7fc",
+        "novel": false,
+        "dedup_age_days": 59
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/infiniflow/ragflow",
+      "kind": "github_repository",
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "provider": "GitHub",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 97284,
+        "forks": 11921,
+        "pushed_at": "2026-12-31T03:36:58Z",
+        "updated_at": "2026-12-31T03:42:32Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "7049451086bb35e4",
+        "novel": false,
+        "dedup_age_days": 31
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/code-yeongyu/oh-my-openagent",
+      "kind": "github_repository",
+      "name": "code-yeongyu/oh-my-openagent",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "provider": "GitHub",
+      "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 71678,
+        "forks": 5864,
+        "pushed_at": "2026-12-31T03:39:03Z",
+        "updated_at": "2026-12-31T03:43:22Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "fbceb5214d083510",
+        "novel": false,
+        "dedup_age_days": 43
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Mintplex-Labs/anything-llm",
+      "kind": "github_repository",
+      "name": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "provider": "GitHub",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 69813,
+        "forks": 7981,
+        "pushed_at": "2026-12-31T03:43:44Z",
+        "updated_at": "2026-12-31T03:43:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e812d3ee0042aa15",
+        "novel": false,
+        "dedup_age_days": 44
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/linshenkx/prompt-optimizer",
+      "kind": "github_repository",
+      "name": "linshenkx/prompt-optimizer",
+      "url": "https://github.com/linshenkx/prompt-optimizer",
+      "provider": "GitHub",
+      "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 44323,
+        "forks": 4950,
+        "pushed_at": "2026-12-31T03:33:43Z",
+        "updated_at": "2026-12-31T03:37:47Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a2b4479903cc1b85",
+        "novel": false,
+        "dedup_age_days": 62
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/milind-soni/OpenMausBot",
+      "kind": "github_repository",
+      "name": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "provider": "GitHub",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 33710,
+        "forks": 4902,
+        "pushed_at": "2026-12-31T03:39:27Z",
+        "updated_at": "2026-12-31T03:44:07Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c5e1afd4e92d4beb",
+        "novel": false,
+        "dedup_age_days": 52
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/nocobase/nocobase",
+      "kind": "github_repository",
+      "name": "nocobase/nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "provider": "GitHub",
+      "description": "NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 25480,
+        "forks": 3023,
+        "pushed_at": "2026-12-31T03:43:02Z",
+        "updated_at": "2026-12-31T03:05:40Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "4b54ae81b260ac9b",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/modelscope/FunASR",
+      "kind": "github_repository",
+      "name": "modelscope/FunASR",
+      "url": "https://github.com/modelscope/FunASR",
+      "provider": "GitHub",
+      "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 21526,
+        "forks": 2236,
+        "pushed_at": "2026-12-31T03:43:17Z",
+        "updated_at": "2026-12-31T03:28:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "d6e142e320a83355",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "kind": "github_repository",
+      "name": "WenyuChiou/awesome-agentic-ai-zh",
+      "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "provider": "GitHub",
+      "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 9432,
+        "forks": 1153,
+        "pushed_at": "2026-12-31T03:43:16Z",
+        "updated_at": "2026-12-31T02:28:44Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8a81e62edf548d0a",
+        "novel": false,
+        "dedup_age_days": 36
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/kirodotdev/KiroCrew",
+      "kind": "github_repository",
+      "name": "kirodotdev/KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "provider": "GitHub",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 5598,
+        "forks": 1313,
+        "pushed_at": "2026-12-31T03:43:02Z",
+        "updated_at": "2026-12-31T03:41:45Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "200d7c21b2bbf6de",
+        "novel": false,
+        "dedup_age_days": 43
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/raullenchai/Rapid-MLX",
+      "kind": "github_repository",
+      "name": "raullenchai/Rapid-MLX",
+      "url": "https://github.com/raullenchai/Rapid-MLX",
+      "provider": "GitHub",
+      "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4310,
+        "forks": 457,
+        "pushed_at": "2026-12-31T03:39:54Z",
+        "updated_at": "2026-12-30T23:38:26Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "eb18ab08b5a7193a",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/chrisryugj/kordoc",
+      "kind": "github_repository",
+      "name": "chrisryugj/kordoc",
+      "url": "https://github.com/chrisryugj/kordoc",
+      "provider": "GitHub",
+      "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3440,
+        "forks": 610,
+        "pushed_at": "2026-12-31T03:27:21Z",
+        "updated_at": "2026-12-31T01:52:53Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "739cc8e9fed947b7",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/codedogQBY/ReadAny",
+      "kind": "github_repository",
+      "name": "codedogQBY/ReadAny",
+      "url": "https://github.com/codedogQBY/ReadAny",
+      "provider": "GitHub",
+      "description": "AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 3126,
+        "forks": 280,
+        "pushed_at": "2026-12-31T03:38:23Z",
+        "updated_at": "2026-12-31T00:02:30Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "162ae190cf5a699e",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/leepokai/Codync",
+      "kind": "github_repository",
+      "name": "leepokai/Codync",
+      "url": "https://github.com/leepokai/Codync",
+      "provider": "GitHub",
+      "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2996,
+        "forks": 323,
+        "pushed_at": "2026-12-31T03:42:00Z",
+        "updated_at": "2026-12-31T03:44:07Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "29edca742788f3a2",
+        "novel": false,
+        "dedup_age_days": 42
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/xiufengsun/TokenTracker",
+      "kind": "github_repository",
+      "name": "xiufengsun/TokenTracker",
+      "url": "https://github.com/xiufengsun/TokenTracker",
+      "provider": "GitHub",
+      "description": "Local-first AI token usage & cost tracker for 31 coding tools incl. Claude Code, Codex, Cursor, Gemini & DeepSeek Harness—with native apps. Never reads prompts.",
+      "capability_tags": [
+        "ai-tools"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2427,
+        "forks": 289,
+        "pushed_at": "2026-12-31T02:55:10Z",
+        "updated_at": "2026-12-31T03:13:48Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a8fb9c9cd5c9643e",
+        "novel": false,
+        "dedup_age_days": 31
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/xixihhhh/clipforge",
+      "kind": "github_repository",
+      "name": "xixihhhh/clipforge",
+      "url": "https://github.com/xixihhhh/clipforge",
+      "provider": "GitHub",
+      "description": "ClipForge（原带货剪手）｜开源短视频工具。免密钥用本地样片试改字幕和价格，导出 SRT、VTT 与剪映草稿。可选接入模型 API 生成新镜头，服务商可能计费。Open-source short video editor. Revise captions locally without a key. Optional AI generation may incur provider fees.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1798,
+        "forks": 398,
+        "pushed_at": "2026-12-31T03:41:57Z",
+        "updated_at": "2026-12-31T01:41:06Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "b2188257393f47c8",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/TargetZero1/paperbat",
+      "kind": "github_repository",
+      "name": "TargetZero1/paperbat",
+      "url": "https://github.com/TargetZero1/paperbat",
+      "provider": "GitHub",
+      "description": "Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.",
+      "capability_tags": [
+        "mcp",
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1497,
+        "forks": 109,
+        "pushed_at": "2026-12-31T03:43:51Z",
+        "updated_at": "2026-12-31T03:18:18Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1ffc3681a568aed3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/PrismorSec/prismor",
+      "kind": "github_repository",
+      "name": "PrismorSec/prismor",
+      "url": "https://github.com/PrismorSec/prismor",
+      "provider": "GitHub",
+      "description": "Control plane for AI agents. Make agents take secure decisions. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1235,
+        "forks": 146,
+        "pushed_at": "2026-12-31T03:44:06Z",
+        "updated_at": "2026-12-30T08:05:07Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a6631812c1a8f6ba",
+        "novel": false,
+        "dedup_age_days": 154
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/zclucas/RMT",
+      "kind": "github_repository",
+      "name": "zclucas/RMT",
+      "url": "https://github.com/zclucas/RMT",
+      "provider": "GitHub",
+      "description": "RMT (RuoMengTu) is a free, open-source macro tool built on AHKv2. Let the code handle the tedious work—you have more meaningful things to do.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1195,
+        "forks": 102,
+        "pushed_at": "2026-12-31T03:21:33Z",
+        "updated_at": "2026-12-30T06:14:04Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a38ec207564e3df5",
+        "novel": false,
+        "dedup_age_days": 30
+      }
+    },
+    {
+      "id": "hf_model:https://huggingface.co/models/openbmb/MiniCPM-o-5_5",
+      "kind": "hf_model",
+      "name": "openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/models/openbmb/MiniCPM-o-5_5",
+      "provider": "Hugging Face",
+      "description": "Trending Hugging Face models",
+      "capability_tags": [
+        "any-to-any",
+        "arxiv:2408.01800",
+        "arxiv:2509.18154",
+        "arxiv:2604.27393",
+        "custom_code",
+        "en",
+        "feature-extraction",
+        "full-duplex",
+        "license:apache-2.0",
+        "minicpm-o",
+        "minicpm-v",
+        "minicpmo",
+        "multimodal",
+        "omni-agent",
+        "onnx",
+        "region:us",
+        "safetensors",
+        "transformers",
+        "zh"
+      ],
+      "input_output": "any-to-any -> inference result",
+      "signals": {
+        "downloads": 702,
+        "likes": 769,
+        "updated_at": null,
+        "pipeline_tag": "any-to-any"
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "076a6e9e6357c98c",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/farrashaykar/not-just-x",
+      "kind": "github_repository",
+      "name": "farrashaykar/not-just-x",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "provider": "GitHub",
+      "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 666,
+        "forks": 57,
+        "pushed_at": "2026-12-31T03:41:29Z",
+        "updated_at": "2026-12-31T03:02:58Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2e36ff3aa12f323a",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/0xCoach/TaoSheng",
+      "kind": "github_repository",
+      "name": "0xCoach/TaoSheng",
+      "url": "https://github.com/0xCoach/TaoSheng",
+      "provider": "GitHub",
+      "description": "涛声 TaoSheng：24小时人生上下文记录，用一部手机全天收音 → 转写 → 认人 → AI 整理成待办与记忆，夜里的鼾声、梦话也记录。无需硬件、无需账号，数据只在你手机里。",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 653,
+        "forks": 102,
+        "pushed_at": "2026-12-31T02:07:08Z",
+        "updated_at": "2026-12-30T08:30:04Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "5659c6c5c465d1a6",
+        "novel": false,
+        "dedup_age_days": 52
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/MiohalationM/zteplus",
+      "kind": "github_repository",
+      "name": "MiohalationM/zteplus",
+      "url": "https://github.com/MiohalationM/zteplus",
+      "provider": "GitHub",
+      "description": "原厂固件，无损增强。中兴路由器开源开 SSH 工具箱与免刷机插件面板，支持手机五端安装，内置 AI（MCP）直接管路由、调无线与适配新机型（星云 MAX / BE7200 / BE6800 / BE5100 / BE3600 / AX5400 Pro+ / AX3000 Pro+ / AX3000）。",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 428,
+        "forks": 50,
+        "pushed_at": "2026-12-31T03:40:57Z",
+        "updated_at": "2026-12-31T03:13:53Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "337d3b21cec6fcad",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/GXSZone/ClipboardX",
+      "kind": "github_repository",
+      "name": "GXSZone/ClipboardX",
+      "url": "https://github.com/GXSZone/ClipboardX",
+      "provider": "GitHub",
+      "description": "Fast, 100% offline, encrypted cross-platform clipboard manager & account vault built with Rust + GPUI — floating mini-capsule, smart hover preview, native OCR & zero telemetry.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 425,
+        "forks": 42,
+        "pushed_at": "2026-12-31T03:39:05Z",
+        "updated_at": "2026-12-31T00:36:16Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "447100cecad08917",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/sao-coding/locus",
+      "kind": "github_repository",
+      "name": "sao-coding/locus",
+      "url": "https://github.com/sao-coding/locus",
+      "provider": "GitHub",
+      "description": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 415,
+        "forks": 21,
+        "pushed_at": "2026-12-31T03:42:29Z",
+        "updated_at": "2026-12-30T11:07:04Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "1077a705f3b407c9",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/mauhpr/agentlint",
+      "kind": "github_repository",
+      "name": "mauhpr/agentlint",
+      "url": "https://github.com/mauhpr/agentlint",
+      "provider": "GitHub",
+      "description": "Local guardrails for AI coding agents. Check proposed file changes and shell commands, block risky patterns, and return actionable feedback. Works with Claude Code, Codex, Cursor, Gemini CLI, and more",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 338,
+        "forks": 20,
+        "pushed_at": "2026-12-31T03:42:37Z",
+        "updated_at": "2026-12-31T00:05:01Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "24a786de345572d3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
