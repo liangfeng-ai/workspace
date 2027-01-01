@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:50:58.086006+00:00",
+  "lookback_days": 30,
+  "dedup_days": 30,
+  "candidate_count": 18,
+  "candidates": [
+    {
+      "id": "official_repository:https://github.com/mistralai/mistral-common",
+      "kind": "official_repository",
+      "name": "mistralai/mistral-common",
+      "url": "https://github.com/mistralai/mistral-common",
+      "provider": "mistralai",
+      "description": "Official inference library for pre-processing of Mistral models",
+      "capability_tags": [
+        "mistralai",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 987,
+        "pushed_at": "2026-12-29T11:50:13Z",
+        "updated_at": "2027-01-01T00:08:50Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8bde2203ced8102c",
+        "novel": false,
+        "dedup_age_days": 31
+      }
+    },
+    {
+      "id": "official_repository:https://github.com/huggingface/open-defense",
+      "kind": "official_repository",
+      "name": "huggingface/open-defense",
+      "url": "https://github.com/huggingface/open-defense",
+      "provider": "huggingface",
+      "description": "Open Defense at Home: audit and protect your own setup with open-source tools and open-weight models",
+      "capability_tags": [
+        "huggingface",
+        "official"
+      ],
+      "input_output": "Official repository README and release notes",
+      "signals": {
+        "stars": 41,
+        "pushed_at": "2026-12-31T18:36:16Z",
+        "updated_at": "2027-01-01T03:38:01Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e5b9b13976b395d2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/udecode/plate",
+      "kind": "github_repository",
+      "name": "udecode/plate",
+      "url": "https://github.com/udecode/plate",
+      "provider": "GitHub",
+      "description": "Rich-text editor with AI and shadcn/ui",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 16753,
+        "forks": 1005,
+        "pushed_at": "2027-01-01T03:48:46Z",
+        "updated_at": "2026-12-31T12:43:08Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "e1cdc49a087d2df5",
+        "novel": false,
+        "dedup_age_days": 58
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/xberg-io/xberg",
+      "kind": "github_repository",
+      "name": "xberg-io/xberg",
+      "url": "https://github.com/xberg-io/xberg",
+      "provider": "GitHub",
+      "description": "The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 9760,
+        "forks": 645,
+        "pushed_at": "2027-01-01T03:50:24Z",
+        "updated_at": "2027-01-01T03:39:55Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "0b7a8945e26a471a",
+        "novel": false,
+        "dedup_age_days": 44
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/HarnessRouter/harnessrouter",
+      "kind": "github_repository",
+      "name": "HarnessRouter/harnessrouter",
+      "url": "https://github.com/HarnessRouter/harnessrouter",
+      "provider": "GitHub",
+      "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 4889,
+        "forks": 566,
+        "pushed_at": "2027-01-01T03:40:35Z",
+        "updated_at": "2027-01-01T03:23:59Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "a98b296e718e44d1",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/wxyhgk/retain-pdf",
+      "kind": "github_repository",
+      "name": "wxyhgk/retain-pdf",
+      "url": "https://github.com/wxyhgk/retain-pdf",
+      "provider": "GitHub",
+      "description": "在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 2820,
+        "forks": 310,
+        "pushed_at": "2027-01-01T02:44:38Z",
+        "updated_at": "2026-12-31T10:06:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "823950fd24bfd612",
+        "novel": false,
+        "dedup_age_days": 37
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/dyoshikawa/rulesync",
+      "kind": "github_repository",
+      "name": "dyoshikawa/rulesync",
+      "url": "https://github.com/dyoshikawa/rulesync",
+      "provider": "GitHub",
+      "description": "A Utility CLI for AI Coding Agents",
+      "capability_tags": [
+        "ai-agents",
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1790,
+        "forks": 210,
+        "pushed_at": "2027-01-01T03:44:41Z",
+        "updated_at": "2026-12-31T20:33:20Z",
+        "archived": false,
+        "source_count": 2
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "cde354ec60186157",
+        "novel": false,
+        "dedup_age_days": 156
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/anomalyco/bleed",
+      "kind": "github_repository",
+      "name": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "provider": "GitHub",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "capability_tags": [
+        "mcp"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1137,
+        "forks": 68,
+        "pushed_at": "2027-01-01T03:44:12Z",
+        "updated_at": "2027-01-01T03:49:56Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "8e0b57e4012b48d2",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/anush008/fastembed-rs",
+      "kind": "github_repository",
+      "name": "anush008/fastembed-rs",
+      "url": "https://github.com/anush008/fastembed-rs",
+      "provider": "GitHub",
+      "description": "Rust library for generating vector embeddings and reranking locally!",
+      "capability_tags": [
+        "rag"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1082,
+        "forks": 155,
+        "pushed_at": "2027-01-01T03:49:09Z",
+        "updated_at": "2026-12-31T08:29:41Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "5a696b4093dc91ef",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/LeoBernazzoli/co-op",
+      "kind": "github_repository",
+      "name": "LeoBernazzoli/co-op",
+      "url": "https://github.com/LeoBernazzoli/co-op",
+      "provider": "GitHub",
+      "description": "Catch the merge conflict before your coding agent writes it. Plugin for teams on Claude Code, Codex and other coding agents, with a small relay your team runs.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 1013,
+        "forks": 32,
+        "pushed_at": "2027-01-01T03:50:00Z",
+        "updated_at": "2027-01-01T03:49:01Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "37ba3621cd4a9ad3",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/Picovoice/speech-to-text-benchmark",
+      "kind": "github_repository",
+      "name": "Picovoice/speech-to-text-benchmark",
+      "url": "https://github.com/Picovoice/speech-to-text-benchmark",
+      "provider": "GitHub",
+      "description": "speech to text benchmark framework",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 699,
+        "forks": 75,
+        "pushed_at": "2027-01-01T01:25:37Z",
+        "updated_at": "2026-12-23T13:16:25Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "01b9ec63020ab90b",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/misyaguziya/VRCT",
+      "kind": "github_repository",
+      "name": "misyaguziya/VRCT",
+      "url": "https://github.com/misyaguziya/VRCT",
+      "provider": "GitHub",
+      "description": "VRCT(VRChat Chatbox Translator & Transcription)",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 499,
+        "forks": 51,
+        "pushed_at": "2027-01-01T02:19:37Z",
+        "updated_at": "2026-12-29T06:41:36Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "09daf1de6c558e41",
+        "novel": false,
+        "dedup_age_days": 57
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/ExtractPDF4J/ExtractPDF4J",
+      "kind": "github_repository",
+      "name": "ExtractPDF4J/ExtractPDF4J",
+      "url": "https://github.com/ExtractPDF4J/ExtractPDF4J",
+      "provider": "GitHub",
+      "description": "Java PDF extraction and document intelligence library | OCR, table extraction, handwriting recognition, scanned PDFs, layout analysis, semantic extraction, CSV, JSON and Excel.",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 490,
+        "forks": 36,
+        "pushed_at": "2027-01-01T02:27:15Z",
+        "updated_at": "2026-12-29T11:16:07Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "2b640028b9f84bbb",
+        "novel": false,
+        "dedup_age_days": 32
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/RowanSu/MultimodalAIHot-Hub",
+      "kind": "github_repository",
+      "name": "RowanSu/MultimodalAIHot-Hub",
+      "url": "https://github.com/RowanSu/MultimodalAIHot-Hub",
+      "provider": "GitHub",
+      "description": "Your daily hub for multimodal AI research, trending papers, news, and AI-powered research workflows.",
+      "capability_tags": [
+        "ai-agents"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 414,
+        "forks": 10,
+        "pushed_at": "2027-01-01T03:41:56Z",
+        "updated_at": "2026-12-29T19:48:44Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "c98f1fc13c723488",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/DevEmperor/DictateKeyboard",
+      "kind": "github_repository",
+      "name": "DevEmperor/DictateKeyboard",
+      "url": "https://github.com/DevEmperor/DictateKeyboard",
+      "provider": "GitHub",
+      "description": "Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 380,
+        "forks": 157,
+        "pushed_at": "2027-01-01T02:39:11Z",
+        "updated_at": "2026-12-31T17:38:49Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "3290c8627221c547",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/saurabhav88/EnviousWispr",
+      "kind": "github_repository",
+      "name": "saurabhav88/EnviousWispr",
+      "url": "https://github.com/saurabhav88/EnviousWispr",
+      "provider": "GitHub",
+      "description": "Free, open-source macOS dictation and bot-free meeting notes on Apple Silicon, with sub-second local transcription and no subscription.",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 292,
+        "forks": 22,
+        "pushed_at": "2027-01-01T03:46:15Z",
+        "updated_at": "2027-01-01T00:13:27Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "26c2f59c323220c4",
+        "novel": false,
+        "dedup_age_days": 31
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/mahimairaja/tinyasr.blood",
+      "kind": "github_repository",
+      "name": "mahimairaja/tinyasr.blood",
+      "url": "https://github.com/mahimairaja/tinyasr.blood",
+      "provider": "GitHub",
+      "description": "TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )",
+      "capability_tags": [
+        "speech-to-text"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 266,
+        "forks": 13,
+        "pushed_at": "2027-01-01T03:47:47Z",
+        "updated_at": "2027-01-01T03:32:03Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "bd688b91babba935",
+        "novel": true,
+        "dedup_age_days": null
+      }
+    },
+    {
+      "id": "github_repository:https://github.com/jasoncheng7115/jt-doc-tools",
+      "kind": "github_repository",
+      "name": "jasoncheng7115/jt-doc-tools",
+      "url": "https://github.com/jasoncheng7115/jt-doc-tools",
+      "provider": "GitHub",
+      "description": "An all-in-one PDF and Office document platform: self-hosted, open source, under your control. 整合式 PDF / Office 文件處理平台，自架、開源、可控。",
+      "capability_tags": [
+        "ocr"
+      ],
+      "input_output": "Repository README and examples",
+      "signals": {
+        "stars": 260,
+        "forks": 64,
+        "pushed_at": "2027-01-01T03:45:59Z",
+        "updated_at": "2026-12-31T11:48:32Z",
+        "archived": false
+      },
+      "source": "public_api",
+      "selection": {
+        "fingerprint": "912e6e3131256f75",
+        "novel": false,
+        "dedup_age_days": 46
+      }
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}

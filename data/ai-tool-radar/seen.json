@@ -578,7 +578,7 @@
       "fingerprint": "5c18bc17df35f9a1"
     },
     "official_repository:https://github.com/mistralai/mistral-common": {
-      "last_seen": "2026-12-01",
+      "last_seen": "2027-01-01",
       "fingerprint": "8bde2203ced8102c"
     },
     "official_repository:https://github.com/openai/terraform-provider-openai": {
@@ -1438,7 +1438,7 @@
       "fingerprint": "98d89ab9f025cd49"
     },
     "github_repository:https://github.com/dyoshikawa/rulesync": {
-      "last_seen": "2026-07-29",
+      "last_seen": "2027-01-01",
       "fingerprint": "cde354ec60186157"
     },
     "github_repository:https://github.com/mudler/LocalAI": {
@@ -1946,7 +1946,7 @@
       "fingerprint": "33b4105fb78c45ed"
     },
     "github_repository:https://github.com/misyaguziya/VRCT": {
-      "last_seen": "2026-11-05",
+      "last_seen": "2027-01-01",
       "fingerprint": "09daf1de6c558e41"
     },
     "github_repository:https://github.com/mahimairaja/voiceai": {
@@ -2154,7 +2154,7 @@
       "fingerprint": "6282f185e7bafdfe"
     },
     "github_repository:https://github.com/jasoncheng7115/jt-doc-tools": {
-      "last_seen": "2026-11-16",
+      "last_seen": "2027-01-01",
       "fingerprint": "912e6e3131256f75"
     },
     "github_repository:https://github.com/zacharywhitley/awesome-ocr": {
@@ -3318,7 +3318,7 @@
       "fingerprint": "8a81e62edf548d0a"
     },
     "github_repository:https://github.com/xberg-io/xberg": {
-      "last_seen": "2026-11-18",
+      "last_seen": "2027-01-01",
       "fingerprint": "0b7a8945e26a471a"
     },
     "github_repository:https://github.com/gptme/gptme": {
@@ -3546,7 +3546,7 @@
       "fingerprint": "bf072a44bd6dd3ae"
     },
     "github_repository:https://github.com/wxyhgk/retain-pdf": {
-      "last_seen": "2026-11-25",
+      "last_seen": "2027-01-01",
       "fingerprint": "823950fd24bfd612"
     },
     "github_repository:https://github.com/deepdoctection/deepdoctection": {
@@ -3654,7 +3654,7 @@
       "fingerprint": "80ba7e74918d4a7b"
     },
     "github_repository:https://github.com/ExtractPDF4J/ExtractPDF4J": {
-      "last_seen": "2026-11-30",
+      "last_seen": "2027-01-01",
       "fingerprint": "2b640028b9f84bbb"
     },
     "github_repository:https://github.com/crmne/ruby_llm": {
@@ -4946,7 +4946,7 @@
       "fingerprint": "ef2b8c0eb7b4d40c"
     },
     "github_repository:https://github.com/saurabhav88/EnviousWispr": {
-      "last_seen": "2026-12-01",
+      "last_seen": "2027-01-01",
       "fingerprint": "26c2f59c323220c4"
     },
     "github_repository:https://github.com/cheaper-inference/OmniRoute": {
@@ -5178,7 +5178,7 @@
       "fingerprint": "5d1949f32b4699a8"
     },
     "github_repository:https://github.com/udecode/plate": {
-      "last_seen": "2026-11-04",
+      "last_seen": "2027-01-01",
       "fingerprint": "e1cdc49a087d2df5"
     },
     "github_repository:https://github.com/Blave-TW/blave-agent": {
@@ -6844,6 +6844,42 @@
     "hf_model:https://huggingface.co/models/openbmb/MiniCPM-o-5_5": {
       "last_seen": "2026-12-31",
       "fingerprint": "076a6e9e6357c98c"
+    },
+    "github_repository:https://github.com/mahimairaja/tinyasr.blood": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "bd688b91babba935"
+    },
+    "github_repository:https://github.com/DevEmperor/DictateKeyboard": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "3290c8627221c547"
+    },
+    "github_repository:https://github.com/Picovoice/speech-to-text-benchmark": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "01b9ec63020ab90b"
+    },
+    "github_repository:https://github.com/anomalyco/bleed": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "8e0b57e4012b48d2"
+    },
+    "github_repository:https://github.com/anush008/fastembed-rs": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "5a696b4093dc91ef"
+    },
+    "github_repository:https://github.com/LeoBernazzoli/co-op": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "37ba3621cd4a9ad3"
+    },
+    "github_repository:https://github.com/RowanSu/MultimodalAIHot-Hub": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "c98f1fc13c723488"
+    },
+    "github_repository:https://github.com/HarnessRouter/harnessrouter": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "a98b296e718e44d1"
+    },
+    "official_repository:https://github.com/huggingface/open-defense": {
+      "last_seen": "2027-01-01",
+      "fingerprint": "e5b9b13976b395d2"
     }
   }
 }
